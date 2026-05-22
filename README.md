@@ -14,8 +14,8 @@ Genomic data were obtained from **two individuals**:
 
 | Specimen ID | Field code | Sample origin | Sequencing |
 |---|---|---|---|
-| **Ains_wing** | `Ains_04` | Wing tissue from a recently rescued injured bird (live sample) | ONT long reads (assembly + population genomics) + Illumina short reads |
-| **Ains_wire** | `Ains_1_2` | Tissue from a bird killed by collision with an electric wire (historical sample) | Illumina short reads only |
+| **Ains_wing** | `Ains_04` | blood sample from a recently rescued injured bird (live sample) | ONT long reads (assembly + population genomics) + Illumina short reads |
+| **Ains_wire** | `Ains_1_2` | blood sample from a bird killed by collision with an electric wire | Illumina short reads only |
 
 **Taxonomic context:** Family Ardeidae — *Ardea insignis* is most closely related to the large white herons, with *Egretta eulophotes* and *Gorsachius magnificus* (Malayan Night Heron) serving as the nearest species with available chromosome-scale reference genomes.
 
@@ -95,7 +95,7 @@ ArdeaInsignis_PopGen/
 
 | Item | Detail |
 |---|---|
-| **Specimen** | Ains_wing (`Ains_04`) — wing tissue from a recently rescued injured bird |
+| **Specimen** | Ains_wing (`Ains_04`) — blood sample from a recently rescued injured bird |
 | **Sequencing platform** | Oxford Nanopore MinION (Mk1C) |
 | **Flow cell / kit** | R10.4.1 / SQK-NBD114-24 |
 | **Basecalling model** | `dna_r10.4.1_e8.2_400bps_sup@v5.2.0` (Dorado 1.4.0) |
@@ -105,8 +105,8 @@ ArdeaInsignis_PopGen/
 
 | Specimen | Field code | Sample origin | Raw data location |
 |---|---|---|---|
-| **Ains_wing** | `Ains_04` | Wing tissue, recently rescued injured bird | `data/Illumina/Ains_04/` |
-| **Ains_wire** | `Ains_1_2` | Tissue from a bird killed by electric wire (historical sample) | `data/Illumina/Ains_1_2/` |
+| **Ains_wing** | `Ains_04` | blood sample, recently rescued injured bird | `data/Illumina/Ains_04/` |
+| **Ains_wire** | `Ains_1_2` | blood sample from a bird killed by electric wire | `data/Illumina/Ains_1_2/` |
 
 ### Reference genomes
 
