@@ -1,4 +1,4 @@
-# *Ardea insignis* (White-bellied Heron) — De Novo Assembly & Scaffolding Pipeline
+# The fate of a dynasty: Population genomics reveals the demographic history of *Ardea insignis* (White-bellied Heron)
 
 > **Status**: Assembly complete | Scaffolding complete | Synteny analysis complete | Comparative phylogenomics complete | Population genomics complete (ROH VCF + PSMC) | Manuscript draft in progress
 
