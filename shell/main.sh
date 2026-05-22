@@ -240,11 +240,59 @@ qsub "${WD}/shell/popgen_psmc.sh"
 qsub "${WD}/shell/popgen_roh.sh"
 
 ###############################################################################
-# PART E — REPORTING
+# 22. Demographic history — GONE (LD-based Ne estimation)
+#     Requires step 21 (ROH VCFs) to be complete.
+#     Filters to chromosome-scale contigs (CM*), renames to integers 1..N,
+#     converts to PLINK ped/map, and runs GONE with default settings.
+###############################################################################
+
+qsub "${WD}/shell/popgen_gone.sh"
+
+###############################################################################
+# PART E — COMPARATIVE PSMC (outgroup species: A. herodias + A. cinerea)
 ###############################################################################
 
 ###############################################################################
-# 22. Convert README.md to PDF report
+# 23. Download Illumina/DNBSEQ reads for outgroup PSMC samples
+#     Aher_1  SRR18034035  A. herodias  (Illumina NovaSeq; 6.5 Gb)
+#     Aher_2  SRR18034036  A. herodias  (Illumina NovaSeq; 6.8 Gb)
+#     Acin_1  SRR18034047  A. cinerea   (Illumina NovaSeq; 2.5 Gb)
+#     Acin_2  SRR31729374  A. cinerea   (DNBSEQ-T7; 77.3 Gb → subsampled to ~25 Gb)
+###############################################################################
+
+qsub "${WD}/shell/download_outgroup_sra.sh"
+
+###############################################################################
+# 24. Trim outgroup reads with fastp
+#     (requires step 23 — raw FASTQ downloaded)
+###############################################################################
+
+qsub "${WD}/shell/fastp_trim_outgroups.sh"
+
+###############################################################################
+# 25. Map outgroup reads to A. insignis scaffolded reference
+#     Mirrors popgen_map_illumina.sh (minimap2 -x sr → fixmate → markdup)
+#     (requires step 24 — trimmed reads; step 19 — bgzip reference already built)
+###############################################################################
+
+qsub "${WD}/shell/popgen_map_outgroups.sh"
+
+###############################################################################
+# 26. PSMC demographic history for outgroup species
+#     Three parameter settings A/B/C (Hilgers 2024 artefact correction)
+#     100 bootstrap replicates per sample per setting
+#     Produces per-species + combined comparison plots (psmc_outgroups_plot.R)
+#     (requires step 25 — outgroup BAMs)
+###############################################################################
+
+qsub "${WD}/shell/popgen_psmc_outgroups.sh"
+
+###############################################################################
+# PART F — REPORTING
+###############################################################################
+
+###############################################################################
+# 27. Convert README.md to PDF report
 ###############################################################################
 
 pandoc "${WD}/README.md" \
