@@ -1,0 +1,50 @@
+>>> Running BUSCO for Gorsachius_goisagi_GCA_018403395.1...
+2026-05-15 18:25:30 INFO:	***** Start a BUSCO v6.0.0 analysis, current time: 05/15/2026 18:25:30 *****
+2026-05-15 18:25:30 INFO:	Configuring BUSCO with local environment
+2026-05-15 18:25:30 INFO:	Running genome mode
+2026-05-15 18:25:30 INFO:	Input file is /media/inter/mkapun/projects/ArdeaInsignis_PopGen/data/reference_genomes/Gorsachius_goisagi_GCA_018403395.1/Gorsachius_goisagi_GCA_018403395.1.fna.gz
+2026-05-15 18:25:39 INFO:	Running BUSCO using lineage dataset aves_odb10 (eukaryota, 2024-01-08)
+2026-05-15 18:25:39 INFO:	Running 1 job(s) on bbtools, starting at 05/15/2026 18:25:39
+2026-05-15 18:25:46 INFO:	[bbtools]	1 of 1 task(s) completed
+2026-05-15 18:25:47 INFO:	Running 1 job(s) on miniprot_index, starting at 05/15/2026 18:25:47
+2026-05-15 18:26:37 INFO:	[miniprot_index]	1 of 1 task(s) completed
+2026-05-15 18:26:39 INFO:	Running 1 job(s) on miniprot_align, starting at 05/15/2026 18:26:39
+2026-05-15 18:30:25 INFO:	[miniprot_align]	1 of 1 task(s) completed
+2026-05-15 18:30:35 INFO:	***** Run HMMER on gene sequences *****
+2026-05-15 18:31:01 INFO:	Running 8337 job(s) on hmmsearch, starting at 05/15/2026 18:31:01
+2026-05-15 18:31:44 INFO:	[hmmsearch]	834 of 8337 task(s) completed
+2026-05-15 18:31:57 INFO:	[hmmsearch]	1668 of 8337 task(s) completed
+2026-05-15 18:32:12 INFO:	[hmmsearch]	2502 of 8337 task(s) completed
+2026-05-15 18:32:27 INFO:	[hmmsearch]	3335 of 8337 task(s) completed
+2026-05-15 18:32:44 INFO:	[hmmsearch]	4169 of 8337 task(s) completed
+2026-05-15 18:33:01 INFO:	[hmmsearch]	5003 of 8337 task(s) completed
+2026-05-15 18:33:18 INFO:	[hmmsearch]	5836 of 8337 task(s) completed
+2026-05-15 18:33:35 INFO:	[hmmsearch]	6670 of 8337 task(s) completed
+2026-05-15 18:33:53 INFO:	[hmmsearch]	7504 of 8337 task(s) completed
+2026-05-15 18:34:11 INFO:	[hmmsearch]	8337 of 8337 task(s) completed
+2026-05-15 18:34:24 INFO:	117 candidate overlapping regions found
+2026-05-15 18:34:24 INFO:	81880 exons in total
+2026-05-15 18:34:51 WARNING:	787 of 7660 Complete matches (10.3%) contain internal stop codons in Miniprot gene predictions
+2026-05-15 18:34:52 INFO:	
+
+    -------------------------------------------------------------------------------------------
+    |Results from dataset aves_odb10                                                           |
+    -------------------------------------------------------------------------------------------
+    |C:91.9%[S:91.4%,D:0.4%],F:5.6%,M:2.5%,n:8338,E:10.3%                                      |
+    |7660    Complete BUSCOs (C)    (of which 787 contain internal stop codons)                |
+    |7623    Complete and single-copy BUSCOs (S)                                               |
+    |37    Complete and duplicated BUSCOs (D)                                                  |
+    |470    Fragmented BUSCOs (F)                                                              |
+    |208    Missing BUSCOs (M)                                                                 |
+    |8338    Total BUSCO groups searched                                                       |
+    -------------------------------------------------------------------------------------------
+2026-05-15 18:34:52 INFO:	BUSCO analysis done with WARNING(s). Total running time: 561 seconds
+
+***** Summary of warnings: *****
+2026-05-15 18:34:51 WARNING:busco.busco_tools.hmmer	787 of 7660 Complete matches (10.3%) contain internal stop codons in Miniprot gene predictions
+
+2026-05-15 18:34:52 INFO:	Results written in /media/inter/mkapun/projects/ArdeaInsignis_PopGen/results/BUSCO/Gorsachius_goisagi_GCA_018403395.1
+2026-05-15 18:34:52 INFO:	For assistance with interpreting the results, please consult the userguide: https://busco.ezlab.org/busco_userguide.html
+
+2026-05-15 18:34:52 INFO:	Visit this page https://gitlab.com/ezlab/busco#how-to-cite-busco to see how to cite BUSCO
+2026-05-15 18:34:53 INFO:	Thank you for using BUSCO! Anonymous usage data is gathered to improve the tool. You may opt out with --opt-out-run-stats.

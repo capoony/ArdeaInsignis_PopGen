@@ -1,0 +1,63 @@
+>>> Running BUSCO (MetaEuk) for Nycticorax_nycticorax_GCA_023375905.1...
+2026-05-16 18:43:13 INFO:	***** Start a BUSCO v6.0.0 analysis, current time: 05/16/2026 18:43:13 *****
+2026-05-16 18:43:13 INFO:	Configuring BUSCO with local environment
+2026-05-16 18:43:13 INFO:	Running genome mode
+2026-05-16 18:43:13 INFO:	Input file is /media/inter/mkapun/projects/ArdeaInsignis_PopGen/data/reference_genomes/Nycticorax_nycticorax_GCA_023375905.1/Nycticorax_nycticorax_GCA_023375905.1.fna.gz
+2026-05-16 18:43:21 INFO:	Running BUSCO using lineage dataset aves_odb10 (eukaryota, 2024-01-08)
+2026-05-16 18:43:21 INFO:	Running 1 job(s) on bbtools, starting at 05/16/2026 18:43:21
+2026-05-16 18:43:28 INFO:	[bbtools]	1 of 1 task(s) completed
+2026-05-16 18:43:29 INFO:	Running 1 job(s) on metaeuk, starting at 05/16/2026 18:43:29
+2026-05-16 19:06:30 INFO:	[metaeuk]	1 of 1 task(s) completed
+2026-05-16 19:06:45 INFO:	***** Run HMMER on gene sequences *****
+2026-05-16 19:06:46 INFO:	Running 8338 job(s) on hmmsearch, starting at 05/16/2026 19:06:46
+2026-05-16 19:07:05 INFO:	[hmmsearch]	834 of 8338 task(s) completed
+2026-05-16 19:07:16 INFO:	[hmmsearch]	1668 of 8338 task(s) completed
+2026-05-16 19:07:26 INFO:	[hmmsearch]	2502 of 8338 task(s) completed
+2026-05-16 19:07:35 INFO:	[hmmsearch]	3336 of 8338 task(s) completed
+2026-05-16 19:07:47 INFO:	[hmmsearch]	4169 of 8338 task(s) completed
+2026-05-16 19:07:58 INFO:	[hmmsearch]	5003 of 8338 task(s) completed
+2026-05-16 19:08:08 INFO:	[hmmsearch]	5837 of 8338 task(s) completed
+2026-05-16 19:08:18 INFO:	[hmmsearch]	6671 of 8338 task(s) completed
+2026-05-16 19:08:34 INFO:	[hmmsearch]	7505 of 8338 task(s) completed
+2026-05-16 19:09:06 INFO:	[hmmsearch]	8338 of 8338 task(s) completed
+2026-05-16 19:10:04 INFO:	249 candidate overlapping regions found
+2026-05-16 19:10:04 INFO:	86386 exons in total
+2026-05-16 19:10:58 INFO:	Extracting missing and fragmented buscos from the file refseq_db.faa...
+2026-05-16 19:11:19 INFO:	Running 1 job(s) on metaeuk, starting at 05/16/2026 19:11:19
+2026-05-16 19:48:58 INFO:	[metaeuk]	1 of 1 task(s) completed
+2026-05-16 19:49:03 INFO:	***** Run HMMER on gene sequences *****
+2026-05-16 19:49:03 INFO:	Running 693 job(s) on hmmsearch, starting at 05/16/2026 19:49:03
+2026-05-16 19:49:31 INFO:	[hmmsearch]	70 of 693 task(s) completed
+2026-05-16 19:49:57 INFO:	[hmmsearch]	139 of 693 task(s) completed
+2026-05-16 19:50:23 INFO:	[hmmsearch]	208 of 693 task(s) completed
+2026-05-16 19:50:47 INFO:	[hmmsearch]	278 of 693 task(s) completed
+2026-05-16 19:51:19 INFO:	[hmmsearch]	347 of 693 task(s) completed
+2026-05-16 19:51:38 INFO:	[hmmsearch]	416 of 693 task(s) completed
+2026-05-16 19:52:01 INFO:	[hmmsearch]	486 of 693 task(s) completed
+2026-05-16 19:52:26 INFO:	[hmmsearch]	555 of 693 task(s) completed
+2026-05-16 19:52:52 INFO:	[hmmsearch]	624 of 693 task(s) completed
+2026-05-16 19:53:16 INFO:	[hmmsearch]	693 of 693 task(s) completed
+2026-05-16 19:53:24 INFO:	641 candidate overlapping regions found
+2026-05-16 19:53:24 INFO:	84510 exons in total
+2026-05-16 19:55:38 INFO:	Results:	C:92.8%[S:92.6%,D:0.3%],F:2.2%,M:4.9%,n:8338	   
+
+2026-05-16 19:56:18 INFO:	
+
+    ---------------------------------------------------
+    |Results from dataset aves_odb10                   |
+    ---------------------------------------------------
+    |C:92.8%[S:92.6%,D:0.3%],F:2.2%,M:4.9%,n:8338      |
+    |7741    Complete BUSCOs (C)                       |
+    |7718    Complete and single-copy BUSCOs (S)       |
+    |23    Complete and duplicated BUSCOs (D)          |
+    |187    Fragmented BUSCOs (F)                      |
+    |410    Missing BUSCOs (M)                         |
+    |8338    Total BUSCO groups searched               |
+    ---------------------------------------------------
+2026-05-16 19:56:18 INFO:	BUSCO analysis done. Total running time: 4385 seconds
+2026-05-16 19:56:18 INFO:	Results written in /media/inter/mkapun/projects/ArdeaInsignis_PopGen/results/BUSCO_metaeuk/Nycticorax_nycticorax_GCA_023375905.1
+2026-05-16 19:56:18 INFO:	For assistance with interpreting the results, please consult the userguide: https://busco.ezlab.org/busco_userguide.html
+
+2026-05-16 19:56:18 INFO:	Visit this page https://gitlab.com/ezlab/busco#how-to-cite-busco to see how to cite BUSCO
+2026-05-16 19:56:18 INFO:	Thank you for using BUSCO! Anonymous usage data is gathered to improve the tool. You may opt out with --opt-out-run-stats.
+>>> Done: Nycticorax_nycticorax_GCA_023375905.1

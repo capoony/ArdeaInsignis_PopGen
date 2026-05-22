@@ -1,0 +1,50 @@
+[7] RagTag: scaffolding against Egretta eulophotes
+[7] Decompressing assembly...
+Thu May 21 08:45:43 2026 --- VERSION: RagTag v2.1.0
+Thu May 21 08:45:43 2026 --- CMD: ragtag.py scaffold /media/inter/mkapun/projects/ArdeaInsignis_PopGen/data/Egretta_eulophotes/Egretta_eulophotes.fna.gz /media/inter/mkapun/projects/ArdeaInsignis_PopGen/results/denovo/output/ArdeaInsignis_ONT_ILL.fa -o /media/inter/mkapun/projects/ArdeaInsignis_PopGen/results/denovo/results/scaffolding/ragtag -t 200 -u
+Thu May 21 08:45:43 2026 --- INFO: Mapping the query genome to the reference genome
+Thu May 21 08:45:43 2026 --- INFO: Running: minimap2 -x asm5 -t 200 /media/inter/mkapun/projects/ArdeaInsignis_PopGen/data/Egretta_eulophotes/Egretta_eulophotes.fna.gz /media/inter/mkapun/projects/ArdeaInsignis_PopGen/results/denovo/output/ArdeaInsignis_ONT_ILL.fa > /media/inter/mkapun/projects/ArdeaInsignis_PopGen/results/denovo/results/scaffolding/ragtag/ragtag.scaffold.asm.paf 2> /media/inter/mkapun/projects/ArdeaInsignis_PopGen/results/denovo/results/scaffolding/ragtag/ragtag.scaffold.asm.paf.log
+Thu May 21 08:46:16 2026 --- INFO: Finished running : minimap2 -x asm5 -t 200 /media/inter/mkapun/projects/ArdeaInsignis_PopGen/data/Egretta_eulophotes/Egretta_eulophotes.fna.gz /media/inter/mkapun/projects/ArdeaInsignis_PopGen/results/denovo/output/ArdeaInsignis_ONT_ILL.fa > /media/inter/mkapun/projects/ArdeaInsignis_PopGen/results/denovo/results/scaffolding/ragtag/ragtag.scaffold.asm.paf 2> /media/inter/mkapun/projects/ArdeaInsignis_PopGen/results/denovo/results/scaffolding/ragtag/ragtag.scaffold.asm.paf.log
+Thu May 21 08:46:16 2026 --- INFO: Reading whole genome alignments
+Thu May 21 08:46:16 2026 --- INFO: Filtering and merging alignments
+Thu May 21 08:46:16 2026 --- INFO: Ordering and orienting query sequences
+Thu May 21 08:46:16 2026 --- INFO: Writing scaffolds
+Thu May 21 08:46:16 2026 --- INFO: Writing: /media/inter/mkapun/projects/ArdeaInsignis_PopGen/results/denovo/results/scaffolding/ragtag/ragtag.scaffold.agp
+Thu May 21 08:46:23 2026 --- INFO: Running: ragtag_agp2fa.py /media/inter/mkapun/projects/ArdeaInsignis_PopGen/results/denovo/results/scaffolding/ragtag/ragtag.scaffold.agp /media/inter/mkapun/projects/ArdeaInsignis_PopGen/results/denovo/output/ArdeaInsignis_ONT_ILL.fa > /media/inter/mkapun/projects/ArdeaInsignis_PopGen/results/denovo/results/scaffolding/ragtag/ragtag.scaffold.fasta 2> /media/inter/mkapun/projects/ArdeaInsignis_PopGen/results/denovo/results/scaffolding/ragtag/ragtag.scaffold.err
+Thu May 21 08:46:26 2026 --- INFO: Finished running : ragtag_agp2fa.py /media/inter/mkapun/projects/ArdeaInsignis_PopGen/results/denovo/results/scaffolding/ragtag/ragtag.scaffold.agp /media/inter/mkapun/projects/ArdeaInsignis_PopGen/results/denovo/output/ArdeaInsignis_ONT_ILL.fa > /media/inter/mkapun/projects/ArdeaInsignis_PopGen/results/denovo/results/scaffolding/ragtag/ragtag.scaffold.fasta 2> /media/inter/mkapun/projects/ArdeaInsignis_PopGen/results/denovo/results/scaffolding/ragtag/ragtag.scaffold.err
+Thu May 21 08:46:26 2026 --- INFO: Running: ragtag_stats.py /media/inter/mkapun/projects/ArdeaInsignis_PopGen/results/denovo/results/scaffolding/ragtag/ragtag.scaffold.agp /media/inter/mkapun/projects/ArdeaInsignis_PopGen/results/denovo/results/scaffolding/ragtag/ragtag.scaffold.confidence.txt > /media/inter/mkapun/projects/ArdeaInsignis_PopGen/results/denovo/results/scaffolding/ragtag/ragtag.scaffold.stats 2> /media/inter/mkapun/projects/ArdeaInsignis_PopGen/results/denovo/results/scaffolding/ragtag/ragtag.scaffold.err
+Thu May 21 08:46:26 2026 --- INFO: Finished running : ragtag_stats.py /media/inter/mkapun/projects/ArdeaInsignis_PopGen/results/denovo/results/scaffolding/ragtag/ragtag.scaffold.agp /media/inter/mkapun/projects/ArdeaInsignis_PopGen/results/denovo/results/scaffolding/ragtag/ragtag.scaffold.confidence.txt > /media/inter/mkapun/projects/ArdeaInsignis_PopGen/results/denovo/results/scaffolding/ragtag/ragtag.scaffold.stats 2> /media/inter/mkapun/projects/ArdeaInsignis_PopGen/results/denovo/results/scaffolding/ragtag/ragtag.scaffold.err
+Thu May 21 08:46:26 2026 --- INFO: Goodbye
+[7] Done. Stats:
+placed_sequences	placed_bp	unplaced_sequences	unplaced_bp	gap_bp	gap_sequences
+1072	1192563981	613	5517848	103800	1038
+[8] Generating PAF synteny dotplot
+[INFO] Reading PAF: /media/inter/mkapun/projects/ArdeaInsignis_PopGen/results/denovo/results/scaffolding/ragtag/ragtag.scaffold.asm.paf 
+[INFO] Total alignments: 17613 
+[INFO] After filtering (CM refs, alen>=50kb, mapq>=1): 664 
+[INFO] Plotting 664 alignments across 643 contigs and 31 chromosomes
+[INFO] Writing PDF: /media/inter/mkapun/projects/ArdeaInsignis_PopGen/results/denovo/results/scaffolding/ragtag/ragtag_synteny_dotplot.pdf 
+[INFO] Writing PNG: /media/inter/mkapun/projects/ArdeaInsignis_PopGen/results/denovo/results/scaffolding/ragtag/ragtag_synteny_dotplot.png 
+[DONE]
+[8] Done. PDF: /media/inter/mkapun/projects/ArdeaInsignis_PopGen/results/denovo/results/scaffolding/ragtag/ragtag_synteny_dotplot.pdf
+[8b] Generating scaffolded-assembly dotplot (scaffold-level vs reference)
+[M::mm_idx_gen::17.599*1.56] collected minimizers
+[M::mm_idx_gen::21.392*6.36] sorted minimizers
+[M::main::21.392*6.36] loaded/built the index for 45 target sequence(s)
+[M::mm_mapopt_update::23.265*5.93] mid_occ = 53
+[M::mm_idx_stat] kmer size: 19; skip: 19; is_hpc: 0; #seq: 45
+[M::mm_idx_stat::24.901*5.60] distinct minimizers: 111471744 (97.07% are singletons); average occurrences: 1.117; average spacing: 9.986; total length: 1243684996
+[M::worker_pipeline::60.892*3.55] mapped 3 sequences
+[M::worker_pipeline::71.211*3.90] mapped 12 sequences
+[M::worker_pipeline::82.823*3.67] mapped 632 sequences
+[M::main] Version: 2.30-r1287
+[M::main] CMD: minimap2 -x asm5 --secondary=no -t 200 /media/inter/mkapun/projects/ArdeaInsignis_PopGen/data/Egretta_eulophotes/Egretta_eulophotes.fna.gz /media/inter/mkapun/projects/ArdeaInsignis_PopGen/results/denovo/results/scaffolding/ragtag/ragtag.scaffold.fasta
+[M::main] Real time: 83.259 sec; CPU: 304.121 sec; Peak RSS: 10.881 GB
+[INFO] Reading PAF: /media/inter/mkapun/projects/ArdeaInsignis_PopGen/results/denovo/results/scaffolding/ragtag/ragtag.scaffold.vs.ref.paf 
+[INFO] Total alignments: 2949 
+[INFO] After filtering (CM refs, alen>=50kb, mapq>=1): 97 
+[INFO] Plotting 97 alignments across 35 contigs and 31 chromosomes
+[INFO] Writing PDF: /media/inter/mkapun/projects/ArdeaInsignis_PopGen/results/denovo/results/scaffolding/ragtag/ragtag_scaffold_dotplot.pdf 
+[INFO] Writing PNG: /media/inter/mkapun/projects/ArdeaInsignis_PopGen/results/denovo/results/scaffolding/ragtag/ragtag_scaffold_dotplot.png 
+[DONE]
+[8b] Done. PDF: /media/inter/mkapun/projects/ArdeaInsignis_PopGen/results/denovo/results/scaffolding/ragtag/ragtag_scaffold_dotplot.pdf

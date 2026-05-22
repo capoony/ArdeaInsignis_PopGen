@@ -1,0 +1,50 @@
+>>> Running BUSCO for Nyctanassa_violacea_GCA_977969405.1...
+2026-05-15 18:45:54 INFO:	***** Start a BUSCO v6.0.0 analysis, current time: 05/15/2026 18:45:54 *****
+2026-05-15 18:45:54 INFO:	Configuring BUSCO with local environment
+2026-05-15 18:45:54 INFO:	Running genome mode
+2026-05-15 18:45:54 INFO:	Input file is /media/inter/mkapun/projects/ArdeaInsignis_PopGen/data/reference_genomes/Nyctanassa_violacea_GCA_977969405.1/Nyctanassa_violacea_GCA_977969405.1.fna.gz
+2026-05-15 18:46:04 INFO:	Running BUSCO using lineage dataset aves_odb10 (eukaryota, 2024-01-08)
+2026-05-15 18:46:04 INFO:	Running 1 job(s) on bbtools, starting at 05/15/2026 18:46:04
+2026-05-15 18:46:11 INFO:	[bbtools]	1 of 1 task(s) completed
+2026-05-15 18:46:12 INFO:	Running 1 job(s) on miniprot_index, starting at 05/15/2026 18:46:12
+2026-05-15 18:46:37 INFO:	[miniprot_index]	1 of 1 task(s) completed
+2026-05-15 18:46:39 INFO:	Running 1 job(s) on miniprot_align, starting at 05/15/2026 18:46:39
+2026-05-15 18:50:53 INFO:	[miniprot_align]	1 of 1 task(s) completed
+2026-05-15 18:51:07 INFO:	***** Run HMMER on gene sequences *****
+2026-05-15 18:51:38 INFO:	Running 8337 job(s) on hmmsearch, starting at 05/15/2026 18:51:38
+2026-05-15 18:52:21 INFO:	[hmmsearch]	834 of 8337 task(s) completed
+2026-05-15 18:52:35 INFO:	[hmmsearch]	1668 of 8337 task(s) completed
+2026-05-15 18:52:49 INFO:	[hmmsearch]	2502 of 8337 task(s) completed
+2026-05-15 18:53:03 INFO:	[hmmsearch]	3335 of 8337 task(s) completed
+2026-05-15 18:53:17 INFO:	[hmmsearch]	4169 of 8337 task(s) completed
+2026-05-15 18:53:31 INFO:	[hmmsearch]	5003 of 8337 task(s) completed
+2026-05-15 18:53:46 INFO:	[hmmsearch]	5836 of 8337 task(s) completed
+2026-05-15 18:54:00 INFO:	[hmmsearch]	6670 of 8337 task(s) completed
+2026-05-15 18:54:16 INFO:	[hmmsearch]	7504 of 8337 task(s) completed
+2026-05-15 18:54:33 INFO:	[hmmsearch]	8337 of 8337 task(s) completed
+2026-05-15 18:54:43 INFO:	198 candidate overlapping regions found
+2026-05-15 18:54:43 INFO:	90011 exons in total
+2026-05-15 18:55:25 WARNING:	812 of 8250 Complete matches (9.8%) contain internal stop codons in Miniprot gene predictions
+2026-05-15 18:55:26 INFO:	
+
+    -------------------------------------------------------------------------------------------
+    |Results from dataset aves_odb10                                                           |
+    -------------------------------------------------------------------------------------------
+    |C:98.9%[S:97.5%,D:1.4%],F:0.3%,M:0.7%,n:8338,E:9.8%                                       |
+    |8250    Complete BUSCOs (C)    (of which 812 contain internal stop codons)                |
+    |8131    Complete and single-copy BUSCOs (S)                                               |
+    |119    Complete and duplicated BUSCOs (D)                                                 |
+    |28    Fragmented BUSCOs (F)                                                               |
+    |60    Missing BUSCOs (M)                                                                  |
+    |8338    Total BUSCO groups searched                                                       |
+    -------------------------------------------------------------------------------------------
+2026-05-15 18:55:26 INFO:	BUSCO analysis done with WARNING(s). Total running time: 571 seconds
+
+***** Summary of warnings: *****
+2026-05-15 18:55:25 WARNING:busco.busco_tools.hmmer	812 of 8250 Complete matches (9.8%) contain internal stop codons in Miniprot gene predictions
+
+2026-05-15 18:55:26 INFO:	Results written in /media/inter/mkapun/projects/ArdeaInsignis_PopGen/results/BUSCO/Nyctanassa_violacea_GCA_977969405.1
+2026-05-15 18:55:26 INFO:	For assistance with interpreting the results, please consult the userguide: https://busco.ezlab.org/busco_userguide.html
+
+2026-05-15 18:55:26 INFO:	Visit this page https://gitlab.com/ezlab/busco#how-to-cite-busco to see how to cite BUSCO
+2026-05-15 18:55:27 INFO:	Thank you for using BUSCO! Anonymous usage data is gathered to improve the tool. You may opt out with --opt-out-run-stats.

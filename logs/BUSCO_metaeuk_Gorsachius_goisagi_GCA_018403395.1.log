@@ -1,0 +1,62 @@
+>>> Running BUSCO (MetaEuk) for Gorsachius_goisagi_GCA_018403395.1...
+2026-05-16 15:54:47 INFO:	***** Start a BUSCO v6.0.0 analysis, current time: 05/16/2026 15:54:47 *****
+2026-05-16 15:54:47 INFO:	Configuring BUSCO with local environment
+2026-05-16 15:54:47 INFO:	Running genome mode
+2026-05-16 15:54:47 INFO:	Input file is /media/inter/mkapun/projects/ArdeaInsignis_PopGen/data/reference_genomes/Gorsachius_goisagi_GCA_018403395.1/Gorsachius_goisagi_GCA_018403395.1.fna.gz
+2026-05-16 15:54:56 INFO:	Running BUSCO using lineage dataset aves_odb10 (eukaryota, 2024-01-08)
+2026-05-16 15:54:56 INFO:	Running 1 job(s) on bbtools, starting at 05/16/2026 15:54:56
+2026-05-16 15:55:04 INFO:	[bbtools]	1 of 1 task(s) completed
+2026-05-16 15:55:05 INFO:	Running 1 job(s) on metaeuk, starting at 05/16/2026 15:55:05
+2026-05-16 16:19:29 INFO:	[metaeuk]	1 of 1 task(s) completed
+2026-05-16 16:21:11 INFO:	***** Run HMMER on gene sequences *****
+2026-05-16 16:21:11 INFO:	Running 8338 job(s) on hmmsearch, starting at 05/16/2026 16:21:11
+2026-05-16 16:21:36 INFO:	[hmmsearch]	834 of 8338 task(s) completed
+2026-05-16 16:21:53 INFO:	[hmmsearch]	1668 of 8338 task(s) completed
+2026-05-16 16:22:13 INFO:	[hmmsearch]	2502 of 8338 task(s) completed
+2026-05-16 16:22:30 INFO:	[hmmsearch]	3336 of 8338 task(s) completed
+2026-05-16 16:22:47 INFO:	[hmmsearch]	4169 of 8338 task(s) completed
+2026-05-16 16:22:59 INFO:	[hmmsearch]	5003 of 8338 task(s) completed
+2026-05-16 16:23:09 INFO:	[hmmsearch]	5837 of 8338 task(s) completed
+2026-05-16 16:23:18 INFO:	[hmmsearch]	6671 of 8338 task(s) completed
+2026-05-16 16:23:31 INFO:	[hmmsearch]	7505 of 8338 task(s) completed
+2026-05-16 16:23:55 INFO:	[hmmsearch]	8338 of 8338 task(s) completed
+2026-05-16 16:24:22 INFO:	226 candidate overlapping regions found
+2026-05-16 16:24:22 INFO:	81511 exons in total
+2026-05-16 16:25:02 INFO:	Extracting missing and fragmented buscos from the file refseq_db.faa...
+2026-05-16 16:25:29 INFO:	Running 1 job(s) on metaeuk, starting at 05/16/2026 16:25:29
+2026-05-16 17:01:43 INFO:	[metaeuk]	1 of 1 task(s) completed
+2026-05-16 17:01:55 INFO:	***** Run HMMER on gene sequences *****
+2026-05-16 17:01:55 INFO:	Running 932 job(s) on hmmsearch, starting at 05/16/2026 17:01:55
+2026-05-16 17:02:12 INFO:	[hmmsearch]	94 of 932 task(s) completed
+2026-05-16 17:02:39 INFO:	[hmmsearch]	280 of 932 task(s) completed
+2026-05-16 17:02:53 INFO:	[hmmsearch]	373 of 932 task(s) completed
+2026-05-16 17:03:08 INFO:	[hmmsearch]	467 of 932 task(s) completed
+2026-05-16 17:03:23 INFO:	[hmmsearch]	560 of 932 task(s) completed
+2026-05-16 17:03:38 INFO:	[hmmsearch]	653 of 932 task(s) completed
+2026-05-16 17:03:52 INFO:	[hmmsearch]	746 of 932 task(s) completed
+2026-05-16 17:04:06 INFO:	[hmmsearch]	839 of 932 task(s) completed
+2026-05-16 17:04:21 INFO:	[hmmsearch]	932 of 932 task(s) completed
+2026-05-16 17:04:30 INFO:	1191 candidate overlapping regions found
+2026-05-16 17:04:30 INFO:	79175 exons in total
+2026-05-16 17:07:32 INFO:	Results:	C:89.8%[S:89.2%,D:0.6%],F:5.9%,M:4.4%,n:8338	   
+
+2026-05-16 17:08:17 INFO:	
+
+    ---------------------------------------------------
+    |Results from dataset aves_odb10                   |
+    ---------------------------------------------------
+    |C:89.8%[S:89.2%,D:0.6%],F:5.9%,M:4.4%,n:8338      |
+    |7484    Complete BUSCOs (C)                       |
+    |7435    Complete and single-copy BUSCOs (S)       |
+    |49    Complete and duplicated BUSCOs (D)          |
+    |488    Fragmented BUSCOs (F)                      |
+    |366    Missing BUSCOs (M)                         |
+    |8338    Total BUSCO groups searched               |
+    ---------------------------------------------------
+2026-05-16 17:08:17 INFO:	BUSCO analysis done. Total running time: 4410 seconds
+2026-05-16 17:08:17 INFO:	Results written in /media/inter/mkapun/projects/ArdeaInsignis_PopGen/results/BUSCO_metaeuk/Gorsachius_goisagi_GCA_018403395.1
+2026-05-16 17:08:17 INFO:	For assistance with interpreting the results, please consult the userguide: https://busco.ezlab.org/busco_userguide.html
+
+2026-05-16 17:08:17 INFO:	Visit this page https://gitlab.com/ezlab/busco#how-to-cite-busco to see how to cite BUSCO
+2026-05-16 17:08:18 INFO:	Thank you for using BUSCO! Anonymous usage data is gathered to improve the tool. You may opt out with --opt-out-run-stats.
+>>> Done: Gorsachius_goisagi_GCA_018403395.1

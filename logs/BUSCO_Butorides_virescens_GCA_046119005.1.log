@@ -1,0 +1,50 @@
+>>> Running BUSCO for Butorides_virescens_GCA_046119005.1...
+2026-05-15 18:06:00 INFO:	***** Start a BUSCO v6.0.0 analysis, current time: 05/15/2026 18:06:00 *****
+2026-05-15 18:06:00 INFO:	Configuring BUSCO with local environment
+2026-05-15 18:06:00 INFO:	Running genome mode
+2026-05-15 18:06:00 INFO:	Input file is /media/inter/mkapun/projects/ArdeaInsignis_PopGen/data/reference_genomes/Butorides_virescens_GCA_046119005.1/Butorides_virescens_GCA_046119005.1.fna.gz
+2026-05-15 18:06:09 INFO:	Running BUSCO using lineage dataset aves_odb10 (eukaryota, 2024-01-08)
+2026-05-15 18:06:09 INFO:	Running 1 job(s) on bbtools, starting at 05/15/2026 18:06:09
+2026-05-15 18:06:18 INFO:	[bbtools]	1 of 1 task(s) completed
+2026-05-15 18:06:18 INFO:	Running 1 job(s) on miniprot_index, starting at 05/15/2026 18:06:18
+2026-05-15 18:06:47 INFO:	[miniprot_index]	1 of 1 task(s) completed
+2026-05-15 18:06:49 INFO:	Running 1 job(s) on miniprot_align, starting at 05/15/2026 18:06:49
+2026-05-15 18:10:53 INFO:	[miniprot_align]	1 of 1 task(s) completed
+2026-05-15 18:11:03 INFO:	***** Run HMMER on gene sequences *****
+2026-05-15 18:11:30 INFO:	Running 8316 job(s) on hmmsearch, starting at 05/15/2026 18:11:30
+2026-05-15 18:12:14 INFO:	[hmmsearch]	832 of 8316 task(s) completed
+2026-05-15 18:12:28 INFO:	[hmmsearch]	1664 of 8316 task(s) completed
+2026-05-15 18:12:44 INFO:	[hmmsearch]	2495 of 8316 task(s) completed
+2026-05-15 18:12:59 INFO:	[hmmsearch]	3327 of 8316 task(s) completed
+2026-05-15 18:13:15 INFO:	[hmmsearch]	4159 of 8316 task(s) completed
+2026-05-15 18:13:31 INFO:	[hmmsearch]	4990 of 8316 task(s) completed
+2026-05-15 18:13:47 INFO:	[hmmsearch]	5822 of 8316 task(s) completed
+2026-05-15 18:14:02 INFO:	[hmmsearch]	6653 of 8316 task(s) completed
+2026-05-15 18:14:19 INFO:	[hmmsearch]	7485 of 8316 task(s) completed
+2026-05-15 18:14:37 INFO:	[hmmsearch]	8316 of 8316 task(s) completed
+2026-05-15 18:14:51 INFO:	195 candidate overlapping regions found
+2026-05-15 18:14:51 INFO:	88679 exons in total
+2026-05-15 18:15:29 WARNING:	791 of 8158 Complete matches (9.7%) contain internal stop codons in Miniprot gene predictions
+2026-05-15 18:15:30 INFO:	
+
+    -------------------------------------------------------------------------------------------
+    |Results from dataset aves_odb10                                                           |
+    -------------------------------------------------------------------------------------------
+    |C:97.8%[S:97.7%,D:0.1%],F:0.3%,M:1.8%,n:8338,E:9.7%                                       |
+    |8158    Complete BUSCOs (C)    (of which 791 contain internal stop codons)                |
+    |8147    Complete and single-copy BUSCOs (S)                                               |
+    |11    Complete and duplicated BUSCOs (D)                                                  |
+    |27    Fragmented BUSCOs (F)                                                               |
+    |153    Missing BUSCOs (M)                                                                 |
+    |8338    Total BUSCO groups searched                                                       |
+    -------------------------------------------------------------------------------------------
+2026-05-15 18:15:30 INFO:	BUSCO analysis done with WARNING(s). Total running time: 570 seconds
+
+***** Summary of warnings: *****
+2026-05-15 18:15:29 WARNING:busco.busco_tools.hmmer	791 of 8158 Complete matches (9.7%) contain internal stop codons in Miniprot gene predictions
+
+2026-05-15 18:15:30 INFO:	Results written in /media/inter/mkapun/projects/ArdeaInsignis_PopGen/results/BUSCO/Butorides_virescens_GCA_046119005.1
+2026-05-15 18:15:30 INFO:	For assistance with interpreting the results, please consult the userguide: https://busco.ezlab.org/busco_userguide.html
+
+2026-05-15 18:15:30 INFO:	Visit this page https://gitlab.com/ezlab/busco#how-to-cite-busco to see how to cite BUSCO
+2026-05-15 18:15:31 INFO:	Thank you for using BUSCO! Anonymous usage data is gathered to improve the tool. You may opt out with --opt-out-run-stats.

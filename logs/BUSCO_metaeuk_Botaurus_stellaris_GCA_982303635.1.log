@@ -1,0 +1,64 @@
+>>> Running BUSCO (MetaEuk) for Botaurus_stellaris_GCA_982303635.1...
+2026-05-17 13:00:31 INFO:	***** Start a BUSCO v6.0.0 analysis, current time: 05/17/2026 13:00:31 *****
+2026-05-17 13:00:31 INFO:	Configuring BUSCO with local environment
+2026-05-17 13:00:31 INFO:	Running genome mode
+2026-05-17 13:00:31 INFO:	'Force' option selected; overwriting previous results directory
+2026-05-17 13:01:03 INFO:	Input file is /media/inter/mkapun/projects/ArdeaInsignis_PopGen/data/reference_genomes/Botaurus_stellaris_GCA_982303635.1/Botaurus_stellaris_GCA_982303635.1.fna.gz
+2026-05-17 13:01:12 INFO:	Running BUSCO using lineage dataset aves_odb10 (eukaryota, 2024-01-08)
+2026-05-17 13:01:12 INFO:	Running 1 job(s) on bbtools, starting at 05/17/2026 13:01:12
+2026-05-17 13:01:20 INFO:	[bbtools]	1 of 1 task(s) completed
+2026-05-17 13:01:21 INFO:	Running 1 job(s) on metaeuk, starting at 05/17/2026 13:01:21
+2026-05-17 13:22:28 INFO:	[metaeuk]	1 of 1 task(s) completed
+2026-05-17 13:24:22 INFO:	***** Run HMMER on gene sequences *****
+2026-05-17 13:24:22 INFO:	Running 8338 job(s) on hmmsearch, starting at 05/17/2026 13:24:22
+2026-05-17 13:24:35 INFO:	[hmmsearch]	834 of 8338 task(s) completed
+2026-05-17 13:24:42 INFO:	[hmmsearch]	1668 of 8338 task(s) completed
+2026-05-17 13:24:50 INFO:	[hmmsearch]	2502 of 8338 task(s) completed
+2026-05-17 13:24:57 INFO:	[hmmsearch]	3336 of 8338 task(s) completed
+2026-05-17 13:25:05 INFO:	[hmmsearch]	4169 of 8338 task(s) completed
+2026-05-17 13:25:11 INFO:	[hmmsearch]	5003 of 8338 task(s) completed
+2026-05-17 13:25:18 INFO:	[hmmsearch]	5837 of 8338 task(s) completed
+2026-05-17 13:25:25 INFO:	[hmmsearch]	6671 of 8338 task(s) completed
+2026-05-17 13:25:36 INFO:	[hmmsearch]	7505 of 8338 task(s) completed
+2026-05-17 13:25:53 INFO:	[hmmsearch]	8338 of 8338 task(s) completed
+2026-05-17 13:26:15 INFO:	21 candidate overlapping regions found
+2026-05-17 13:26:15 INFO:	54186 exons in total
+2026-05-17 13:26:20 INFO:	Extracting missing and fragmented buscos from the file refseq_db.faa...
+2026-05-17 13:27:42 INFO:	Running 1 job(s) on metaeuk, starting at 05/17/2026 13:27:42
+2026-05-17 14:21:04 INFO:	[metaeuk]	1 of 1 task(s) completed
+2026-05-17 14:21:57 INFO:	***** Run HMMER on gene sequences *****
+2026-05-17 14:21:57 INFO:	Running 3357 job(s) on hmmsearch, starting at 05/17/2026 14:21:57
+2026-05-17 14:22:17 INFO:	[hmmsearch]	336 of 3357 task(s) completed
+2026-05-17 14:22:34 INFO:	[hmmsearch]	672 of 3357 task(s) completed
+2026-05-17 14:22:53 INFO:	[hmmsearch]	1008 of 3357 task(s) completed
+2026-05-17 14:23:09 INFO:	[hmmsearch]	1343 of 3357 task(s) completed
+2026-05-17 14:23:26 INFO:	[hmmsearch]	1679 of 3357 task(s) completed
+2026-05-17 14:23:42 INFO:	[hmmsearch]	2015 of 3357 task(s) completed
+2026-05-17 14:23:57 INFO:	[hmmsearch]	2350 of 3357 task(s) completed
+2026-05-17 14:24:12 INFO:	[hmmsearch]	2686 of 3357 task(s) completed
+2026-05-17 14:24:28 INFO:	[hmmsearch]	3022 of 3357 task(s) completed
+2026-05-17 14:24:45 INFO:	[hmmsearch]	3357 of 3357 task(s) completed
+2026-05-17 14:24:58 INFO:	2462 candidate overlapping regions found
+2026-05-17 14:24:58 INFO:	55330 exons in total
+2026-05-17 14:31:47 INFO:	Results:	C:60.1%[S:60.0%,D:0.2%],F:21.8%,M:18.0%,n:8338	   
+
+2026-05-17 14:32:38 INFO:	
+
+    ----------------------------------------------------
+    |Results from dataset aves_odb10                    |
+    ----------------------------------------------------
+    |C:60.1%[S:60.0%,D:0.2%],F:21.8%,M:18.0%,n:8338     |
+    |5014    Complete BUSCOs (C)                        |
+    |4999    Complete and single-copy BUSCOs (S)        |
+    |15    Complete and duplicated BUSCOs (D)           |
+    |1821    Fragmented BUSCOs (F)                      |
+    |1503    Missing BUSCOs (M)                         |
+    |8338    Total BUSCO groups searched                |
+    ----------------------------------------------------
+2026-05-17 14:32:38 INFO:	BUSCO analysis done. Total running time: 5495 seconds
+2026-05-17 14:32:38 INFO:	Results written in /media/inter/mkapun/projects/ArdeaInsignis_PopGen/results/BUSCO_metaeuk/Botaurus_stellaris_GCA_982303635.1
+2026-05-17 14:32:38 INFO:	For assistance with interpreting the results, please consult the userguide: https://busco.ezlab.org/busco_userguide.html
+
+2026-05-17 14:32:38 INFO:	Visit this page https://gitlab.com/ezlab/busco#how-to-cite-busco to see how to cite BUSCO
+2026-05-17 14:32:38 INFO:	Thank you for using BUSCO! Anonymous usage data is gathered to improve the tool. You may opt out with --opt-out-run-stats.
+>>> Done: Botaurus_stellaris_GCA_982303635.1

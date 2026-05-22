@@ -1,0 +1,50 @@
+>>> Running BUSCO for Gorsachius_magnificus_GCA_034008185.1...
+2026-05-15 18:34:56 INFO:	***** Start a BUSCO v6.0.0 analysis, current time: 05/15/2026 18:34:56 *****
+2026-05-15 18:34:56 INFO:	Configuring BUSCO with local environment
+2026-05-15 18:34:56 INFO:	Running genome mode
+2026-05-15 18:34:56 INFO:	Input file is /media/inter/mkapun/projects/ArdeaInsignis_PopGen/data/reference_genomes/Gorsachius_magnificus_GCA_034008185.1/Gorsachius_magnificus_GCA_034008185.1.fna.gz
+2026-05-15 18:35:07 INFO:	Running BUSCO using lineage dataset aves_odb10 (eukaryota, 2024-01-08)
+2026-05-15 18:35:07 INFO:	Running 1 job(s) on bbtools, starting at 05/15/2026 18:35:07
+2026-05-15 18:35:13 INFO:	[bbtools]	1 of 1 task(s) completed
+2026-05-15 18:35:14 INFO:	Running 1 job(s) on miniprot_index, starting at 05/15/2026 18:35:14
+2026-05-15 18:35:36 INFO:	[miniprot_index]	1 of 1 task(s) completed
+2026-05-15 18:35:37 INFO:	Running 1 job(s) on miniprot_align, starting at 05/15/2026 18:35:37
+2026-05-15 18:39:27 INFO:	[miniprot_align]	1 of 1 task(s) completed
+2026-05-15 18:39:39 INFO:	***** Run HMMER on gene sequences *****
+2026-05-15 18:40:05 INFO:	Running 8326 job(s) on hmmsearch, starting at 05/15/2026 18:40:05
+2026-05-15 18:40:54 INFO:	[hmmsearch]	833 of 8326 task(s) completed
+2026-05-15 18:41:11 INFO:	[hmmsearch]	1666 of 8326 task(s) completed
+2026-05-15 18:41:31 INFO:	[hmmsearch]	2498 of 8326 task(s) completed
+2026-05-15 18:41:53 INFO:	[hmmsearch]	3331 of 8326 task(s) completed
+2026-05-15 18:42:10 INFO:	[hmmsearch]	4164 of 8326 task(s) completed
+2026-05-15 18:42:24 INFO:	[hmmsearch]	4996 of 8326 task(s) completed
+2026-05-15 18:42:38 INFO:	[hmmsearch]	5829 of 8326 task(s) completed
+2026-05-15 18:42:52 INFO:	[hmmsearch]	6661 of 8326 task(s) completed
+2026-05-15 18:43:06 INFO:	[hmmsearch]	7494 of 8326 task(s) completed
+2026-05-15 18:43:21 INFO:	[hmmsearch]	8326 of 8326 task(s) completed
+2026-05-15 18:43:31 INFO:	189 candidate overlapping regions found
+2026-05-15 18:43:31 INFO:	89494 exons in total
+2026-05-15 18:44:06 WARNING:	807 of 8243 Complete matches (9.8%) contain internal stop codons in Miniprot gene predictions
+2026-05-15 18:44:07 INFO:	
+
+    -------------------------------------------------------------------------------------------
+    |Results from dataset aves_odb10                                                           |
+    -------------------------------------------------------------------------------------------
+    |C:98.9%[S:98.8%,D:0.1%],F:0.1%,M:1.0%,n:8338,E:9.8%                                       |
+    |8243    Complete BUSCOs (C)    (of which 807 contain internal stop codons)                |
+    |8236    Complete and single-copy BUSCOs (S)                                               |
+    |7    Complete and duplicated BUSCOs (D)                                                   |
+    |9    Fragmented BUSCOs (F)                                                                |
+    |86    Missing BUSCOs (M)                                                                  |
+    |8338    Total BUSCO groups searched                                                       |
+    -------------------------------------------------------------------------------------------
+2026-05-15 18:44:07 INFO:	BUSCO analysis done with WARNING(s). Total running time: 551 seconds
+
+***** Summary of warnings: *****
+2026-05-15 18:44:06 WARNING:busco.busco_tools.hmmer	807 of 8243 Complete matches (9.8%) contain internal stop codons in Miniprot gene predictions
+
+2026-05-15 18:44:07 INFO:	Results written in /media/inter/mkapun/projects/ArdeaInsignis_PopGen/results/BUSCO/Gorsachius_magnificus_GCA_034008185.1
+2026-05-15 18:44:07 INFO:	For assistance with interpreting the results, please consult the userguide: https://busco.ezlab.org/busco_userguide.html
+
+2026-05-15 18:44:07 INFO:	Visit this page https://gitlab.com/ezlab/busco#how-to-cite-busco to see how to cite BUSCO
+2026-05-15 18:44:08 INFO:	Thank you for using BUSCO! Anonymous usage data is gathered to improve the tool. You may opt out with --opt-out-run-stats.

@@ -1,0 +1,19 @@
+# This file was produced by: bcftools roh(1.16-28-gcd491e1+htslib-1.16-19-gd7f6579)
+# The command line was:	bcftools roh --AF-dflt 0.4 --output-type r --output /media/inter/mkapun/projects/ArdeaInsignis_PopGen/results/PopGen/ROH/roh/Ains_04.roh /media/inter/mkapun/projects/ArdeaInsignis_PopGen/results/PopGen/ROH/vcf/Ains_04.vcf.gz
+#
+# RG	[2]Sample	[3]Chromosome	[4]Start	[5]End	[6]Length (bp)	[7]Number of markers	[8]Quality (average fwd-bwd phred score)
+RG	Ains_04	CM150890.1_RagTag	56361720	57476981	1115262	21	43.2
+RG	Ains_04	CM150893.1_RagTag	1508785	1993160	484376	14	5.1
+RG	Ains_04	contig_1047_RagTag	379	385	7	2	7.5
+RG	Ains_04	contig_1065_RagTag	608	795	188	4	15.7
+RG	Ains_04	contig_1092_RagTag	17874	20716	2843	23	58.2
+RG	Ains_04	contig_1435_RagTag	728	728	1	1	3.0
+RG	Ains_04	contig_1575_RagTag	23709	29160	5452	38	28.3
+RG	Ains_04	contig_1685_RagTag	1460	1460	1	1	3.0
+RG	Ains_04	contig_178_RagTag	237	237	1	1	3.0
+RG	Ains_04	contig_1854_RagTag	536	3055	2520	6	23.6
+RG	Ains_04	contig_1918_RagTag	1494	5130	3637	5	19.6
+RG	Ains_04	contig_1958_RagTag	231	491	261	9	6.3
+RG	Ains_04	contig_2102_RagTag	13528	29281	15754	77	78.3
+RG	Ains_04	contig_223_RagTag	36	36	1	1	3.0
+RG	Ains_04	contig_816_RagTag	453	675	223	2	7.5

@@ -1,0 +1,5 @@
+Step 5: Bootstrap replicates for Ains_04...
+  splitfa OK: -rw-rw-r-- 1 mkapun phylo 12M 22. Mai 07:45 /media/inter/mkapun/projects/ArdeaInsignis_PopGen/results/PopGen/PSMC/psmcfa/Ains_04_split.psmcfa
+  A_default: running 100 replicates (0 already done)
+  C_split4: running 100 replicates (0 already done)
+  B_split2: running 100 replicates (0 already done)

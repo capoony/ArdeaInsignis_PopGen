@@ -1,0 +1,50 @@
+>>> Running BUSCO for Bubulcus_ibis_GCA_056578205.1...
+2026-05-15 17:56:09 INFO:	***** Start a BUSCO v6.0.0 analysis, current time: 05/15/2026 17:56:09 *****
+2026-05-15 17:56:09 INFO:	Configuring BUSCO with local environment
+2026-05-15 17:56:09 INFO:	Running genome mode
+2026-05-15 17:56:09 INFO:	Input file is /media/inter/mkapun/projects/ArdeaInsignis_PopGen/data/reference_genomes/Bubulcus_ibis_GCA_056578205.1/Bubulcus_ibis_GCA_056578205.1.fna.gz
+2026-05-15 17:56:18 INFO:	Running BUSCO using lineage dataset aves_odb10 (eukaryota, 2024-01-08)
+2026-05-15 17:56:18 INFO:	Running 1 job(s) on bbtools, starting at 05/15/2026 17:56:18
+2026-05-15 17:56:26 INFO:	[bbtools]	1 of 1 task(s) completed
+2026-05-15 17:56:26 INFO:	Running 1 job(s) on miniprot_index, starting at 05/15/2026 17:56:26
+2026-05-15 17:56:53 INFO:	[miniprot_index]	1 of 1 task(s) completed
+2026-05-15 17:56:55 INFO:	Running 1 job(s) on miniprot_align, starting at 05/15/2026 17:56:55
+2026-05-15 18:01:13 INFO:	[miniprot_align]	1 of 1 task(s) completed
+2026-05-15 18:01:25 INFO:	***** Run HMMER on gene sequences *****
+2026-05-15 18:01:51 INFO:	Running 8337 job(s) on hmmsearch, starting at 05/15/2026 18:01:51
+2026-05-15 18:02:37 INFO:	[hmmsearch]	834 of 8337 task(s) completed
+2026-05-15 18:02:52 INFO:	[hmmsearch]	1668 of 8337 task(s) completed
+2026-05-15 18:03:07 INFO:	[hmmsearch]	2502 of 8337 task(s) completed
+2026-05-15 18:03:23 INFO:	[hmmsearch]	3335 of 8337 task(s) completed
+2026-05-15 18:03:39 INFO:	[hmmsearch]	4169 of 8337 task(s) completed
+2026-05-15 18:03:55 INFO:	[hmmsearch]	5003 of 8337 task(s) completed
+2026-05-15 18:04:10 INFO:	[hmmsearch]	5836 of 8337 task(s) completed
+2026-05-15 18:04:25 INFO:	[hmmsearch]	6670 of 8337 task(s) completed
+2026-05-15 18:04:42 INFO:	[hmmsearch]	7504 of 8337 task(s) completed
+2026-05-15 18:05:00 INFO:	[hmmsearch]	8337 of 8337 task(s) completed
+2026-05-15 18:05:15 INFO:	155 candidate overlapping regions found
+2026-05-15 18:05:15 INFO:	88335 exons in total
+2026-05-15 18:05:48 WARNING:	792 of 8173 Complete matches (9.7%) contain internal stop codons in Miniprot gene predictions
+2026-05-15 18:05:49 INFO:	
+
+    -------------------------------------------------------------------------------------------
+    |Results from dataset aves_odb10                                                           |
+    -------------------------------------------------------------------------------------------
+    |C:98.0%[S:97.8%,D:0.3%],F:1.0%,M:0.9%,n:8338,E:9.7%                                       |
+    |8173    Complete BUSCOs (C)    (of which 792 contain internal stop codons)                |
+    |8152    Complete and single-copy BUSCOs (S)                                               |
+    |21    Complete and duplicated BUSCOs (D)                                                  |
+    |87    Fragmented BUSCOs (F)                                                               |
+    |78    Missing BUSCOs (M)                                                                  |
+    |8338    Total BUSCO groups searched                                                       |
+    -------------------------------------------------------------------------------------------
+2026-05-15 18:05:49 INFO:	BUSCO analysis done with WARNING(s). Total running time: 580 seconds
+
+***** Summary of warnings: *****
+2026-05-15 18:05:48 WARNING:busco.busco_tools.hmmer	792 of 8173 Complete matches (9.7%) contain internal stop codons in Miniprot gene predictions
+
+2026-05-15 18:05:49 INFO:	Results written in /media/inter/mkapun/projects/ArdeaInsignis_PopGen/results/BUSCO/Bubulcus_ibis_GCA_056578205.1
+2026-05-15 18:05:49 INFO:	For assistance with interpreting the results, please consult the userguide: https://busco.ezlab.org/busco_userguide.html
+
+2026-05-15 18:05:49 INFO:	Visit this page https://gitlab.com/ezlab/busco#how-to-cite-busco to see how to cite BUSCO
+2026-05-15 18:05:50 INFO:	Thank you for using BUSCO! Anonymous usage data is gathered to improve the tool. You may opt out with --opt-out-run-stats.

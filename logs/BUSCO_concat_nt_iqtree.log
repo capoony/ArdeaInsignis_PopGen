@@ -1,0 +1,326 @@
+===================================================================
+IQ-TREE NT supermatrix analysis (GTR+G, no per-gene partitions)
+===================================================================
+Input:   /media/inter/mkapun/projects/ArdeaInsignis_PopGen/results/phylogeny/BUSCO_concat_nt/supermatrix/supermatrix.fasta
+Model:   GTR+G
+Threads: 200
+
+IQ-TREE version 3.0.1 for Linux x86 64-bit built Jul  9 2025
+Developed by Bui Quang Minh, Thomas Wong, Nhan Ly-Trong, Huaiyan Ren
+Contributed by Lam-Tung Nguyen, Dominik Schrempf, Chris Bielow,
+Olga Chernomor, Michael Woodhams, Diep Thi Hoang, Heiko Schmidt
+
+Host:    nhm-phylo2 (AVX2, FMA3, 2003 GB RAM)
+Command: iqtree -s /media/inter/mkapun/projects/ArdeaInsignis_PopGen/results/phylogeny/BUSCO_concat_nt/supermatrix/supermatrix.fasta -m GTR+G -bb 1000 -alrt 1000 -o Ciconia_ciconia_GCA_977020515.1 -T 200 --prefix /media/inter/mkapun/projects/ArdeaInsignis_PopGen/results/phylogeny/BUSCO_concat_nt/trees/busco_concat_nt --redo
+Seed:    920780 (Using SPRNG - Scalable Parallel Random Number Generator)
+Time:    Sun May 17 17:26:11 2026
+Kernel:  AVX+FMA - 200 threads (256 CPU cores detected)
+
+Reading alignment file /media/inter/mkapun/projects/ArdeaInsignis_PopGen/results/phylogeny/BUSCO_concat_nt/supermatrix/supermatrix.fasta ... Fasta format detected
+Reading fasta file: done in 0.808912 secs using 87% CPU
+Alignment most likely contains DNA/RNA sequences
+Constructing alignment: done in 16.7886 secs using 9.758% CPU
+WARNING: 3359 sites contain only gaps or ambiguous characters.
+Alignment has 26 sequences with 2369967 columns, 144586 distinct patterns
+233457 parsimony-informative, 144176 singleton sites, 1992334 constant sites
+                                         Gap/Ambiguity  Composition  p-value
+Analyzing sequences: done in 0.00603529 secs using 1.957e+04% CPU
+   1  Ardea_cinerea_GCA_982553185.1              9.05%    failed      0.00%
+   2  Ardea_insignis                             8.18%    failed      0.00%
+   3  Ardea_purpurea_GCA_055773235.1            26.85%    failed      0.00%
+   4  Botaurus_lentiginosus_GCA_045838445.1     11.38%    passed     16.40%
+   5  Botaurus_lentiginosus_GCA_982554215.1     11.38%    passed     16.40%
+   6  Botaurus_stellaris_GCA_045838505.1        22.92%    failed      0.00%
+   7  Botaurus_stellaris_GCA_982303635.1        22.92%    failed      0.00%
+   8  Bubulcus_ibis_GCA_056578205.1             11.20%    failed      0.00%
+   9  Bubulcus_ibis_GCA_982554245.1             11.20%    failed      0.00%
+  10  Butorides_virescens_GCA_017310255.1       10.35%    failed      0.00%
+  11  Butorides_virescens_GCA_046118985.1        8.23%    failed      0.00%
+  12  Butorides_virescens_GCA_046119005.1        8.26%    failed      0.00%
+  13  Ciconia_ciconia_GCA_977020515.1            8.07%    failed      0.00%
+  14  Cochlearius_cochlearius_GCA_013396365.1    9.55%    failed      0.00%
+  15  Egretta_eulophotes_GCA_056459225.1         8.14%    failed      0.00%
+  16  Egretta_garzetta_GCA_000687185.1          12.17%    failed      0.00%
+  17  Egretta_garzetta_GCF_000687185.1          12.17%    failed      0.00%
+  18  Gorsachius_goisagi_GCA_018403395.1        13.34%    failed      0.00%
+  19  Gorsachius_magnificus_GCA_032599265.1      8.21%    failed      0.00%
+  20  Gorsachius_magnificus_GCA_034008185.1      9.34%    failed      0.00%
+  21  Ixobrychus_minutus_GCA_982553165.1        10.05%    failed      0.00%
+  22  Nyctanassa_violacea_GCA_055773095.1       11.26%    failed      0.00%
+  23  Nyctanassa_violacea_GCA_977969405.1       11.26%    failed      0.00%
+  24  Nycticorax_nycticorax_GCA_023375905.1      9.49%    failed      0.00%
+  25  Nycticorax_nycticorax_GCA_056578485.1     14.67%    failed      0.00%
+  26  Nycticorax_nycticorax_GCA_982554545.1     14.67%    failed      0.00%
+****  TOTAL                                     12.09%  24 sequences failed composition chi2 test (p-value<5%; df=3)
+NOTE: minimal branch length is reduced to 0.000000042195 for long alignment
+NOTE: Botaurus_lentiginosus_GCA_982554215.1 is identical to Botaurus_lentiginosus_GCA_045838445.1 but kept for subsequent analysis
+NOTE: Botaurus_stellaris_GCA_982303635.1 is identical to Botaurus_stellaris_GCA_045838505.1 but kept for subsequent analysis
+NOTE: Bubulcus_ibis_GCA_982554245.1 is identical to Bubulcus_ibis_GCA_056578205.1 but kept for subsequent analysis
+NOTE: Egretta_garzetta_GCF_000687185.1 is identical to Egretta_garzetta_GCA_000687185.1 but kept for subsequent analysis
+NOTE: Nyctanassa_violacea_GCA_977969405.1 is identical to Nyctanassa_violacea_GCA_055773095.1 but kept for subsequent analysis
+NOTE: Nycticorax_nycticorax_GCA_982554545.1 is identical to Nycticorax_nycticorax_GCA_056578485.1 but kept for subsequent analysis
+Checking for duplicate sequences: done in 0.0798883 secs using 3104% CPU
+
+Create initial parsimony tree by phylogenetic likelihood library (PLL)... 0.805 seconds
+Generating 1000 samples for ultrafast bootstrap (seed: 920780)...
+
+NOTE: 1039 MB RAM (1 GB) is required!
+Estimate model parameters (epsilon = 0.100)
+1. Initial log-likelihood: -7190440.234
+2. Current log-likelihood: -6951265.363
+3. Current log-likelihood: -6948578.565
+4. Current log-likelihood: -6948547.863
+5. Current log-likelihood: -6948546.228
+6. Current log-likelihood: -6948545.167
+7. Current log-likelihood: -6948544.258
+8. Current log-likelihood: -6948543.441
+9. Current log-likelihood: -6948542.716
+10. Current log-likelihood: -6948542.053
+11. Current log-likelihood: -6948541.463
+12. Current log-likelihood: -6948540.920
+13. Current log-likelihood: -6948540.438
+14. Current log-likelihood: -6948539.992
+15. Current log-likelihood: -6948539.598
+16. Current log-likelihood: -6948539.230
+17. Current log-likelihood: -6948538.906
+18. Current log-likelihood: -6948538.603
+19. Current log-likelihood: -6948538.337
+20. Current log-likelihood: -6948538.087
+21. Current log-likelihood: -6948537.868
+22. Current log-likelihood: -6948537.660
+23. Current log-likelihood: -6948537.480
+24. Current log-likelihood: -6948537.308
+25. Current log-likelihood: -6948537.159
+26. Current log-likelihood: -6948537.016
+27. Current log-likelihood: -6948536.893
+28. Current log-likelihood: -6948536.774
+29. Current log-likelihood: -6948536.672
+Optimal log-likelihood: -6948536.572
+Rate parameters:  A-C: 0.91940  A-G: 2.91870  A-T: 0.72298  C-G: 1.25567  C-T: 3.64684  G-T: 1.00000
+Base frequencies:  A: 0.283  C: 0.231  G: 0.246  T: 0.239
+Gamma shape alpha: 0.100
+Parameters optimization took 29 rounds (14.043 sec)
+Wrote distance file to... 
+Computing ML distances based on estimated model parameters...
+Calculating distance matrix: done in 0.0143481 secs using 9988% CPU
+Computing ML distances took 0.033482 sec (of wall-clock time) 4.575403 sec (of CPU time)
+Setting up auxiliary I and S matrices: done in 0.0951823 secs using 5999% CPU
+Constructing RapidNJ tree: done in 2.87457 secs using 5858% CPU
+Computing RapidNJ tree took 2.970224 sec (of wall-clock time) 174.106601 sec (of CPU time)
+Log-likelihood of RapidNJ tree: -6969192.336
+--------------------------------------------------------------------
+|             INITIALIZING CANDIDATE TREE SET                      |
+--------------------------------------------------------------------
+Generating 98 parsimony trees... 79.780 second
+Computing log-likelihood of 98 initial trees ... 12.941 seconds
+Current best score: -6948536.572
+
+Do NNI search on 20 best initial trees
+Optimizing NNI: done in 0.869701 secs using 1.941e+04% CPU
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 1: -6948536.487
+Optimizing NNI: done in 1.23411 secs using 1.983e+04% CPU
+Optimizing NNI: done in 1.95267 secs using 1.983e+04% CPU
+Optimizing NNI: done in 3.05175 secs using 1.984e+04% CPU
+Optimizing NNI: done in 3.04283 secs using 1.984e+04% CPU
+Optimizing NNI: done in 4.10418 secs using 1.984e+04% CPU
+Optimizing NNI: done in 2.0769 secs using 1.985e+04% CPU
+Optimizing NNI: done in 2.99692 secs using 1.985e+04% CPU
+Optimizing NNI: done in 1.7425 secs using 1.946e+04% CPU
+Optimizing NNI: done in 1.69353 secs using 1.984e+04% CPU
+Iteration 10 / LogL: -6948764.819 / Time: 0h:2m:26s
+Optimizing NNI: done in 2.8109 secs using 1.983e+04% CPU
+Optimizing NNI: done in 2.20715 secs using 1.984e+04% CPU
+Optimizing NNI: done in 2.88588 secs using 1.984e+04% CPU
+Optimizing NNI: done in 2.95145 secs using 1.984e+04% CPU
+Optimizing NNI: done in 2.88081 secs using 1.984e+04% CPU
+Optimizing NNI: done in 3.78255 secs using 1.984e+04% CPU
+Optimizing NNI: done in 3.51218 secs using 1.984e+04% CPU
+Optimizing NNI: done in 2.72455 secs using 1.983e+04% CPU
+Optimizing NNI: done in 1.79639 secs using 1.984e+04% CPU
+Optimizing NNI: done in 2.92301 secs using 1.984e+04% CPU
+Iteration 20 / LogL: -6948538.422 / Time: 0h:2m:55s
+Finish initializing candidate tree set (3)
+Current best tree score: -6948536.487 / CPU time: 144.749
+Number of iterations: 20
+--------------------------------------------------------------------
+|               OPTIMIZING CANDIDATE TREE SET                      |
+--------------------------------------------------------------------
+Optimizing NNI: done in 1.82335 secs using 1.986e+04% CPU
+Optimizing NNI: done in 2.22319 secs using 1.987e+04% CPU
+Optimizing NNI: done in 2.02016 secs using 1.986e+04% CPU
+Optimizing NNI: done in 2.32549 secs using 1.986e+04% CPU
+Optimizing NNI: done in 2.77764 secs using 1.971e+04% CPU
+Optimizing NNI: done in 2.79252 secs using 1.979e+04% CPU
+Optimizing NNI: done in 2.82885 secs using 1.987e+04% CPU
+Optimizing NNI: done in 2.22923 secs using 1.987e+04% CPU
+Optimizing NNI: done in 2.75264 secs using 1.988e+04% CPU
+Optimizing NNI: done in 2.4818 secs using 1.986e+04% CPU
+Iteration 30 / LogL: -6948613.647 / Time: 0h:3m:19s (0h:8m:6s left)
+Optimizing NNI: done in 1.3427 secs using 1.986e+04% CPU
+Optimizing NNI: done in 1.81857 secs using 1.986e+04% CPU
+Optimizing NNI: done in 2.47747 secs using 1.986e+04% CPU
+Optimizing NNI: done in 2.74679 secs using 1.986e+04% CPU
+Optimizing NNI: done in 2.5859 secs using 1.987e+04% CPU
+Optimizing NNI: done in 4.73868 secs using 1.987e+04% CPU
+Optimizing NNI: done in 2.67048 secs using 1.986e+04% CPU
+Optimizing NNI: done in 2.475 secs using 1.986e+04% CPU
+Optimizing NNI: done in 2.97947 secs using 1.986e+04% CPU
+Optimizing NNI: done in 4.11591 secs using 1.986e+04% CPU
+Iteration 40 / LogL: -6949503.272 / Time: 0h:3m:48s (0h:5m:55s left)
+Optimizing NNI: done in 2.73422 secs using 1.986e+04% CPU
+Optimizing NNI: done in 2.68883 secs using 1.986e+04% CPU
+Optimizing NNI: done in 2.73816 secs using 1.986e+04% CPU
+Optimizing NNI: done in 2.38639 secs using 1.986e+04% CPU
+Optimizing NNI: done in 4.31397 secs using 1.986e+04% CPU
+Optimizing NNI: done in 2.39149 secs using 1.987e+04% CPU
+Optimizing NNI: done in 3.83126 secs using 1.986e+04% CPU
+Optimizing NNI: done in 2.36548 secs using 1.986e+04% CPU
+Optimizing NNI: done in 2.86907 secs using 1.986e+04% CPU
+Optimizing NNI: done in 2.64774 secs using 1.987e+04% CPU
+Iteration 50 / LogL: -6949503.388 / Time: 0h:4m:17s (0h:4m:26s left)
+Log-likelihood cutoff on original alignment: -6948721.873
+Optimizing NNI: done in 2.77731 secs using 1.986e+04% CPU
+Optimizing NNI: done in 2.45802 secs using 1.987e+04% CPU
+Optimizing NNI: done in 3.5061 secs using 1.987e+04% CPU
+Optimizing NNI: done in 3.24728 secs using 1.973e+04% CPU
+Optimizing NNI: done in 2.21337 secs using 1.987e+04% CPU
+Optimizing NNI: done in 2.29566 secs using 1.987e+04% CPU
+Optimizing NNI: done in 2.3405 secs using 1.987e+04% CPU
+Optimizing NNI: done in 3.77978 secs using 1.958e+04% CPU
+Optimizing NNI: done in 2.2502 secs using 1.987e+04% CPU
+Optimizing NNI: done in 4.2272 secs using 1.987e+04% CPU
+Iteration 60 / LogL: -6949503.174 / Time: 0h:4m:46s (0h:3m:18s left)
+Optimizing NNI: done in 2.24293 secs using 1.986e+04% CPU
+Optimizing NNI: done in 2.34936 secs using 1.987e+04% CPU
+Optimizing NNI: done in 2.99761 secs using 1.987e+04% CPU
+Optimizing NNI: done in 2.50732 secs using 1.987e+04% CPU
+Optimizing NNI: done in 2.63065 secs using 1.986e+04% CPU
+Optimizing NNI: done in 2.7593 secs using 1.986e+04% CPU
+Optimizing NNI: done in 3.09751 secs using 1.987e+04% CPU
+Optimizing NNI: done in 2.87179 secs using 1.987e+04% CPU
+Optimizing NNI: done in 1.81677 secs using 1.986e+04% CPU
+Optimizing NNI: done in 2.71304 secs using 1.973e+04% CPU
+Iteration 70 / LogL: -6948714.434 / Time: 0h:5m:12s (0h:2m:20s left)
+Optimizing NNI: done in 3.93567 secs using 1.987e+04% CPU
+Optimizing NNI: done in 3.7673 secs using 1.986e+04% CPU
+Optimizing NNI: done in 4.03179 secs using 1.988e+04% CPU
+Optimizing NNI: done in 3.0686 secs using 1.987e+04% CPU
+Optimizing NNI: done in 1.74429 secs using 1.986e+04% CPU
+Optimizing NNI: done in 2.78709 secs using 1.988e+04% CPU
+Optimizing NNI: done in 2.93093 secs using 1.987e+04% CPU
+Optimizing NNI: done in 3.08125 secs using 1.987e+04% CPU
+Optimizing NNI: done in 2.72467 secs using 1.986e+04% CPU
+Optimizing NNI: done in 2.58515 secs using 1.986e+04% CPU
+Iteration 80 / LogL: -6949595.910 / Time: 0h:5m:43s (0h:1m:31s left)
+Optimizing NNI: done in 2.21062 secs using 1.987e+04% CPU
+Optimizing NNI: done in 3.31104 secs using 1.973e+04% CPU
+Optimizing NNI: done in 3.11595 secs using 1.985e+04% CPU
+Optimizing NNI: done in 2.71069 secs using 1.986e+04% CPU
+Optimizing NNI: done in 3.83456 secs using 1.986e+04% CPU
+Optimizing NNI: done in 2.59453 secs using 1.985e+04% CPU
+Optimizing NNI: done in 1.73581 secs using 1.985e+04% CPU
+Optimizing NNI: done in 1.89128 secs using 1.986e+04% CPU
+Optimizing NNI: done in 3.0097 secs using 1.986e+04% CPU
+Optimizing NNI: done in 3.89792 secs using 1.986e+04% CPU
+Iteration 90 / LogL: -7013971.263 / Time: 0h:6m:12s (0h:0m:45s left)
+Optimizing NNI: done in 2.64563 secs using 1.986e+04% CPU
+Optimizing NNI: done in 2.22204 secs using 1.987e+04% CPU
+Optimizing NNI: done in 1.78975 secs using 1.985e+04% CPU
+Optimizing NNI: done in 3.19567 secs using 1.986e+04% CPU
+Optimizing NNI: done in 2.71412 secs using 1.985e+04% CPU
+Optimizing NNI: done in 2.52511 secs using 1.987e+04% CPU
+Optimizing NNI: done in 2.25599 secs using 1.985e+04% CPU
+Optimizing NNI: done in 2.84263 secs using 1.986e+04% CPU
+Optimizing NNI: done in 1.63454 secs using 1.985e+04% CPU
+Optimizing NNI: done in 1.82043 secs using 1.986e+04% CPU
+Iteration 100 / LogL: -6948536.776 / Time: 0h:6m:36s (0h:0m:3s left)
+Log-likelihood cutoff on original alignment: -6948721.873
+NOTE: Bootstrap correlation coefficient of split occurrence frequencies: 1.000
+Optimizing NNI: done in 2.44823 secs using 1.986e+04% CPU
+Optimizing NNI: done in 2.56263 secs using 1.986e+04% CPU
+TREE SEARCH COMPLETED AFTER 102 ITERATIONS / Time: 0h:6m:41s
+
+--------------------------------------------------------------------
+|                    FINALIZING TREE SEARCH                        |
+--------------------------------------------------------------------
+Performs final model parameters optimization
+Estimate model parameters (epsilon = 0.010)
+1. Initial log-likelihood: -6948536.487
+2. Current log-likelihood: -6948536.403
+3. Current log-likelihood: -6948536.332
+4. Current log-likelihood: -6948536.260
+5. Current log-likelihood: -6948536.200
+6. Current log-likelihood: -6948536.139
+7. Current log-likelihood: -6948536.087
+8. Current log-likelihood: -6948536.065
+9. Current log-likelihood: -6948535.939
+10. Current log-likelihood: -6948535.831
+11. Current log-likelihood: -6948535.771
+12. Current log-likelihood: -6948535.713
+13. Current log-likelihood: -6948535.685
+Optimal log-likelihood: -6948535.683
+Rate parameters:  A-C: 0.92530  A-G: 2.93798  A-T: 0.72779  C-G: 1.26405  C-T: 3.67294  G-T: 1.00000
+Base frequencies:  A: 0.283  C: 0.231  G: 0.246  T: 0.239
+Gamma shape alpha: 0.100
+Parameters optimization took 13 rounds (5.308 sec)
+BEST SCORE FOUND : -6948535.683
+
+Testing tree branches by SH-like aLRT with 1000 replicates...
+2.988 sec.
+Creating bootstrap support values...
+Split supports printed to NEXUS file /media/inter/mkapun/projects/ArdeaInsignis_PopGen/results/phylogeny/BUSCO_concat_nt/trees/busco_concat_nt.splits.nex
+Total tree length: 0.364
+
+Total number of iterations: 102
+CPU time used for tree search: 60261.095 sec (16h:44m:21s)
+Wall-clock time used for tree search: 370.878 sec (0h:6m:10s)
+Total CPU time used: 64973.604 sec (18h:2m:53s)
+Total wall-clock time used: 409.805 sec (0h:6m:49s)
+
+Computing bootstrap consensus tree...
+Reading input file /media/inter/mkapun/projects/ArdeaInsignis_PopGen/results/phylogeny/BUSCO_concat_nt/trees/busco_concat_nt.splits.nex...
+26 taxa and 50 splits.
+Consensus tree written to /media/inter/mkapun/projects/ArdeaInsignis_PopGen/results/phylogeny/BUSCO_concat_nt/trees/busco_concat_nt.contree
+Reading input trees file /media/inter/mkapun/projects/ArdeaInsignis_PopGen/results/phylogeny/BUSCO_concat_nt/trees/busco_concat_nt.contree
+Log-likelihood of consensus tree: -6948536.699
+
+Analysis results written to: 
+  IQ-TREE report:                /media/inter/mkapun/projects/ArdeaInsignis_PopGen/results/phylogeny/BUSCO_concat_nt/trees/busco_concat_nt.iqtree
+  Maximum-likelihood tree:       /media/inter/mkapun/projects/ArdeaInsignis_PopGen/results/phylogeny/BUSCO_concat_nt/trees/busco_concat_nt.treefile
+  Likelihood distances:          /media/inter/mkapun/projects/ArdeaInsignis_PopGen/results/phylogeny/BUSCO_concat_nt/trees/busco_concat_nt.mldist
+
+Ultrafast bootstrap approximation results written to:
+  Split support values:          /media/inter/mkapun/projects/ArdeaInsignis_PopGen/results/phylogeny/BUSCO_concat_nt/trees/busco_concat_nt.splits.nex
+  Consensus tree:                /media/inter/mkapun/projects/ArdeaInsignis_PopGen/results/phylogeny/BUSCO_concat_nt/trees/busco_concat_nt.contree
+  Screen log file:               /media/inter/mkapun/projects/ArdeaInsignis_PopGen/results/phylogeny/BUSCO_concat_nt/trees/busco_concat_nt.log
+
+Date and Time: Sun May 17 17:33:21 2026
+
+✓ Tree: /media/inter/mkapun/projects/ArdeaInsignis_PopGen/results/phylogeny/BUSCO_concat_nt/trees/busco_concat_nt.treefile
+Warnmeldungen:
+1: `aes_()` was deprecated in ggplot2 3.0.0.
+ℹ Please use tidy evaluation idioms with `aes()`
+ℹ The deprecated feature was likely used in the ggtree package.
+  Please report the issue at <https://github.com/YuLab-SMU/ggtree/issues>. 
+2: In fortify(data, ...) : Arguments in `...` must be used.
+✖ Problematic arguments:
+• as.Date = as.Date
+• yscale_mapping = yscale_mapping
+• hang = hang
+• linewidth = 0.6
+ℹ Did you misspell an argument name?
+3: `aes_string()` was deprecated in ggplot2 3.0.0.
+ℹ Please use tidy evaluation idioms with `aes()`.
+ℹ See also `vignette("ggplot2-in-packages")` for more information.
+ℹ The deprecated feature was likely used in the ggtree package.
+  Please report the issue at <https://github.com/YuLab-SMU/ggtree/issues>. 
+4: Using `size` aesthetic for lines was deprecated in ggplot2 3.4.0.
+ℹ Please use `linewidth` instead.
+ℹ The deprecated feature was likely used in the ggtree package.
+  Please report the issue at <https://github.com/YuLab-SMU/ggtree/issues>. 
+Plots written to: /media/inter/mkapun/projects/ArdeaInsignis_PopGen/results/phylogeny/BUSCO_concat_nt/plots 
+===================================================================
+Done — tree: /media/inter/mkapun/projects/ArdeaInsignis_PopGen/results/phylogeny/BUSCO_concat_nt/trees/busco_concat_nt.treefile
+       plots: /media/inter/mkapun/projects/ArdeaInsignis_PopGen/results/phylogeny/BUSCO_concat_nt/plots/
+===================================================================

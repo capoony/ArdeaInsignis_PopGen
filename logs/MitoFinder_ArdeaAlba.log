@@ -1,0 +1,117 @@
+>>> Running MitoFinder for Ardea alba...
+    Assembly:  /media/inter/mkapun/projects/ArdeaInsignis_PopGen/results/mitofinder/ArdeaAlba_GCA_045788385.fa
+    Reference: /media/inter/mkapun/projects/ArdeaInsignis_PopGen/data/mito/refseq_genbank/all_references_combined.gb
+    Started:   Fr Mai 15 23:54:59 CEST 2026
+
+Command line: /opt/MitoFinder/mitofinder -a /work/results/mitofinder/ArdeaAlba_GCA_045788385.fa -j Ardea_alba -o 2 -r /work/data/mito/refseq_genbank/all_references_combined.gb -p 32 --override
+
+Now running MitoFinder ...
+
+Start time : 2026-05-15 23:55:00
+
+Job name = Ardea_alba
+
+Creating Output directory : /media/inter/mkapun/projects/ArdeaInsignis_PopGen/results/mitofinder/Ardea_alba
+All results will be written here
+
+Program folders:
+MEGAHIT = /opt/MitoFinder/megahit/
+MetaSPAdes folder = /opt/MitoFinder/metaspades/bin/
+IDBA-UD folder = /opt/MitoFinder/idba/bin/
+Blast folder = /opt/MitoFinder/blast/bin/
+ARWEN folder = /opt/MitoFinder/arwen/
+MiTFi folder = /opt/MitoFinder/mitfi/
+tRNAscan-SE folder = /opt/MitoFinder/trnascanSE/tRNAscan-SE-2.0/
+
+
+Formatting database for mitochondrial contigs identification...
+Running mitochondrial contigs identification step...
+
+MitoFinder found 6 contigs matching provided mitochondrial reference(s)
+Did not check for circularization
+
+
+Creating summary statistics for mtDNA contig 1
+
+Looking for best reference genes for mtDNA contig 1
+
+Annotating mtDNA contig 1
+
+tRNA annotation with MitFi run well.
+
+Annotation completed
+
+
+
+Creating summary statistics for mtDNA contig 2
+
+Looking for best reference genes for mtDNA contig 2
+
+Annotating mtDNA contig 2
+
+tRNA annotation with MitFi run well.
+
+Annotation completed
+
+
+
+Creating summary statistics for mtDNA contig 3
+
+Looking for best reference genes for mtDNA contig 3
+
+Annotating mtDNA contig 3
+
+tRNA annotation with MitFi run well.
+
+Annotation completed
+
+
+
+Creating summary statistics for mtDNA contig 4
+
+Looking for best reference genes for mtDNA contig 4
+
+Annotating mtDNA contig 4
+
+tRNA annotation with MitFi run well.
+
+Annotation completed
+
+
+
+Creating summary statistics for mtDNA contig 5
+
+Looking for best reference genes for mtDNA contig 5
+
+Annotating mtDNA contig 5
+
+tRNA annotation with MitFi run well.
+
+Annotation completed
+
+
+
+Creating summary statistics for mtDNA contig 6
+
+Looking for best reference genes for mtDNA contig 6
+
+Annotating mtDNA contig 6
+
+tRNA annotation with MitFi run well.
+
+Annotation completed
+
+
+Creating GFF and fasta files.
+
+Note: 
+14 genes were found in mtDNA_contig_1
+0 gene was found in mtDNA_contig_2
+0 gene was found in mtDNA_contig_3
+0 gene was found in mtDNA_contig_4
+0 gene was found in mtDNA_contig_5
+0 gene was found in mtDNA_contig_6
+
+## Final sequence saved to /media/inter/mkapun/projects/ArdeaInsignis_PopGen/results/mitofinder/Ardea_alba/Ardea_alba_MitoFinder_mitfi_Final_Results/
+Total wall-clock time used by MitoFinder = 0:14:44.774883
+    Finished:  Sa Mai 16 00:09:45 CEST 2026

@@ -1,0 +1,50 @@
+>>> Running BUSCO for Egretta_garzetta_GCF_000687185.1...
+2026-05-15 18:22:13 INFO:	***** Start a BUSCO v6.0.0 analysis, current time: 05/15/2026 18:22:13 *****
+2026-05-15 18:22:13 INFO:	Configuring BUSCO with local environment
+2026-05-15 18:22:13 INFO:	Running genome mode
+2026-05-15 18:22:13 INFO:	Input file is /media/inter/mkapun/projects/ArdeaInsignis_PopGen/data/reference_genomes/Egretta_garzetta_GCF_000687185.1/Egretta_garzetta_GCF_000687185.1.fna.gz
+2026-05-15 18:22:21 INFO:	Running BUSCO using lineage dataset aves_odb10 (eukaryota, 2024-01-08)
+2026-05-15 18:22:21 INFO:	Running 1 job(s) on bbtools, starting at 05/15/2026 18:22:21
+2026-05-15 18:22:29 INFO:	[bbtools]	1 of 1 task(s) completed
+2026-05-15 18:22:29 INFO:	Running 1 job(s) on miniprot_index, starting at 05/15/2026 18:22:29
+2026-05-15 18:22:54 INFO:	[miniprot_index]	1 of 1 task(s) completed
+2026-05-15 18:22:56 INFO:	Running 1 job(s) on miniprot_align, starting at 05/15/2026 18:22:56
+2026-05-15 18:26:18 INFO:	[miniprot_align]	1 of 1 task(s) completed
+2026-05-15 18:26:29 INFO:	***** Run HMMER on gene sequences *****
+2026-05-15 18:26:56 INFO:	Running 8337 job(s) on hmmsearch, starting at 05/15/2026 18:26:56
+2026-05-15 18:27:55 INFO:	[hmmsearch]	834 of 8337 task(s) completed
+2026-05-15 18:28:27 INFO:	[hmmsearch]	1668 of 8337 task(s) completed
+2026-05-15 18:28:57 INFO:	[hmmsearch]	2502 of 8337 task(s) completed
+2026-05-15 18:29:23 INFO:	[hmmsearch]	3335 of 8337 task(s) completed
+2026-05-15 18:30:00 INFO:	[hmmsearch]	4169 of 8337 task(s) completed
+2026-05-15 18:30:28 INFO:	[hmmsearch]	5003 of 8337 task(s) completed
+2026-05-15 18:30:48 INFO:	[hmmsearch]	5836 of 8337 task(s) completed
+2026-05-15 18:31:12 INFO:	[hmmsearch]	6670 of 8337 task(s) completed
+2026-05-15 18:31:30 INFO:	[hmmsearch]	7504 of 8337 task(s) completed
+2026-05-15 18:31:46 INFO:	[hmmsearch]	8337 of 8337 task(s) completed
+2026-05-15 18:31:55 INFO:	199 candidate overlapping regions found
+2026-05-15 18:31:55 INFO:	89245 exons in total
+2026-05-15 18:32:34 WARNING:	697 of 8277 Complete matches (8.4%) contain internal stop codons in Miniprot gene predictions
+2026-05-15 18:32:35 INFO:	
+
+    -------------------------------------------------------------------------------------------
+    |Results from dataset aves_odb10                                                           |
+    -------------------------------------------------------------------------------------------
+    |C:99.3%[S:99.2%,D:0.1%],F:0.2%,M:0.5%,n:8338,E:8.4%                                       |
+    |8277    Complete BUSCOs (C)    (of which 697 contain internal stop codons)                |
+    |8269    Complete and single-copy BUSCOs (S)                                               |
+    |8    Complete and duplicated BUSCOs (D)                                                   |
+    |18    Fragmented BUSCOs (F)                                                               |
+    |43    Missing BUSCOs (M)                                                                  |
+    |8338    Total BUSCO groups searched                                                       |
+    -------------------------------------------------------------------------------------------
+2026-05-15 18:32:35 INFO:	BUSCO analysis done with WARNING(s). Total running time: 623 seconds
+
+***** Summary of warnings: *****
+2026-05-15 18:32:34 WARNING:busco.busco_tools.hmmer	697 of 8277 Complete matches (8.4%) contain internal stop codons in Miniprot gene predictions
+
+2026-05-15 18:32:35 INFO:	Results written in /media/inter/mkapun/projects/ArdeaInsignis_PopGen/results/BUSCO/Egretta_garzetta_GCF_000687185.1
+2026-05-15 18:32:35 INFO:	For assistance with interpreting the results, please consult the userguide: https://busco.ezlab.org/busco_userguide.html
+
+2026-05-15 18:32:35 INFO:	Visit this page https://gitlab.com/ezlab/busco#how-to-cite-busco to see how to cite BUSCO
+2026-05-15 18:32:36 INFO:	Thank you for using BUSCO! Anonymous usage data is gathered to improve the tool. You may opt out with --opt-out-run-stats.

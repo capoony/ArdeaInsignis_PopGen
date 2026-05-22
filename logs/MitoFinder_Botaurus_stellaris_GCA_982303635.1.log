@@ -1,0 +1,151 @@
+>>> MitoFinder: Botaurus_stellaris_GCA_982303635.1
+    Assembly:  /media/inter/mkapun/projects/ArdeaInsignis_PopGen/results/mitofinder/Botaurus_stellaris_GCA_982303635.1_assembly.fa
+    Reference: /media/inter/mkapun/projects/ArdeaInsignis_PopGen/data/mito/refseq_genbank/all_references_combined.gb
+    Started:   Sa Mai 16 08:29:38 CEST 2026
+
+Command line: /opt/MitoFinder/mitofinder -a /work/results/mitofinder/Botaurus_stellaris_GCA_982303635.1_assembly.fa -j Botaurus_stellaris_GCA_982303635.1 -o 2 -r /work/data/mito/refseq_genbank/all_references_combined.gb -p 32 --override
+
+Now running MitoFinder ...
+
+Start time : 2026-05-16 08:29:39
+
+Job name = Botaurus_stellaris_GCA_982303635.1
+
+Creating Output directory : /media/inter/mkapun/projects/ArdeaInsignis_PopGen/results/mitofinder/Botaurus_stellaris_GCA_982303635.1
+All results will be written here
+
+Program folders:
+MEGAHIT = /opt/MitoFinder/megahit/
+MetaSPAdes folder = /opt/MitoFinder/metaspades/bin/
+IDBA-UD folder = /opt/MitoFinder/idba/bin/
+Blast folder = /opt/MitoFinder/blast/bin/
+ARWEN folder = /opt/MitoFinder/arwen/
+MiTFi folder = /opt/MitoFinder/mitfi/
+tRNAscan-SE folder = /opt/MitoFinder/trnascanSE/tRNAscan-SE-2.0/
+
+
+Formatting database for mitochondrial contigs identification...
+Running mitochondrial contigs identification step...
+
+MitoFinder found 8 contigs matching provided mitochondrial reference(s)
+Did not check for circularization
+
+
+Creating summary statistics for mtDNA contig 1
+
+Looking for best reference genes for mtDNA contig 1
+
+Annotating mtDNA contig 1
+
+tRNA annotation with MitFi run well.
+
+Annotation completed
+
+
+
+Creating summary statistics for mtDNA contig 2
+
+Looking for best reference genes for mtDNA contig 2
+
+Annotating mtDNA contig 2
+
+tRNA annotation with MitFi run well.
+
+Annotation completed
+
+
+
+Creating summary statistics for mtDNA contig 3
+
+Looking for best reference genes for mtDNA contig 3
+
+Annotating mtDNA contig 3
+
+tRNA annotation with MitFi run well.
+
+Annotation completed
+
+
+
+Creating summary statistics for mtDNA contig 4
+
+Looking for best reference genes for mtDNA contig 4
+
+Annotating mtDNA contig 4
+
+tRNA annotation with MitFi run well.
+
+Annotation completed
+
+
+
+Creating summary statistics for mtDNA contig 5
+
+Looking for best reference genes for mtDNA contig 5
+
+Annotating mtDNA contig 5
+
+tRNA annotation with MitFi run well.
+
+Annotation completed
+
+
+
+Creating summary statistics for mtDNA contig 6
+
+Looking for best reference genes for mtDNA contig 6
+
+Annotating mtDNA contig 6
+
+tRNA annotation with MitFi run well.
+
+Annotation completed
+
+
+
+Creating summary statistics for mtDNA contig 7
+
+Looking for best reference genes for mtDNA contig 7
+
+Annotating mtDNA contig 7
+
+tRNA annotation with MitFi run well.
+
+Annotation completed
+
+
+
+Creating summary statistics for mtDNA contig 8
+
+Looking for best reference genes for mtDNA contig 8
+
+Annotating mtDNA contig 8
+
+tRNA annotation with MitFi run well.
+
+Annotation completed
+
+
+Creating GFF and fasta files.
+
+Note: 
+8 genes were found in mtDNA_contig_1
+2 genes were found in mtDNA_contig_2
+2 genes were found in mtDNA_contig_3
+1 gene was found in mtDNA_contig_4
+1 gene was found in mtDNA_contig_5
+0 gene was found in mtDNA_contig_6
+1 gene was found in mtDNA_contig_7
+0 gene was found in mtDNA_contig_8
+
+WARNING: ND4L has been found more than once (2) in the different mitochondrial contigs.
+MitoFinder selected the longest sequence as the final sequence.
+
+## Final sequence saved to /media/inter/mkapun/projects/ArdeaInsignis_PopGen/results/mitofinder/Botaurus_stellaris_GCA_982303635.1/Botaurus_stellaris_GCA_982303635.1_MitoFinder_mitfi_Final_Results/
+
+/!\ WARNING /!\ 1 gene was found more than once suggesting either fragmentation, NUMT annotations, or potential contamination of your sequencing data.
+Different contigs may be part of different organisms thus "Botaurus_stellaris_GCA_982303635.1_final_genes_NT.fasta" and "Botaurus_stellaris_GCA_982303635.1_final_genes_AA.fasta" could be erroneous.
+We recommend to check contigs and associated genes separately.
+
+Total wall-clock time used by MitoFinder = 0:05:51.285726
+    Finished:  Sa Mai 16 08:35:30 CEST 2026

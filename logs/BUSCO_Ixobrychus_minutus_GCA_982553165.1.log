@@ -1,0 +1,50 @@
+>>> Running BUSCO for Ixobrychus_minutus_GCA_982553165.1...
+2026-05-15 18:36:21 INFO:	***** Start a BUSCO v6.0.0 analysis, current time: 05/15/2026 18:36:21 *****
+2026-05-15 18:36:21 INFO:	Configuring BUSCO with local environment
+2026-05-15 18:36:21 INFO:	Running genome mode
+2026-05-15 18:36:21 INFO:	Input file is /media/inter/mkapun/projects/ArdeaInsignis_PopGen/data/reference_genomes/Ixobrychus_minutus_GCA_982553165.1/Ixobrychus_minutus_GCA_982553165.1.fna.gz
+2026-05-15 18:36:31 INFO:	Running BUSCO using lineage dataset aves_odb10 (eukaryota, 2024-01-08)
+2026-05-15 18:36:31 INFO:	Running 1 job(s) on bbtools, starting at 05/15/2026 18:36:31
+2026-05-15 18:36:39 INFO:	[bbtools]	1 of 1 task(s) completed
+2026-05-15 18:36:39 INFO:	Running 1 job(s) on miniprot_index, starting at 05/15/2026 18:36:39
+2026-05-15 18:37:16 INFO:	[miniprot_index]	1 of 1 task(s) completed
+2026-05-15 18:37:17 INFO:	Running 1 job(s) on miniprot_align, starting at 05/15/2026 18:37:17
+2026-05-15 18:41:50 INFO:	[miniprot_align]	1 of 1 task(s) completed
+2026-05-15 18:42:02 INFO:	***** Run HMMER on gene sequences *****
+2026-05-15 18:42:28 INFO:	Running 8336 job(s) on hmmsearch, starting at 05/15/2026 18:42:28
+2026-05-15 18:43:10 INFO:	[hmmsearch]	834 of 8336 task(s) completed
+2026-05-15 18:43:24 INFO:	[hmmsearch]	1668 of 8336 task(s) completed
+2026-05-15 18:43:38 INFO:	[hmmsearch]	2501 of 8336 task(s) completed
+2026-05-15 18:43:53 INFO:	[hmmsearch]	3335 of 8336 task(s) completed
+2026-05-15 18:44:07 INFO:	[hmmsearch]	4169 of 8336 task(s) completed
+2026-05-15 18:44:21 INFO:	[hmmsearch]	5002 of 8336 task(s) completed
+2026-05-15 18:44:36 INFO:	[hmmsearch]	5836 of 8336 task(s) completed
+2026-05-15 18:44:51 INFO:	[hmmsearch]	6669 of 8336 task(s) completed
+2026-05-15 18:45:09 INFO:	[hmmsearch]	7503 of 8336 task(s) completed
+2026-05-15 18:45:27 INFO:	[hmmsearch]	8336 of 8336 task(s) completed
+2026-05-15 18:45:38 INFO:	172 candidate overlapping regions found
+2026-05-15 18:45:38 INFO:	91797 exons in total
+2026-05-15 18:46:18 WARNING:	790 of 8084 Complete matches (9.8%) contain internal stop codons in Miniprot gene predictions
+2026-05-15 18:46:19 INFO:	
+
+    -------------------------------------------------------------------------------------------
+    |Results from dataset aves_odb10                                                           |
+    -------------------------------------------------------------------------------------------
+    |C:97.0%[S:92.0%,D:4.9%],F:1.5%,M:1.6%,n:8338,E:9.8%                                       |
+    |8084    Complete BUSCOs (C)    (of which 790 contain internal stop codons)                |
+    |7675    Complete and single-copy BUSCOs (S)                                               |
+    |409    Complete and duplicated BUSCOs (D)                                                 |
+    |123    Fragmented BUSCOs (F)                                                              |
+    |131    Missing BUSCOs (M)                                                                 |
+    |8338    Total BUSCO groups searched                                                       |
+    -------------------------------------------------------------------------------------------
+2026-05-15 18:46:19 INFO:	BUSCO analysis done with WARNING(s). Total running time: 598 seconds
+
+***** Summary of warnings: *****
+2026-05-15 18:46:18 WARNING:busco.busco_tools.hmmer	790 of 8084 Complete matches (9.8%) contain internal stop codons in Miniprot gene predictions
+
+2026-05-15 18:46:19 INFO:	Results written in /media/inter/mkapun/projects/ArdeaInsignis_PopGen/results/BUSCO/Ixobrychus_minutus_GCA_982553165.1
+2026-05-15 18:46:19 INFO:	For assistance with interpreting the results, please consult the userguide: https://busco.ezlab.org/busco_userguide.html
+
+2026-05-15 18:46:19 INFO:	Visit this page https://gitlab.com/ezlab/busco#how-to-cite-busco to see how to cite BUSCO
+2026-05-15 18:46:20 INFO:	Thank you for using BUSCO! Anonymous usage data is gathered to improve the tool. You may opt out with --opt-out-run-stats.

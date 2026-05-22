@@ -1,0 +1,62 @@
+>>> Running BUSCO (MetaEuk) for Ciconia_ciconia_GCA_977020515.1...
+2026-05-16 13:47:50 INFO:	***** Start a BUSCO v6.0.0 analysis, current time: 05/16/2026 13:47:50 *****
+2026-05-16 13:47:50 INFO:	Configuring BUSCO with local environment
+2026-05-16 13:47:50 INFO:	Running genome mode
+2026-05-16 13:47:50 INFO:	Input file is /media/inter/mkapun/projects/ArdeaInsignis_PopGen/data/reference_genomes/Ciconia_ciconia_GCA_977020515.1/Ciconia_ciconia_GCA_977020515.1.fna.gz
+2026-05-16 13:48:01 INFO:	Running BUSCO using lineage dataset aves_odb10 (eukaryota, 2024-01-08)
+2026-05-16 13:48:01 INFO:	Running 1 job(s) on bbtools, starting at 05/16/2026 13:48:01
+2026-05-16 13:48:08 INFO:	[bbtools]	1 of 1 task(s) completed
+2026-05-16 13:48:10 INFO:	Running 1 job(s) on metaeuk, starting at 05/16/2026 13:48:10
+2026-05-16 14:21:53 INFO:	[metaeuk]	1 of 1 task(s) completed
+2026-05-16 14:21:55 INFO:	***** Run HMMER on gene sequences *****
+2026-05-16 14:21:55 INFO:	Running 8338 job(s) on hmmsearch, starting at 05/16/2026 14:21:55
+2026-05-16 14:22:07 INFO:	[hmmsearch]	834 of 8338 task(s) completed
+2026-05-16 14:22:14 INFO:	[hmmsearch]	1668 of 8338 task(s) completed
+2026-05-16 14:22:26 INFO:	[hmmsearch]	3336 of 8338 task(s) completed
+2026-05-16 14:22:32 INFO:	[hmmsearch]	4169 of 8338 task(s) completed
+2026-05-16 14:22:38 INFO:	[hmmsearch]	5003 of 8338 task(s) completed
+2026-05-16 14:22:44 INFO:	[hmmsearch]	5837 of 8338 task(s) completed
+2026-05-16 14:22:51 INFO:	[hmmsearch]	6671 of 8338 task(s) completed
+2026-05-16 14:23:00 INFO:	[hmmsearch]	7505 of 8338 task(s) completed
+2026-05-16 14:23:21 INFO:	[hmmsearch]	8338 of 8338 task(s) completed
+2026-05-16 14:23:42 INFO:	370 candidate overlapping regions found
+2026-05-16 14:23:42 INFO:	92059 exons in total
+2026-05-16 14:24:59 INFO:	Extracting missing and fragmented buscos from the file refseq_db.faa...
+2026-05-16 14:25:14 INFO:	Running 1 job(s) on metaeuk, starting at 05/16/2026 14:25:14
+2026-05-16 15:02:46 INFO:	[metaeuk]	1 of 1 task(s) completed
+2026-05-16 15:02:47 INFO:	***** Run HMMER on gene sequences *****
+2026-05-16 15:02:47 INFO:	Running 506 job(s) on hmmsearch, starting at 05/16/2026 15:02:47
+2026-05-16 15:03:08 INFO:	[hmmsearch]	51 of 506 task(s) completed
+2026-05-16 15:03:27 INFO:	[hmmsearch]	102 of 506 task(s) completed
+2026-05-16 15:03:46 INFO:	[hmmsearch]	152 of 506 task(s) completed
+2026-05-16 15:04:06 INFO:	[hmmsearch]	203 of 506 task(s) completed
+2026-05-16 15:04:26 INFO:	[hmmsearch]	254 of 506 task(s) completed
+2026-05-16 15:04:46 INFO:	[hmmsearch]	304 of 506 task(s) completed
+2026-05-16 15:05:00 INFO:	[hmmsearch]	355 of 506 task(s) completed
+2026-05-16 15:05:13 INFO:	[hmmsearch]	405 of 506 task(s) completed
+2026-05-16 15:05:27 INFO:	[hmmsearch]	456 of 506 task(s) completed
+2026-05-16 15:05:41 INFO:	[hmmsearch]	506 of 506 task(s) completed
+2026-05-16 15:05:47 INFO:	730 candidate overlapping regions found
+2026-05-16 15:05:47 INFO:	89867 exons in total
+2026-05-16 15:07:41 INFO:	Results:	C:95.4%[S:95.2%,D:0.2%],F:0.9%,M:3.7%,n:8338	   
+
+2026-05-16 15:08:20 INFO:	
+
+    ---------------------------------------------------
+    |Results from dataset aves_odb10                   |
+    ---------------------------------------------------
+    |C:95.4%[S:95.2%,D:0.2%],F:0.9%,M:3.7%,n:8338      |
+    |7957    Complete BUSCOs (C)                       |
+    |7937    Complete and single-copy BUSCOs (S)       |
+    |20    Complete and duplicated BUSCOs (D)          |
+    |76    Fragmented BUSCOs (F)                       |
+    |305    Missing BUSCOs (M)                         |
+    |8338    Total BUSCO groups searched               |
+    ---------------------------------------------------
+2026-05-16 15:08:20 INFO:	BUSCO analysis done. Total running time: 4830 seconds
+2026-05-16 15:08:20 INFO:	Results written in /media/inter/mkapun/projects/ArdeaInsignis_PopGen/results/BUSCO_metaeuk/Ciconia_ciconia_GCA_977020515.1
+2026-05-16 15:08:20 INFO:	For assistance with interpreting the results, please consult the userguide: https://busco.ezlab.org/busco_userguide.html
+
+2026-05-16 15:08:20 INFO:	Visit this page https://gitlab.com/ezlab/busco#how-to-cite-busco to see how to cite BUSCO
+2026-05-16 15:08:21 INFO:	Thank you for using BUSCO! Anonymous usage data is gathered to improve the tool. You may opt out with --opt-out-run-stats.
+>>> Done: Ciconia_ciconia_GCA_977020515.1

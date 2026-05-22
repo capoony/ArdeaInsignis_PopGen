@@ -1,0 +1,50 @@
+>>> Running BUSCO for Ardea_purpurea_GCA_055773235.1...
+2026-05-15 17:38:21 INFO:	***** Start a BUSCO v6.0.0 analysis, current time: 05/15/2026 17:38:21 *****
+2026-05-15 17:38:21 INFO:	Configuring BUSCO with local environment
+2026-05-15 17:38:21 INFO:	Running genome mode
+2026-05-15 17:38:21 INFO:	Input file is /media/inter/mkapun/projects/ArdeaInsignis_PopGen/data/reference_genomes/Ardea_purpurea_GCA_055773235.1/Ardea_purpurea_GCA_055773235.1.fna.gz
+2026-05-15 17:38:32 INFO:	Running BUSCO using lineage dataset aves_odb10 (eukaryota, 2024-01-08)
+2026-05-15 17:38:32 INFO:	Running 1 job(s) on bbtools, starting at 05/15/2026 17:38:32
+2026-05-15 17:38:40 INFO:	[bbtools]	1 of 1 task(s) completed
+2026-05-15 17:38:40 INFO:	Running 1 job(s) on miniprot_index, starting at 05/15/2026 17:38:40
+2026-05-15 17:39:19 INFO:	[miniprot_index]	1 of 1 task(s) completed
+2026-05-15 17:39:21 INFO:	Running 1 job(s) on miniprot_align, starting at 05/15/2026 17:39:21
+2026-05-15 17:42:44 INFO:	[miniprot_align]	1 of 1 task(s) completed
+2026-05-15 17:42:56 INFO:	***** Run HMMER on gene sequences *****
+2026-05-15 17:43:22 INFO:	Running 8337 job(s) on hmmsearch, starting at 05/15/2026 17:43:22
+2026-05-15 17:43:56 INFO:	[hmmsearch]	834 of 8337 task(s) completed
+2026-05-15 17:44:04 INFO:	[hmmsearch]	1668 of 8337 task(s) completed
+2026-05-15 17:44:12 INFO:	[hmmsearch]	2502 of 8337 task(s) completed
+2026-05-15 17:44:19 INFO:	[hmmsearch]	3335 of 8337 task(s) completed
+2026-05-15 17:44:27 INFO:	[hmmsearch]	4169 of 8337 task(s) completed
+2026-05-15 17:44:35 INFO:	[hmmsearch]	5003 of 8337 task(s) completed
+2026-05-15 17:44:42 INFO:	[hmmsearch]	5836 of 8337 task(s) completed
+2026-05-15 17:44:49 INFO:	[hmmsearch]	6670 of 8337 task(s) completed
+2026-05-15 17:44:57 INFO:	[hmmsearch]	7504 of 8337 task(s) completed
+2026-05-15 17:45:05 INFO:	[hmmsearch]	8337 of 8337 task(s) completed
+2026-05-15 17:45:15 INFO:	19 candidate overlapping regions found
+2026-05-15 17:45:15 INFO:	32507 exons in total
+2026-05-15 17:45:18 WARNING:	328 of 3119 Complete matches (10.5%) contain internal stop codons in Miniprot gene predictions
+2026-05-15 17:45:19 INFO:	
+
+    -------------------------------------------------------------------------------------------
+    |Results from dataset aves_odb10                                                           |
+    -------------------------------------------------------------------------------------------
+    |C:37.4%[S:37.2%,D:0.2%],F:32.0%,M:30.6%,n:8338,E:10.5%                                    |
+    |3119    Complete BUSCOs (C)    (of which 328 contain internal stop codons)                |
+    |3102    Complete and single-copy BUSCOs (S)                                               |
+    |17    Complete and duplicated BUSCOs (D)                                                  |
+    |2669    Fragmented BUSCOs (F)                                                             |
+    |2550    Missing BUSCOs (M)                                                                |
+    |8338    Total BUSCO groups searched                                                       |
+    -------------------------------------------------------------------------------------------
+2026-05-15 17:45:19 INFO:	BUSCO analysis done with WARNING(s). Total running time: 418 seconds
+
+***** Summary of warnings: *****
+2026-05-15 17:45:18 WARNING:busco.busco_tools.hmmer	328 of 3119 Complete matches (10.5%) contain internal stop codons in Miniprot gene predictions
+
+2026-05-15 17:45:19 INFO:	Results written in /media/inter/mkapun/projects/ArdeaInsignis_PopGen/results/BUSCO/Ardea_purpurea_GCA_055773235.1
+2026-05-15 17:45:19 INFO:	For assistance with interpreting the results, please consult the userguide: https://busco.ezlab.org/busco_userguide.html
+
+2026-05-15 17:45:19 INFO:	Visit this page https://gitlab.com/ezlab/busco#how-to-cite-busco to see how to cite BUSCO
+2026-05-15 17:45:20 INFO:	Thank you for using BUSCO! Anonymous usage data is gathered to improve the tool. You may opt out with --opt-out-run-stats.

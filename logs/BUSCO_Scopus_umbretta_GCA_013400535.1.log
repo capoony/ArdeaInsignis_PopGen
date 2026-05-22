@@ -1,0 +1,50 @@
+>>> Running BUSCO for Scopus_umbretta_GCA_013400535.1...
+2026-05-15 18:56:02 INFO:	***** Start a BUSCO v6.0.0 analysis, current time: 05/15/2026 18:56:02 *****
+2026-05-15 18:56:02 INFO:	Configuring BUSCO with local environment
+2026-05-15 18:56:02 INFO:	Running genome mode
+2026-05-15 18:56:02 INFO:	Input file is /media/inter/mkapun/projects/ArdeaInsignis_PopGen/data/reference_genomes/Scopus_umbretta_GCA_013400535.1/Scopus_umbretta_GCA_013400535.1.fna.gz
+2026-05-15 18:56:11 INFO:	Running BUSCO using lineage dataset aves_odb10 (eukaryota, 2024-01-08)
+2026-05-15 18:56:11 INFO:	Running 1 job(s) on bbtools, starting at 05/15/2026 18:56:11
+2026-05-15 18:56:17 INFO:	[bbtools]	1 of 1 task(s) completed
+2026-05-15 18:56:18 INFO:	Running 1 job(s) on miniprot_index, starting at 05/15/2026 18:56:18
+2026-05-15 18:57:06 INFO:	[miniprot_index]	1 of 1 task(s) completed
+2026-05-15 18:57:08 INFO:	Running 1 job(s) on miniprot_align, starting at 05/15/2026 18:57:08
+2026-05-15 19:01:08 INFO:	[miniprot_align]	1 of 1 task(s) completed
+2026-05-15 19:01:17 INFO:	***** Run HMMER on gene sequences *****
+2026-05-15 19:01:42 INFO:	Running 8333 job(s) on hmmsearch, starting at 05/15/2026 19:01:42
+2026-05-15 19:02:22 INFO:	[hmmsearch]	834 of 8333 task(s) completed
+2026-05-15 19:02:32 INFO:	[hmmsearch]	1667 of 8333 task(s) completed
+2026-05-15 19:02:43 INFO:	[hmmsearch]	2500 of 8333 task(s) completed
+2026-05-15 19:02:55 INFO:	[hmmsearch]	3334 of 8333 task(s) completed
+2026-05-15 19:03:08 INFO:	[hmmsearch]	4167 of 8333 task(s) completed
+2026-05-15 19:03:19 INFO:	[hmmsearch]	5000 of 8333 task(s) completed
+2026-05-15 19:03:30 INFO:	[hmmsearch]	5834 of 8333 task(s) completed
+2026-05-15 19:03:42 INFO:	[hmmsearch]	6667 of 8333 task(s) completed
+2026-05-15 19:03:54 INFO:	[hmmsearch]	7500 of 8333 task(s) completed
+2026-05-15 19:04:08 INFO:	[hmmsearch]	8333 of 8333 task(s) completed
+2026-05-15 19:04:17 INFO:	104 candidate overlapping regions found
+2026-05-15 19:04:17 INFO:	61349 exons in total
+2026-05-15 19:04:34 WARNING:	745 of 6072 Complete matches (12.3%) contain internal stop codons in Miniprot gene predictions
+2026-05-15 19:04:35 INFO:	
+
+    -------------------------------------------------------------------------------------------
+    |Results from dataset aves_odb10                                                           |
+    -------------------------------------------------------------------------------------------
+    |C:72.8%[S:72.5%,D:0.3%],F:14.6%,M:12.6%,n:8338,E:12.3%                                    |
+    |6072    Complete BUSCOs (C)    (of which 745 contain internal stop codons)                |
+    |6049    Complete and single-copy BUSCOs (S)                                               |
+    |23    Complete and duplicated BUSCOs (D)                                                  |
+    |1218    Fragmented BUSCOs (F)                                                             |
+    |1048    Missing BUSCOs (M)                                                                |
+    |8338    Total BUSCO groups searched                                                       |
+    -------------------------------------------------------------------------------------------
+2026-05-15 19:04:35 INFO:	BUSCO analysis done with WARNING(s). Total running time: 514 seconds
+
+***** Summary of warnings: *****
+2026-05-15 19:04:34 WARNING:busco.busco_tools.hmmer	745 of 6072 Complete matches (12.3%) contain internal stop codons in Miniprot gene predictions
+
+2026-05-15 19:04:35 INFO:	Results written in /media/inter/mkapun/projects/ArdeaInsignis_PopGen/results/BUSCO/Scopus_umbretta_GCA_013400535.1
+2026-05-15 19:04:35 INFO:	For assistance with interpreting the results, please consult the userguide: https://busco.ezlab.org/busco_userguide.html
+
+2026-05-15 19:04:35 INFO:	Visit this page https://gitlab.com/ezlab/busco#how-to-cite-busco to see how to cite BUSCO
+2026-05-15 19:04:36 INFO:	Thank you for using BUSCO! Anonymous usage data is gathered to improve the tool. You may opt out with --opt-out-run-stats.

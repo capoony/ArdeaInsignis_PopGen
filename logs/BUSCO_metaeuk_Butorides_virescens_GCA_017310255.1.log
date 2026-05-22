@@ -1,0 +1,63 @@
+>>> Running BUSCO (MetaEuk) for Butorides_virescens_GCA_017310255.1...
+2026-05-16 12:29:30 INFO:	***** Start a BUSCO v6.0.0 analysis, current time: 05/16/2026 12:29:30 *****
+2026-05-16 12:29:30 INFO:	Configuring BUSCO with local environment
+2026-05-16 12:29:30 INFO:	Running genome mode
+2026-05-16 12:29:30 INFO:	Input file is /media/inter/mkapun/projects/ArdeaInsignis_PopGen/data/reference_genomes/Butorides_virescens_GCA_017310255.1/Butorides_virescens_GCA_017310255.1.fna.gz
+2026-05-16 12:29:41 INFO:	Running BUSCO using lineage dataset aves_odb10 (eukaryota, 2024-01-08)
+2026-05-16 12:29:41 INFO:	Running 1 job(s) on bbtools, starting at 05/16/2026 12:29:41
+2026-05-16 12:29:48 INFO:	[bbtools]	1 of 1 task(s) completed
+2026-05-16 12:29:50 INFO:	Running 1 job(s) on metaeuk, starting at 05/16/2026 12:29:50
+2026-05-16 12:57:31 INFO:	[metaeuk]	1 of 1 task(s) completed
+2026-05-16 13:01:28 INFO:	***** Run HMMER on gene sequences *****
+2026-05-16 13:01:28 INFO:	Running 8338 job(s) on hmmsearch, starting at 05/16/2026 13:01:28
+2026-05-16 13:01:50 INFO:	[hmmsearch]	834 of 8338 task(s) completed
+2026-05-16 13:02:03 INFO:	[hmmsearch]	1668 of 8338 task(s) completed
+2026-05-16 13:02:16 INFO:	[hmmsearch]	2502 of 8338 task(s) completed
+2026-05-16 13:02:29 INFO:	[hmmsearch]	3336 of 8338 task(s) completed
+2026-05-16 13:02:43 INFO:	[hmmsearch]	4169 of 8338 task(s) completed
+2026-05-16 13:02:55 INFO:	[hmmsearch]	5003 of 8338 task(s) completed
+2026-05-16 13:03:07 INFO:	[hmmsearch]	5837 of 8338 task(s) completed
+2026-05-16 13:03:20 INFO:	[hmmsearch]	6671 of 8338 task(s) completed
+2026-05-16 13:03:39 INFO:	[hmmsearch]	7505 of 8338 task(s) completed
+2026-05-16 13:04:10 INFO:	[hmmsearch]	8338 of 8338 task(s) completed
+2026-05-16 13:04:51 INFO:	225 candidate overlapping regions found
+2026-05-16 13:04:51 INFO:	88412 exons in total
+2026-05-16 13:05:38 INFO:	Extracting missing and fragmented buscos from the file refseq_db.faa...
+2026-05-16 13:05:52 INFO:	Running 1 job(s) on metaeuk, starting at 05/16/2026 13:05:52
+2026-05-16 13:41:28 INFO:	[metaeuk]	1 of 1 task(s) completed
+2026-05-16 13:41:38 INFO:	***** Run HMMER on gene sequences *****
+2026-05-16 13:41:38 INFO:	Running 445 job(s) on hmmsearch, starting at 05/16/2026 13:41:38
+2026-05-16 13:42:05 INFO:	[hmmsearch]	45 of 445 task(s) completed
+2026-05-16 13:42:30 INFO:	[hmmsearch]	89 of 445 task(s) completed
+2026-05-16 13:42:52 INFO:	[hmmsearch]	134 of 445 task(s) completed
+2026-05-16 13:43:16 INFO:	[hmmsearch]	178 of 445 task(s) completed
+2026-05-16 13:43:35 INFO:	[hmmsearch]	223 of 445 task(s) completed
+2026-05-16 13:43:57 INFO:	[hmmsearch]	267 of 445 task(s) completed
+2026-05-16 13:44:16 INFO:	[hmmsearch]	312 of 445 task(s) completed
+2026-05-16 13:44:35 INFO:	[hmmsearch]	356 of 445 task(s) completed
+2026-05-16 13:44:53 INFO:	[hmmsearch]	401 of 445 task(s) completed
+2026-05-16 13:45:11 INFO:	[hmmsearch]	445 of 445 task(s) completed
+2026-05-16 13:45:23 INFO:	737 candidate overlapping regions found
+2026-05-16 13:45:23 INFO:	85870 exons in total
+2026-05-16 13:47:03 INFO:	Results:	C:95.5%[S:94.7%,D:0.8%],F:2.1%,M:2.5%,n:8338	   
+
+2026-05-16 13:47:45 INFO:	
+
+    ---------------------------------------------------
+    |Results from dataset aves_odb10                   |
+    ---------------------------------------------------
+    |C:95.5%[S:94.7%,D:0.8%],F:2.1%,M:2.5%,n:8338      |
+    |7961    Complete BUSCOs (C)                       |
+    |7892    Complete and single-copy BUSCOs (S)       |
+    |69    Complete and duplicated BUSCOs (D)          |
+    |172    Fragmented BUSCOs (F)                      |
+    |205    Missing BUSCOs (M)                         |
+    |8338    Total BUSCO groups searched               |
+    ---------------------------------------------------
+2026-05-16 13:47:45 INFO:	BUSCO analysis done. Total running time: 4696 seconds
+2026-05-16 13:47:45 INFO:	Results written in /media/inter/mkapun/projects/ArdeaInsignis_PopGen/results/BUSCO_metaeuk/Butorides_virescens_GCA_017310255.1
+2026-05-16 13:47:45 INFO:	For assistance with interpreting the results, please consult the userguide: https://busco.ezlab.org/busco_userguide.html
+
+2026-05-16 13:47:45 INFO:	Visit this page https://gitlab.com/ezlab/busco#how-to-cite-busco to see how to cite BUSCO
+2026-05-16 13:47:46 INFO:	Thank you for using BUSCO! Anonymous usage data is gathered to improve the tool. You may opt out with --opt-out-run-stats.
+>>> Done: Butorides_virescens_GCA_017310255.1

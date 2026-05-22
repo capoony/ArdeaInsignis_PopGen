@@ -1,0 +1,163 @@
+###############################################################################
+# .gitignore — ArdeaInsignis_PopGen
+#
+# Keep: scripts/, shell/, logs/ (text summaries), README.md, *.R, *.py, *.sh,
+#        results/**/*.pdf, results/**/*.png (figures), results/**/*.txt (tables)
+# Exclude: all large binary/sequence/alignment data files
+###############################################################################
+
+# ── Sequence & assembly data ──────────────────────────────────────────────────
+data/
+*.fasta
+*.fa
+*.fna
+*.fq
+*.fastq
+*.fasta.gz
+*.fa.gz
+*.fna.gz
+*.fq.gz
+*.fastq.gz
+
+# ── Alignments ────────────────────────────────────────────────────────────────
+*.bam
+*.bam.bai
+*.cram
+*.cram.crai
+*.sam
+*.paf
+
+# ── VCF / BCF ─────────────────────────────────────────────────────────────────
+*.vcf
+*.vcf.gz
+*.vcf.gz.tbi
+*.bcf
+*.bcf.csi
+
+# ── PLINK files ───────────────────────────────────────────────────────────────
+*.ped
+*.map
+*.bed
+*.bim
+*.fam
+*.nosex
+*.log.plink
+
+# ── BUSCO / BUSCO_metaeuk ─────────────────────────────────────────────────────
+results/BUSCO/
+results/BUSCO_metaeuk/
+
+# ── De novo assembly ──────────────────────────────────────────────────────────
+results/denovo/
+
+# ── Mitofinder ────────────────────────────────────────────────────────────────
+results/mitofinder/
+
+# ── ECMSD ─────────────────────────────────────────────────────────────────────
+results/ECMSD/
+
+# ── Phylogeny intermediate files (keep trees & figures) ───────────────────────
+results/phylogeny/**/*.fasta
+results/phylogeny/**/*.fa
+results/phylogeny/**/*.phy
+results/phylogeny/**/*.nex
+results/phylogeny/**/*.mldist
+results/phylogeny/**/*.bionj
+results/phylogeny/**/*.ckp.gz
+results/phylogeny/**/*.iqtree
+results/phylogeny/**/*.log
+results/phylogeny/**/*.gz
+
+# ── PopGen large intermediates ────────────────────────────────────────────────
+# BAMs, VCFs, depth files kept out; keep plots + summary .txt
+results/PopGen/mapping/
+results/PopGen/ROH/vcf/
+results/PopGen/ROH/depth/
+results/PopGen/PSMC/consensus/
+results/PopGen/PSMC/psmcfa/
+results/PopGen/PSMC/psmc/
+results/PopGen/PSMC/bootstrap/
+results/PopGen/GONE/plink/
+results/PopGen/GONE/runs/
+results/PopGen/GONE/tools/
+
+# ── Reference genomes & external data ────────────────────────────────────────
+data/Egretta_eulophotes/
+data/Illumina/
+data/mito/
+data/reference_genomes/
+
+# ── Index & dictionary files ──────────────────────────────────────────────────
+*.fai
+*.gzi
+*.dict
+*.amb
+*.ann
+*.bwt
+*.pac
+*.sa
+
+# ── Compressed archives ───────────────────────────────────────────────────────
+*.tar
+*.tar.gz
+*.tar.bz2
+*.zip
+*.7z
+
+# ── BLAST databases ───────────────────────────────────────────────────────────
+*.nhr
+*.nin
+*.nsq
+*.nsi
+*.nsd
+*.nog
+
+# ── R temporary / cache files ─────────────────────────────────────────────────
+.Rhistory
+.RData
+.Rproj.user/
+*.Rproj
+
+# ── Python cache ──────────────────────────────────────────────────────────────
+__pycache__/
+*.pyc
+*.pyo
+
+# ── Snakemake / Nextflow cache ────────────────────────────────────────────────
+.snakemake/
+.nextflow/
+work/
+
+# ── Conda environments ────────────────────────────────────────────────────────
+scripts/envs/
+
+# ── Editor & OS noise ─────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+*~
+*.swp
+*.swo
+logs/.*
+
+# ── Cleanup tracking files ────────────────────────────────────────────────────
+cleanup/
+
+###############################################################################
+# Force-include: figures, summary tables, scripts, README, Word export
+###############################################################################
+!results/**/*.pdf
+!results/**/*.png
+!results/**/*.svg
+!results/**/*.txt
+!results/PopGen/ROH/plots/
+!results/PopGen/PSMC/plots/
+!results/PopGen/GONE/results/
+!results/phylogeny/**/*.treefile
+!results/phylogeny/**/*.contree
+!results/phylogeny/**/*.tree
+!scripts/
+!shell/
+!logs/*.log*
+!README.md
+!*.docx
+!*.pptx

@@ -1,0 +1,32 @@
+>>> MitoFinder: Gorsachius_magnificus_GCA_034008185.1
+    Assembly:  /media/inter/mkapun/projects/ArdeaInsignis_PopGen/results/mitofinder/Gorsachius_magnificus_GCA_034008185.1_assembly.fa
+    Reference: /media/inter/mkapun/projects/ArdeaInsignis_PopGen/data/mito/refseq_genbank/all_references_combined.gb
+    Started:   Sa Mai 16 08:38:10 CEST 2026
+
+Command line: /opt/MitoFinder/mitofinder -a /work/results/mitofinder/Gorsachius_magnificus_GCA_034008185.1_assembly.fa -j Gorsachius_magnificus_GCA_034008185.1 -o 2 -r /work/data/mito/refseq_genbank/all_references_combined.gb -p 32 --override
+
+Now running MitoFinder ...
+
+Start time : 2026-05-16 08:38:10
+
+Job name = Gorsachius_magnificus_GCA_034008185.1
+
+Creating Output directory : /media/inter/mkapun/projects/ArdeaInsignis_PopGen/results/mitofinder/Gorsachius_magnificus_GCA_034008185.1
+All results will be written here
+
+Program folders:
+MEGAHIT = /opt/MitoFinder/megahit/
+MetaSPAdes folder = /opt/MitoFinder/metaspades/bin/
+IDBA-UD folder = /opt/MitoFinder/idba/bin/
+Blast folder = /opt/MitoFinder/blast/bin/
+ARWEN folder = /opt/MitoFinder/arwen/
+MiTFi folder = /opt/MitoFinder/mitfi/
+tRNAscan-SE folder = /opt/MitoFinder/trnascanSE/tRNAscan-SE-2.0/
+
+
+Formatting database for mitochondrial contigs identification...
+Running mitochondrial contigs identification step...
+MitoFinder dit not found any mitochondrial contig with a size lower than 25000 bp.
+
+Total wall-clock time used by MitoFinder = 0:00:25.397510
+    Finished:  Sa Mai 16 08:38:36 CEST 2026
