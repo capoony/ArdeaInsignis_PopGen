@@ -44,8 +44,8 @@ SAMPLE_COLOURS <- c(
     "Ains_1_2" = "#D95F02" # orange
 )
 SAMPLE_LABELS <- c(
-    "Ains_04"  = "Ains_04",
-    "Ains_1_2" = "Ains_1\u20262"
+    "Ains_04"  = "yellow",
+    "Ains_1_2" = "Yellow left leg / NT6012"
 )
 FILL_COLOURS <- c(
     "Ains_04"  = "#1B9E77",
@@ -174,7 +174,7 @@ for (key in names(SETTINGS)) {
         } +
 
         # Main PSMC trajectory
-        geom_step(linewidth = 1.0) +
+        geom_step(linewidth = 1.0, lineend = "round") +
         scale_x_log10(
             limits = c(X_MIN, X_MAX),
             labels = label_scientific(),

@@ -14,10 +14,10 @@ Genomic data were obtained from **two individuals**:
 
 | Specimen ID | Field code | Sample origin | Sequencing |
 |---|---|---|---|
-| **Ains_wing** | `Ains_04` | blood sample from a recently rescued injured bird (live sample) | ONT long reads (assembly + population genomics) + Illumina short reads |
-| **Ains_wire** | `Ains_1_2` | blood sample from a bird killed by collision with an electric wire | Illumina short reads only |
+| **Ains_wing** | `Ains_04` | "yellow" — bird kept in captivity with amputated wing; blood sample taken at WBHCC, Puna Sang Chu, 28 March 2026 | ONT long reads (assembly + population genomics) + Illumina short reads |
+| **Ains_wire** | `Ains_1_2` | "Yellow left leg / NT6012" — electrocuted bird; blood sample taken at nest site near Tingtibi, Mangde Chhu, 12 May 2025 | Illumina short reads only |
 
-**Taxonomic context:** Family Ardeidae — *Ardea insignis* is most closely related to the large white herons, with *Egretta eulophotes* and *Gorsachius magnificus* (Malayan Night Heron) serving as the nearest species with available chromosome-scale reference genomes.
+**Taxonomic context:** Family Ardeidae — *Ardea insignis* is most closely related to the large white herons, with *Egretta eulophotes* serving as the nearest species with available chromosome-scale reference genome.
 
 ---
 
@@ -27,10 +27,9 @@ Genomic data were obtained from **two individuals**:
 ArdeaInsignis_PopGen/
 ├── data/
 │   ├── Egretta_eulophotes/      # Reference genome (GCA_056459225.1)
-│   ├── Gorsachius_magnificus/   # Reference genome (GCA_034008185.1)
 │   ├── Illumina/
-│   │   ├── Ains_04/             # Illumina reads — Ains_wing (injured bird, live sample)
-│   │   └── Ains_1_2/            # Illumina reads — Ains_wire (electric-wire fatality)
+│   │   ├── Ains_04/             # Illumina reads — Ains_wing ("yellow", captive bird with amputated wing, WBHCC, 28 Mar 2026)
+│   │   └── Ains_1_2/            # Illumina reads — Ains_wire ("Yellow left leg / NT6012", electrocuted, Tingtibi, 12 May 2025)
 │   ├── mito/
 │   │   ├── mito.fasta.gz        # 21 Ardeidae RefSeq mitogenomes
 │   │   └── mito.gb.gz           # Annotated GenBank versions
@@ -91,11 +90,11 @@ ArdeaInsignis_PopGen/
 
 ## 3. Data
 
-### ONT long-read data — Ains_wing (Ains_04)
+### ONT long-read data — Ains_wing / "yellow" (Ains_04)
 
 | Item | Detail |
 |---|---|
-| **Specimen** | Ains_wing (`Ains_04`) — blood sample from a recently rescued injured bird |
+| **Specimen** | Ains_wing (`Ains_04`) — "yellow"; bird kept in captivity with amputated wing; blood sample taken at WBHCC, Puna Sang Chu, 28 March 2026 |
 | **Sequencing platform** | Oxford Nanopore MinION (Mk1C) |
 | **Flow cell / kit** | R10.4.1 / SQK-NBD114-24 |
 | **Basecalling model** | `dna_r10.4.1_e8.2_400bps_sup@v5.2.0` (Dorado 1.4.0) |
@@ -105,8 +104,8 @@ ArdeaInsignis_PopGen/
 
 | Specimen | Field code | Sample origin | Raw data location |
 |---|---|---|---|
-| **Ains_wing** | `Ains_04` | blood sample, recently rescued injured bird | `data/Illumina/Ains_04/` |
-| **Ains_wire** | `Ains_1_2` | blood sample from a bird killed by electric wire | `data/Illumina/Ains_1_2/` |
+| **Ains_wing** | `Ains_04` | "yellow" — captive bird with amputated wing; WBHCC, Puna Sang Chu; 28 March 2026 | `data/Illumina/Ains_04/` |
+| **Ains_wire** | `Ains_1_2` | "Yellow left leg / NT6012" — electrocuted bird; nest site near Tingtibi, Mangde Chhu; 12 May 2025 | `data/Illumina/Ains_1_2/` |
 
 ### Reference genomes
 
@@ -116,7 +115,7 @@ ArdeaInsignis_PopGen/
 
 ---
 
-## 4. Pipeline Overview
+## 4. Assembly Pipeline Overview
 
 The full pipeline is driven by [`shell/main.sh`](shell/main.sh).
 Steps 7–8 are delegated to [`shell/scaffolding.sh`](shell/scaffolding.sh).
@@ -230,14 +229,12 @@ assembly quality was evaluated with QUAST, BUSCO, and BlobTools.
 
 ### Step 6: Reference Genome Downloads
 
-Two chromosome-level heron reference genomes were downloaded from NCBI for
+Chromosome-level heron reference genome  downloaded from NCBI for
 use as scaffolding and comparative references:
 
 - **Egretta eulophotes** (Chinese Egret, GCA_056459225.1 / EgrEul1.0): 45
   chromosomal sequences totalling ~1.24 Gb; used as the primary scaffolding
   reference for RagTag and as the query in SyRI synteny analysis.
-- **Gorsachius magnificus** (Malayan Night Heron, GCA_034008185.1 / SYSU_GOM):
-  alternative reference retained for future comparative analyses.
 
 ```bash
 # Egretta eulophotes — primary scaffolding reference
@@ -245,10 +242,6 @@ mkdir -p data/Egretta_eulophotes
 wget -O data/Egretta_eulophotes/Egretta_eulophotes.fna.gz \
   https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/056/459/225/GCA_056459225.1_EgrEul1.0/GCA_056459225.1_EgrEul1.0_genomic.fna.gz
 
-# Gorsachius magnificus — alternative reference
-mkdir -p data/Gorsachius_magnificus
-wget -O data/Gorsachius_magnificus/Gorsachius_magnificus.fna.gz \
-  https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/034/008/185/GCA_034008185.1_SYSU_GOM/GCA_034008185.1_SYSU_GOM_genomic.fna.gz
 ```
 
 ### Steps 7–8: Scaffolding & Dotplots
@@ -312,7 +305,7 @@ Two dotplots are generated:
 
 ---
 
-## 5. Part C — Comparative Genomics & Phylogenetics
+## 5. Comparative Genomics & Phylogenetics
 
 ### Step 9: Download Ardeidae RefSeq Mitogenomes
 
@@ -736,12 +729,12 @@ max_dp = 2×mean) and used as input for `bcftools roh` (HMM method).
 
 | Individual | Specimen | N ROH | Total ROH (Mb) | F_ROH | Interpretation |
 |---|---|---|---|---|---|
-| **Ains_04** | Ains_wing (injured bird, live sample) | 15 | 1.6 | **0.0014** | Very low inbreeding; ROH predominantly short (<100 kb) or single medium segments; consistent with a historically large or outbred population |
-| **Ains_1_2** | Ains_wire (electric-wire fatality) | 577 | 199.7 | **0.167** | High inbreeding; dominated by medium-to-long ROH (100 kb–5 Mb); indicative of recent population decline and/or consanguinity |
+| **Ains_04** | Ains_wing ("yellow" — captive, amputated wing; WBHCC, Puna Sang Chu; 28 Mar 2026) | 15 | 1.6 | **0.0014** | Very low inbreeding; ROH predominantly short (<100 kb) or single medium segments; consistent with a historically large or outbred population |
+| **Ains_1_2** | Ains_wire ("Yellow left leg / NT6012" — electrocuted; Tingtibi, Mangde Chhu; 12 May 2025) | 577 | 199.7 | **0.167** | High inbreeding; dominated by medium-to-long ROH (100 kb–5 Mb); indicative of recent population decline and/or consanguinity |
 
 ##### ROH length class breakdown
 
-**Ains_04 (Ains_wing — injured bird, live sample)**
+**Ains_04 (Ains_wing — "yellow", captive bird with amputated wing, WBHCC, Puna Sang Chu, 28 Mar 2026)**
 
 | ROH class | N | Total (Mb) | Mean (Mb) |
 |---|---|---|---|
@@ -749,7 +742,7 @@ max_dp = 2×mean) and used as input for `bcftools roh` (HMM method).
 | 100 kb – 1 Mb | 1 | 0.484 | 0.484 |
 | 1 – 5 Mb | 1 | 1.115 | 1.115 |
 
-**Ains_1_2 (Ains_wire — electric-wire fatality)**
+**Ains_1_2 (Ains_wire — "Yellow left leg / NT6012", electrocuted, Tingtibi, Mangde Chhu, 12 May 2025)**
 
 | ROH class | N | Total (Mb) | Mean (Mb) |
 |---|---|---|---|
@@ -761,12 +754,12 @@ max_dp = 2×mean) and used as input for `bcftools roh` (HMM method).
 
 The two individuals differ dramatically in their inbreeding signatures:
 
-**Ains_04 (Ains_wing)** shows a near-baseline F_ROH of 0.0014 — comparable to individuals
+**Ains_04 (Ains_wing / "yellow")** shows a near-baseline F_ROH of 0.0014 — comparable to individuals
 from large, panmictic vertebrate populations. The handful of short ROH (<100 kb)
 reflect ancient background relatedness rather than recent inbreeding. This
 individual shows no sign of recent consanguinity.
 
-**Ains_1_2 (Ains_wire)** carries a markedly elevated F_ROH of 0.167 — a level typical of
+**Ains_1_2 (Ains_wire / "Yellow left leg / NT6012")** carries a markedly elevated F_ROH of 0.167 — a level typical of
 first- or second-cousin matings (expected F ≈ 0.0625–0.125) or of populations
 that have undergone severe recent bottlenecks. The ROH spectrum is dominated
 by medium-length segments (100 kb–1 Mb; 378 segments, 131 Mb), which signal
@@ -778,38 +771,35 @@ in the 20th century. No ROH > 5 Mb were detected, suggesting the most extreme
 very-recent (< 5–10 generation) inbreeding is not yet dominant — but the
 trajectory is concerning given the current census of ~40 mature individuals.
 
-> ⚠️ **Methodological caveat — reference bias for Ains_04 (F_ROH severely underestimated):**
+> ⚠️ **Methodological note — self-reference mapping for Ains_04:**
 > The RagTag-scaffolded reference assembly was constructed from Ains_04's
-> own ONT reads. Genome assemblers (including Flye) collapse the two
-> haplotypes into a single consensus sequence, retaining only one haplotype's
-> allele at heterozygous sites. When Ains_04's Illumina reads are mapped back
-> to this assembly, reads from the *discarded* haplotype pile up at those
-> positions and are called as heterozygous SNPs — even though the individual
-> is genuinely homozygous at most of the genome. These spurious heterozygous
-> calls interrupt ROH tracts, producing an artificially low F_ROH.
+> own ONT reads. This means the reference genome is perfectly tailored to
+> this individual: at every truly heterozygous site the assembler retains
+> one allele in the consensus, and reads carrying the other allele map back
+> and are correctly called as heterozygous (the BUSCO duplication rate of
+> 0.5% confirms that haplotig removal is negligible, so virtually no
+> heterozygous sites are *lost* — both alleles map to the same locus and
+> are detected normally). Self-reference mapping therefore does **not**
+> introduce spurious heterozygous calls; if anything it provides cleaner,
+> lower-error genotypes than mapping to a diverged reference.
 >
-> **Independent evidence from GenomeScope** (k-mer analysis of the raw ONT
-> reads, entirely reference-free) confirms that Ains_04 is in reality
-> **99.81–99.98% homozygous** (heterozygosity 0.023–0.193%;
-> `results/denovo/results/GenomeSize/ArdeaInsignis/summary.txt`). This is
-> consistent with extreme inbreeding — not with an F_ROH of 0.0014. The
-> ROH-based result for Ains_04 is therefore an artifact of self-reference
-> mapping and should not be interpreted biologically. **Ains_04's true F_ROH
-> is expected to be substantially higher than 0.0014** (the GenomeScope
-> heterozygosity of ~0.1% corresponds to a theoretical F ≈ 0.99 under a
-> simple inbreeding model). Ains_1_2, mapped to a reference derived from a
-> different individual, is not affected by this bias; its F_ROH = 0.167
-> reflects genuine recent inbreeding. A haplotype-resolved assembly or a
-> neutral outgroup reference would be required to obtain an unbiased ROH
-> estimate for Ains_04.
-
-**Conservation implication:** The inter-individual variation in F_ROH (0.0014
-vs. 0.167) from just two individuals already reveals heterogeneity in
-inbreeding load within this critically endangered species. Ains_1_2's ROH
-profile warrants particular attention in any future captive-breeding or
-translocation programme. Larger sample sizes are needed to assess population-
-wide inbreeding depression risk and to identify individuals with low kinship
-suitable for managed pairings.
+> The low F_ROH of 0.0014 for Ains_04 is therefore likely a genuine
+> biological signal: it indicates that the ~0.1% residual heterozygosity
+> is distributed as short, scattered segments throughout the genome rather
+> than concentrated in long contiguous ROH blocks. This pattern is
+> characteristic of **ancient** background inbreeding — where heterozygosity
+> has been eroded uniformly over many generations — rather than recent
+> consanguinity (which produces long ROH). It is fully consistent with the
+> GenomeScope estimate of 99.81–99.98% homozygosity: a genome can be
+> globally near-homozygous and yet show a low F_ROH if the remaining
+> heterozygous sites are evenly interspersed, breaking up any potential
+> ROH tracts.
+>
+> Ains_1_2 (F_ROH = 0.167), mapped to a reference from a *different*
+> individual, shows a contrasting pattern of long, recent ROH and is not
+> affected by self-reference considerations. The contrast between the two
+> individuals thus reflects a genuine biological difference in the
+> *timing* of inbreeding rather than a mapping artefact.
 
 ##### Figures
 
@@ -856,13 +846,61 @@ known PSMC artefacts and are disregarded.
 ![PSMC comparison — both individuals, setting B (Split-2)](results/PopGen/PSMC/plots/PSMC_compare_B_split2.png)
 
 *PSMC effective population size history for both* Ardea insignis *individuals
-(Ains\_wing / Ains\_04 = teal; Ains\_wire / Ains\_1\_2 = orange) under the artefact-robust Split-2 parameter
+(Ains\_wing / Ains\_04 / "yellow" = teal; Ains\_wire / Ains\_1\_2 / "Yellow left leg / NT6012" = orange) under the artefact-robust Split-2 parameter
 setting (`-p "2+2+25*2+4+6"`; Hilgers et al. 2024). Shaded ribbons = 95% bootstrap
 CI (100 replicates). X-axis: years before present (log scale). Only peaks
 consistent across settings B and C are interpreted as genuine demographic events.*
 
 Script: [`shell/popgen_psmc.sh`](shell/popgen_psmc.sh) | Plot script: [`scripts/psmc_compare_plot.R`](scripts/psmc_compare_plot.R)  
 Output: `results/PopGen/PSMC/`
+
+#### PSMC platform comparison — Illumina vs ONT (yellow / Ains_04)
+
+The same individual ("yellow" / Ains_04) was sequenced on both Illumina
+short reads (used for the population-genomics BAM) and ONT long reads (used
+for the *de novo* assembly). PSMC was run independently on each platform's
+consensus FASTQ, allowing a direct assessment of how much sequencing
+technology influences the inferred demographic history.
+
+![PSMC ONT vs Illumina — setting B (Split-2)](results/PopGen/PSMC/plots/PSMC_ONT_vs_Illumina_B_split2.png)
+
+*PSMC Ne trajectories for "yellow" / Ains_04 under the artefact-robust Split-2 setting
+(`-p "2+2+25*2+4+6"`). Teal = Illumina; purple = ONT. Shaded ribbons = 95% bootstrap CI (100 replicates).*
+
+##### Interpretation
+
+Despite the fundamental differences between short- and long-read sequencing
+(error profiles, read length, mapping behaviour, depth uniformity), the two
+platforms recover a remarkably consistent demographic history:
+
+| Time point | Ne — Illumina | Ne — ONT |
+|---|---|---|
+| ~10 ka | ~1,600 | ~1,600 |
+| ~20 ka (LGM) | ~2,900 | ~2,900 |
+| ~50 ka | ~7,000 | ~7,500 |
+| ~100 ka | ~14,000–18,000 | ~16,000–19,000 |
+| ~200–400 ka | ~35,000–50,000 | ~35,000–41,000 |
+| Peak (~1–2 Ma) | ~65,000–106,000 | ~73,000–130,000 |
+
+The overall trajectory is the same in both: a long, gradual decline from a
+Pleistocene peak of ~50,000–130,000 to a Holocene Ne of ~1,500–2,000,
+consistent with progressive habitat contraction and the species' current
+critically endangered status.
+
+The principal differences are confined to the **ancient, signal-poor tail**
+(> 1 Mya), where ONT estimates a somewhat higher and more uncertain peak Ne.
+This is expected: ONT consensus sequences derived from a *de novo* assembly
+carry elevated substitution error rates at very short-range heterozygous
+windows, which can slightly inflate PSMC estimates of very ancient coalescence.
+Within the interpretable window (10 ka – 500 ka), both platforms agree to
+within bootstrap uncertainty and should be considered equally reliable.
+
+The convergence across platforms provides strong independent validation that
+the inferred demographic decline is a genuine biological signal rather than a
+sequencing or mapping artefact.
+
+Script: [`scripts/psmc_ont_vs_illumina_plot.R`](scripts/psmc_ont_vs_illumina_plot.R)  
+Output: `results/PopGen/PSMC/plots/PSMC_ONT_vs_Illumina_*.pdf/png`
 
 ---
 

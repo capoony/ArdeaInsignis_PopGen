@@ -148,14 +148,25 @@ for SAMPLE in "${!SAMPLES[@]}"; do
 
     echo "  ${SAMPLE}: converting VCF..."
 
-    # Step 2a: rename chromosomes in VCF (scaffold name → integer)
-    # Step 2b: filter to biallelic SNPs, no missing genotypes
-    # Step 2c: export classic PLINK ped/map
+    # Step 2a: keep only the 31 CM* chromosome-level scaffolds (drop all
+    # unplaced JBFSMF* etc. contigs), then rename CM* → integers 1–31.
+    # These are two separate steps because bcftools annotate --rename-chrs
+    # applies renaming before the -r region filter, so filtering by original
+    # name must be done first with bcftools view.
+    TMP_VCF="${PLINK_DIR}/${SAMPLE}_renamed.vcf.gz"
+    REGIONS=$(awk '{print $1}' "${CHR_RENAME}" | paste -sd ',')
+    ${BCFTOOLS} view \
+        -r "${REGIONS}" \
+        "${VCF}" | \
     ${BCFTOOLS} annotate \
         --rename-chrs "${CHR_RENAME}" \
-        "${VCF}" | \
+        -O z -o "${TMP_VCF}"
+    ${BCFTOOLS} index -t "${TMP_VCF}"
+
+    # Step 2b: filter to biallelic SNPs, no missing genotypes
+    # Step 2c: export classic PLINK ped/map
     ${PLINK2} \
-        --vcf /dev/stdin \
+        --vcf "${TMP_VCF}" \
         --chr-set ${N_CHR} \
         --chr ${CHR_LIST} \
         --snps-only \
@@ -166,6 +177,8 @@ for SAMPLE in "${!SAMPLES[@]}"; do
         --out "${OUT}" \
         --threads 4 \
         --no-psam-pheno
+
+    rm -f "${TMP_VCF}"
 
     echo "  ${SAMPLE}: ped/map written to ${OUT}.{ped,map}"
 ) &

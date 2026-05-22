@@ -1,0 +1,65 @@
+===================================================================
+GONE Demographic Analysis — Ardea insignis
+Santiago et al. 2020 (doi:10.1093/molbev/msaa169)
+===================================================================
+
+Step 0: Setting up GONE...
+  GONE already present at: /media/inter/mkapun/projects/ArdeaInsignis_PopGen/results/PopGen/GONE/tools/Linux/
+
+Step 1: Building chromosome rename map...
+  Mapped 31 chromosomes → integers 1–31
+  Rename map: /media/inter/mkapun/projects/ArdeaInsignis_PopGen/results/PopGen/GONE/chr_rename.txt
+
+Step 2: Converting VCF → PLINK ped/map for each sample...
+  Ains_04: converting VCF...
+  Ains_1_2: converting VCF...
+PLINK v2.00a3.7LM 64-bit Intel (24 Oct 2022)   www.cog-genomics.org/plink/2.0/
+(C) 2005-2022 Shaun Purcell, Christopher Chang   GNU General Public License v3
+Logging to /media/inter/mkapun/projects/ArdeaInsignis_PopGen/results/PopGen/GONE/plink/Ains_1_2.log.
+Options in effect:
+  --chr 1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31
+  --chr-set 31
+  --export ped
+  --geno 0
+  --max-alleles 2
+  --min-alleles 2
+  --no-psam-pheno
+  --out /media/inter/mkapun/projects/ArdeaInsignis_PopGen/results/PopGen/GONE/plink/Ains_1_2
+  --snps-only
+  --threads 4
+  --vcf /media/inter/mkapun/projects/ArdeaInsignis_PopGen/results/PopGen/GONE/plink/Ains_1_2_renamed.vcf.gz
+
+Start time: Fri May 22 11:19:48 2026
+2051182 MiB RAM detected; reserving 1025591 MiB for main workspace.
+Using up to 4 compute threads.
+Error: No variants in --vcf file.
+End time: Fri May 22 11:19:48 2026
+PLINK v2.00a3.7LM 64-bit Intel (24 Oct 2022)   www.cog-genomics.org/plink/2.0/
+(C) 2005-2022 Shaun Purcell, Christopher Chang   GNU General Public License v3
+Logging to /media/inter/mkapun/projects/ArdeaInsignis_PopGen/results/PopGen/GONE/plink/Ains_04.log.
+Options in effect:
+  --chr 1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31
+  --chr-set 31
+  --export ped
+  --geno 0
+  --max-alleles 2
+  --min-alleles 2
+  --no-psam-pheno
+  --out /media/inter/mkapun/projects/ArdeaInsignis_PopGen/results/PopGen/GONE/plink/Ains_04
+  --snps-only
+  --threads 4
+  --vcf /media/inter/mkapun/projects/ArdeaInsignis_PopGen/results/PopGen/GONE/plink/Ains_04_renamed.vcf.gz
+
+Start time: Fri May 22 11:19:48 2026
+2051182 MiB RAM detected; reserving 1025591 MiB for main workspace.
+Using up to 4 compute threads.
+Error: No variants in --vcf file.
+End time: Fri May 22 11:19:48 2026
+  All PLINK conversions complete.
+
+Step 3: Checking SNP counts per chromosome (GONE limit: 50,000)...
+  Ains_04: map file missing — skipping thinning check
+  Ains_1_2: map file missing — skipping thinning check
+
+Step 4: Setting up GONE run directories...
+cp: der Aufruf von stat für '/media/inter/mkapun/projects/ArdeaInsignis_PopGen/results/PopGen/GONE/plink/Ains_04.ped' ist nicht möglich: Datei oder Verzeichnis nicht gefunden
