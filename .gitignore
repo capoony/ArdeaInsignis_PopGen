@@ -146,6 +146,15 @@ docs/
 ###############################################################################
 # Force-include: figures, summary tables, scripts, README, Word export
 ###############################################################################
+!results/denovo/
+results/denovo/**
+!results/denovo/output/
+!results/denovo/results/
+!results/denovo/results/GenomeSize/
+!results/denovo/results/GenomeSize/ArdeaInsignis/
+!results/denovo/output/blobtools.blob.circle.png
+!results/denovo/output/blobtools.snail.png
+!results/denovo/results/GenomeSize/ArdeaInsignis/linear_plot.png
 !results/**/*.pdf
 !results/**/*.png
 !results/**/*.svg
@@ -156,6 +165,8 @@ docs/
 !results/phylogeny/**/*.treefile
 !results/phylogeny/**/*.contree
 !results/phylogeny/**/*.tree
+results/denovo/results/GenomeSize/ArdeaInsignis/*
+!results/denovo/results/GenomeSize/ArdeaInsignis/linear_plot.png
 !scripts/
 !shell/
 !logs/*.log*
