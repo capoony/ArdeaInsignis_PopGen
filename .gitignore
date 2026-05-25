@@ -141,6 +141,7 @@ logs/.*
 
 # ── Cleanup tracking files ────────────────────────────────────────────────────
 cleanup/
+docs/
 
 ###############################################################################
 # Force-include: figures, summary tables, scripts, README, Word export
@@ -161,3 +162,25 @@ cleanup/
 !README.md
 !*.docx
 !*.pptx
+
+# ── Local run artefacts to keep out of GitHub sync ──────────────────────────
+# Large regenerated PopGen result folders (runtime outputs)
+results/PopGen/GONE/plots/
+results/PopGen/GONE/results/
+results/PopGen/GONE_stringent/
+results/PopGen/GONE_outgroups_stringent/
+results/PopGen/PSMC_stringent/
+results/PopGen/PSMC_outgroups/
+results/PopGen/PSMC_outgroups_stringent/
+
+# Transient outgroup/stringent run logs
+logs/ECMSD_outgroups.log
+logs/download_outgroup_sra.log
+logs/fastp_trim_outgroups.log
+logs/popgen_map_outgroups.log
+logs/popgen_psmc_outgroups.log
+logs/popgen_psmc_stringent.log
+logs/popgen_psmc_outgroups_stringent.log
+logs/popgen_gone_stringent.log
+logs/popgen_gone_outgroups_stringent.log
+logs/docs/

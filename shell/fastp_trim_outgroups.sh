@@ -12,7 +12,7 @@
 # Output: data/Illumina/<SAMPLE>/<SAMPLE>_{1,2}_trimmed.fastq.gz
 #         data/Illumina/<SAMPLE>/<SAMPLE>.{html,json}
 #
-# Next step: qsub shell/popgen_map_outgroups.sh
+# Next step: qsub shell/qsub_ecmsd_outgroups.sh, then qsub shell/popgen_map_outgroups.sh
 #
 # Submit: qsub shell/fastp_trim_outgroups.sh
 ###############################################################################
@@ -71,5 +71,6 @@ conda deactivate
 echo ""
 echo "==================================================================="
 echo "fastp trimming complete for outgroup samples."
-echo "Next: qsub shell/popgen_map_outgroups.sh"
+echo "Next: qsub shell/qsub_ecmsd_outgroups.sh"
+echo "Then: qsub shell/popgen_map_outgroups.sh"
 echo "==================================================================="

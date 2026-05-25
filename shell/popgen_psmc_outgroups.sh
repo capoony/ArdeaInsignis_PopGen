@@ -2,14 +2,14 @@
 ###############################################################################
 # PSMC Demographic History — Outgroup species (A. herodias + A. cinerea)
 #
-# Mirrors popgen_psmc.sh exactly but runs on the four outgroup samples mapped
-# against the Ardea insignis scaffolded reference.
+# Mirrors popgen_psmc.sh but runs on the four outgroup samples mapped
+# against the Ardea cinerea reference (GCA_982553185.1).
+# Using a congeneric reference avoids heterozygosity suppression caused by
+# reference bias when mapping to the heterologous A. insignis assembly.
 #
-# Samples:
+# Samples (current run set):
 #   Aher_1  — Ardea herodias  SRR18034035  (Illumina NovaSeq)
 #   Aher_2  — Ardea herodias  SRR18034036  (Illumina NovaSeq)
-#   Acin_1  — Ardea cinerea   SRR18034047  (Illumina NovaSeq)
-#   Acin_2  — Ardea cinerea   SRR31729374  (DNBSEQ-T7)
 #
 # Three PSMC parameter settings (Hilgers et al. 2024 artefact correction):
 #   (A) Default  : -p "4+25*2+4+6"
@@ -30,7 +30,7 @@
 #PBS -N popgen_psmc_outgroups
 #PBS -o /media/inter/mkapun/projects/ArdeaInsignis_PopGen/logs/popgen_psmc_outgroups.log
 #PBS -j oe
-#PBS -l select=1:ncpus=200:mem=400gb
+#PBS -l select=1:ncpus=100:mem=400gb
 
 set -euo pipefail
 
@@ -39,12 +39,12 @@ set -euo pipefail
 ###############################################################################
 
 WD="/media/inter/mkapun/projects/ArdeaInsignis_PopGen"
-REF="${WD}/results/PopGen/mapping/ragtag.scaffold.bgz.fa.gz"
-MAPDIR="${WD}/results/PopGen/mapping"
+MAPDIR="${WD}/results/PopGen/PSMC_outgroups/mapping"
+REF="${MAPDIR}/Ardea_cinerea_GCA_982553185.1.bgz.fa.gz"
 OUTDIR="${WD}/results/PopGen/PSMC_outgroups"
 LOGS="${WD}/logs"
-THREADS=200          # total CPUs; 4 samples × 50 threads each
-SAMPLE_THREADS=50    # threads per sample (4 samples run in parallel)
+THREADS=100          # total CPUs requested; 2 samples × 25 threads each
+SAMPLE_THREADS=25    # threads per sample (2 samples run in parallel)
 BOOTSTRAP=100
 BOOTSTRAP_THREADS=25 # parallel bootstrap jobs per setting
 
@@ -64,12 +64,12 @@ SAMTOOLS=/opt/bioinformatics/samtools-1.18/samtools
 mkdir -p "${OUTDIR}"/{depth,consensus,psmcfa,psmc,bootstrap,plots}
 
 ###############################################################################
-# Process all four samples in parallel (each in a subshell)
+# Process selected outgroup samples in parallel (each in a subshell)
 ###############################################################################
 
-for SAMPLE in Aher_1 Aher_2 Acin_1 Acin_2; do
+for SAMPLE in Aher_1 Aher_2; do
 (
-BAM="${MAPDIR}/${SAMPLE}_ILL_scaffold.bam"
+BAM="${MAPDIR}/${SAMPLE}_ILL_Acin_ref.bam"
 
 echo "==================================================================="
 echo "PSMC Demographic Analysis — ${SAMPLE}"
@@ -309,7 +309,22 @@ PLOT_DIR="${OUTDIR}/plots"
 MU_PER_YEAR=$(python3 -c "print(${MU_PER_GEN} / ${GENERATION_TIME})")
 RSCRIPT_DIR="$(dirname "$(realpath "$0")")/../scripts"
 
-Rscript "${RSCRIPT_DIR}/psmc_outgroups_plot.R" \
+Rscript "/media/inter/mkapun/projects/ArdeaInsignis_PopGen/scripts/psmc_outgroups_plot.R" \
+    "${PLOT_DIR}" \
+    "${MU_PER_GEN}" \
+    "${GENERATION_TIME}"
+
+###############################################################################
+# 9. All-species comparison plots (A. insignis + A. herodias + A. cinerea)
+###############################################################################
+
+echo ""
+echo "Step 9: Generating all-species comparison plots (R/ggplot2)..."
+
+AINS_PLOT_DIR="${WD}/results/PopGen/PSMC/plots"
+
+Rscript "/media/inter/mkapun/projects/ArdeaInsignis_PopGen/scripts/psmc_all_species_plot.R" \
+    "${AINS_PLOT_DIR}" \
     "${PLOT_DIR}" \
     "${MU_PER_GEN}" \
     "${GENERATION_TIME}"

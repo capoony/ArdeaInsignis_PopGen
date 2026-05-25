@@ -27,7 +27,7 @@ plot_dir <- if (length(args) >= 1) {
 } else {
     "/media/inter/mkapun/projects/ArdeaInsignis_PopGen/results/PopGen/PSMC_outgroups/plots"
 }
-mu_gen   <- if (length(args) >= 2) as.numeric(args[2]) else 1.23e-8
+mu_gen <- if (length(args) >= 2) as.numeric(args[2]) else 1.23e-8
 gen_time <- if (length(args) >= 3) as.numeric(args[3]) else 10
 
 stopifnot(!is.na(mu_gen), !is.na(gen_time))
@@ -53,10 +53,10 @@ GROUP_TITLES <- list(
 
 # Colour palette — 4 samples
 SAMPLE_COLOURS <- c(
-    "Aher_1" = "#1B9E77",   # teal
-    "Aher_2" = "#66C2A5",   # light teal
-    "Acin_1" = "#D95F02",   # orange
-    "Acin_2" = "#FC8D62"    # light orange
+    "Aher_1" = "#1B9E77", # teal
+    "Aher_2" = "#66C2A5", # light teal
+    "Acin_1" = "#D95F02", # orange
+    "Acin_2" = "#FC8D62" # light orange
 )
 
 SAMPLE_LABELS <- c(
@@ -89,7 +89,7 @@ read_txt <- function(f) {
 # ── Build data for one group × setting ───────────────────────────────────────
 build_data <- function(samples, key) {
     main_rows <- list()
-    ci_rows   <- list()
+    ci_rows <- list()
 
     for (samp in samples) {
         f0 <- file.path(plot_dir, paste0(samp, "_", key, ".0.txt"))
@@ -103,7 +103,7 @@ build_data <- function(samples, key) {
         main_rows[[samp]] <- d0
 
         # Bootstrap CI
-        pattern  <- paste0("^", samp, "_", key, "\\.[1-9][0-9]*\\.txt$")
+        pattern <- paste0("^", samp, "_", key, "\\.[1-9][0-9]*\\.txt$")
         bs_files <- list.files(plot_dir, pattern = pattern, full.names = TRUE)
 
         if (length(bs_files) > 0) {
@@ -121,23 +121,29 @@ build_data <- function(samples, key) {
             if (is.null(dim(bs_mat))) bs_mat <- matrix(bs_mat, ncol = 1)
             ci_rows[[samp]] <- data.frame(
                 sample = samp,
-                years  = ref_years,
-                Ne_lo  = apply(bs_mat, 1, quantile, 0.025, na.rm = TRUE),
-                Ne_hi  = apply(bs_mat, 1, quantile, 0.975, na.rm = TRUE),
+                years = ref_years,
+                Ne_lo = apply(bs_mat, 1, quantile, 0.025, na.rm = TRUE),
+                Ne_hi = apply(bs_mat, 1, quantile, 0.975, na.rm = TRUE),
                 stringsAsFactors = FALSE
             )
-            cat(sprintf("    %s %s: %d bootstrap replicates\n",
-                samp, key, length(bs_files)))
+            cat(sprintf(
+                "    %s %s: %d bootstrap replicates\n",
+                samp, key, length(bs_files)
+            ))
         } else {
-            cat(sprintf("    %s %s: no bootstrap files — CI ribbon omitted\n",
-                samp, key))
+            cat(sprintf(
+                "    %s %s: no bootstrap files — CI ribbon omitted\n",
+                samp, key
+            ))
         }
     }
 
     main_data <- do.call(rbind, Filter(Negate(is.null), main_rows))
-    ci_data   <- if (length(ci_rows) > 0) {
+    ci_data <- if (length(ci_rows) > 0) {
         do.call(rbind, Filter(Negate(is.null), ci_rows))
-    } else NULL
+    } else {
+        NULL
+    }
 
     list(main = main_data, ci = ci_data)
 }
@@ -156,12 +162,14 @@ make_plot <- function(samples, key, group_name, setting_label) {
     plot_main <- dat$main[dat$main$years >= X_MIN, ]
 
     # Only include colours/labels for samples present in data
-    present  <- unique(plot_main$sample)
+    present <- unique(plot_main$sample)
     cols_use <- SAMPLE_COLOURS[present]
     labs_use <- SAMPLE_LABELS[present]
 
-    p <- ggplot(plot_main,
-            aes(x = years, y = Ne, colour = sample, fill = sample)) +
+    p <- ggplot(
+        plot_main,
+        aes(x = years, y = Ne, colour = sample, fill = sample)
+    ) +
 
         # CI ribbons
         {
@@ -169,11 +177,15 @@ make_plot <- function(samples, key, group_name, setting_label) {
                 ci_plot <- dat$ci[dat$ci$years >= X_MIN, ]
                 geom_ribbon(
                     data = ci_plot,
-                    aes(x = years, ymin = Ne_lo, ymax = Ne_hi,
-                        fill = sample, colour = NULL),
+                    aes(
+                        x = years, ymin = Ne_lo, ymax = Ne_hi,
+                        fill = sample, colour = NULL
+                    ),
                     alpha = 0.18, inherit.aes = FALSE
                 )
-            } else NULL
+            } else {
+                NULL
+            }
         } +
 
         geom_step(linewidth = 1.0, lineend = "round") +
@@ -191,10 +203,12 @@ make_plot <- function(samples, key, group_name, setting_label) {
         ) +
         annotation_logticks(sides = "bl", size = 0.3) +
         scale_colour_manual(values = cols_use, labels = labs_use, name = "Sample") +
-        scale_fill_manual(  values = cols_use, labels = labs_use, name = "Sample") +
+        scale_fill_manual(values = cols_use, labels = labs_use, name = "Sample") +
         labs(
-            title    = paste0("PSMC effective population size \u2014 ",
-                               GROUP_TITLES[[group_name]], "  |  ", setting_label),
+            title = paste0(
+                "PSMC effective population size \u2014 ",
+                GROUP_TITLES[[group_name]], "  |  ", setting_label
+            ),
             subtitle = paste0(
                 "\u03bc = ", mu_gen, " per generation  |  g = ", gen_time, " yr  |  ",
                 "Mapped to Ardea insignis reference  |  ",
@@ -211,16 +225,20 @@ make_plot <- function(samples, key, group_name, setting_label) {
             legend.text      = element_text(size = 11),
             legend.title     = element_text(size = 11, face = "bold"),
             plot.title       = element_text(size = 13, face = "bold"),
-            plot.subtitle    = element_text(size = 9,  colour = "grey40"),
+            plot.subtitle    = element_text(size = 9, colour = "grey40"),
             panel.grid.major = element_line(colour = "grey88"),
             panel.grid.minor = element_blank(),
             axis.title       = element_text(size = 12)
         )
 
-    pdf_out <- file.path(plot_dir,
-        paste0("PSMC_outgroups_", group_name, "_", key, ".pdf"))
-    png_out <- file.path(plot_dir,
-        paste0("PSMC_outgroups_", group_name, "_", key, ".png"))
+    pdf_out <- file.path(
+        plot_dir,
+        paste0("PSMC_outgroups_", group_name, "_", key, ".pdf")
+    )
+    png_out <- file.path(
+        plot_dir,
+        paste0("PSMC_outgroups_", group_name, "_", key, ".png")
+    )
     suppressWarnings({
         ggsave(pdf_out, p, width = 10, height = 6)
         ggsave(png_out, p, width = 10, height = 6, dpi = 300)

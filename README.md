@@ -464,9 +464,9 @@ bash shell/popgen_roh.sh
 
 ### Step 19: PSMC Demographic History
 
-The Pairwise Sequentially Markovian Coalescent (PSMC; Li & Durbin 2011)
-infers past effective population size (Ne) from the heterozygosity patterns
-in a single diploid genome.
+Past effective population size (Ne) was inferred with the Pairwise
+Sequentially Markovian Coalescent (PSMC; Li & Durbin 2011) from
+heterozygosity patterns in a single diploid genome.
 
 #### ⚠️ PSMC artefact correction (Hilgers et al. 2025)
 
@@ -506,6 +506,16 @@ Output: `results/PopGen/PSMC/`.
 ```bash
 bash shell/popgen_psmc.sh
 ```
+
+Robustness was evaluated with a stringent re-run (repeat-masked, contig-filtered, and stricter quality/depth filters):
+
+- `shell/popgen_psmc_stringent.sh` (A. insignis: CM pseudochromosomes only)
+- `shell/popgen_psmc_outgroups_stringent.sh` (A. herodias outgroup branch; scaffolds ≥250 kb)
+
+Stringent output directories:
+
+- `results/PopGen/PSMC_stringent/`
+- `results/PopGen/PSMC_outgroups_stringent/`
 
 ---
 
@@ -854,6 +864,45 @@ consistent across settings B and C are interpreted as genuine demographic events
 Script: [`shell/popgen_psmc.sh`](shell/popgen_psmc.sh) | Plot script: [`scripts/psmc_compare_plot.R`](scripts/psmc_compare_plot.R)  
 Output: `results/PopGen/PSMC/`
 
+#### PSMC stringent validation (repeat-masked + stricter filters)
+
+Robustness to repeat-driven and low-quality-site artefacts was evaluated by
+repeating PSMC with a stringent setup:
+
+- RepeatMasker-based repeat exclusion
+- Contig/scaffold filtering (A. insignis: CM* only; A. herodias outgroup scaffolds ≥250 kb)
+- Stringent calling filters: mapq ≥ 30, baseq ≥ 30, min_dp = mean/2, max_dp = 2×mean
+
+The stringent trajectories remained concordant with the standard analysis in
+the interpretable interval, and the long-term decline signal was preserved.
+
+![PSMC stringent comparison — both A. insignis individuals, setting B (Split-2)](results/PopGen/PSMC_stringent/plots/PSMC_compare_B_split2.png)
+
+![PSMC stringent A. herodias outgroup overlay, setting B (Split-2)](results/PopGen/PSMC_outgroups_stringent/plots/PSMC_outgroups_Aherodias_B_split2.png)
+
+##### Interpretation (stringent validation)
+
+The stringent re-analysis supported the same biological conclusion as the
+standard pipeline: a long-term decline in *Ardea insignis* effective
+population size from older high values toward low recent-Holocene Ne.
+
+Key interpretation points:
+
+- The overall curve shape and the timing/order of major features are stable
+    between standard and stringent runs.
+- Any small shifts in absolute Ne are expected after removing repeats and
+    tightening depth/quality thresholds; these shifts do not change the
+    direction of demographic inference.
+- Peaks visible only in artefact-prone parameter setting A remain
+    non-interpretable; robust signal is defined by agreement between settings
+    B and C.
+- A. herodias outgroup stringent runs remain useful primarily as qualitative comparison
+    trajectories (shape/timing), while absolute cross-species offsets should be
+    interpreted cautiously because coverage and mapping context still differ.
+
+Stringent scripts: [`shell/popgen_psmc_stringent.sh`](shell/popgen_psmc_stringent.sh), [`shell/popgen_psmc_outgroups_stringent.sh`](shell/popgen_psmc_outgroups_stringent.sh)  
+Outputs: `results/PopGen/PSMC_stringent/`, `results/PopGen/PSMC_outgroups_stringent/`
+
 #### PSMC platform comparison — Illumina vs ONT (yellow / Ains_04)
 
 The same individual ("yellow" / Ains_04) was sequenced on both Illumina
@@ -1006,3 +1055,5 @@ with `data.table` and `ggplot2`.
 | `results/PopGen/PSMC/plots/PSMC_compare_A_default.pdf/png` | Both individuals, setting A (default) — for artefact comparison |
 | `results/PopGen/PSMC/plots/PSMC_compare_B_split2.pdf/png` | Both individuals, setting B (Split-2) — **artefact-robust, primary figure** |
 | `results/PopGen/PSMC/plots/PSMC_compare_C_split4.pdf/png` | Both individuals, setting C (Split-4) — severe recent decline test |
+| `results/PopGen/PSMC_stringent/plots/PSMC_compare_B_split2.pdf/png` | Stringent-filtered PSMC validation (A. insignis, Split-2) |
+| `results/PopGen/PSMC_outgroups_stringent/plots/PSMC_outgroups_Aherodias_B_split2.pdf/png` | Stringent A. herodias outgroup overlay (Split-2) |

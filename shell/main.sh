@@ -73,7 +73,7 @@ qsub "${WD}/shell/nanoplot.sh"
 qsub "${WD}/shell/bam2fastq.sh"
 
 ###############################################################################
-# 5. Taxonomic screen with ECMSD (contamination check)
+# 5. Taxonomic screen with ECMSD on ONT reads (pre-assembly contamination check)
 # Documentation: https://github.com/nhmvienna/ECMSD
 ###############################################################################
 
@@ -249,6 +249,14 @@ qsub "${WD}/shell/popgen_roh.sh"
 qsub "${WD}/shell/popgen_gone.sh"
 
 ###############################################################################
+# 22b. Demographic history — GONE (STRINGENT)
+#      Repeat-masked + CM-only contigs + stricter filters
+#      (MQ≥30, BQ≥30, minDP=mean/2, maxDP=2×mean)
+###############################################################################
+
+qsub "${WD}/shell/popgen_gone_stringent.sh"
+
+###############################################################################
 # PART E — COMPARATIVE PSMC (outgroup species: A. herodias + A. cinerea)
 ###############################################################################
 
@@ -267,15 +275,22 @@ qsub "${WD}/shell/download_outgroup_sra.sh"
 #     (requires step 23 — raw FASTQ downloaded)
 ###############################################################################
 
-qsub "${WD}/shell/fastp_trim_outgroups.sh"
+qsub -W block=true "${WD}/shell/fastp_trim_outgroups.sh"
+
+###############################################################################
+# 24b. Taxonomic screen with ECMSD on outgroup Illumina reads
+#      (requires step 24 — trimmed reads; run before mapping/PSMC)
+###############################################################################
+
+qsub "${WD}/shell/qsub_ecmsd_outgroups.sh"
 
 ###############################################################################
 # 25. Map outgroup reads to A. insignis scaffolded reference
 #     Mirrors popgen_map_illumina.sh (minimap2 -x sr → fixmate → markdup)
-#     (requires step 24 — trimmed reads; step 19 — bgzip reference already built)
+#     (requires step 24b — ECMSD finished; step 19 — bgzip reference already built)
 ###############################################################################
 
-qsub "${WD}/shell/popgen_map_outgroups.sh"
+qsub -W block=true "${WD}/shell/popgen_map_outgroups.sh"
 
 ###############################################################################
 # 26. PSMC demographic history for outgroup species
@@ -285,7 +300,15 @@ qsub "${WD}/shell/popgen_map_outgroups.sh"
 #     (requires step 25 — outgroup BAMs)
 ###############################################################################
 
-qsub "${WD}/shell/popgen_psmc_outgroups.sh"
+qsub -W block=true "${WD}/shell/popgen_psmc_outgroups.sh"
+
+###############################################################################
+# 26b. Demographic history — GONE outgroups (STRINGENT, Aher_1 + Aher_2)
+#      Uses A. cinerea reference scaffolds ≥250 kb, repeat masking,
+#      and stringent quality/depth thresholds.
+###############################################################################
+
+qsub "${WD}/shell/popgen_gone_outgroups_stringent.sh"
 
 ###############################################################################
 # PART F — REPORTING

@@ -77,16 +77,17 @@ for SAMPLE in Aher_1 Aher_2 Acin_1 Acin_2; do
     fi
 
     if [ "${SAMPLE}" = "Acin_2" ]; then
-        # ── Large DNBSEQ dataset: stream directly, cap at MAX_SPOTS_ACIN2 ──────
-        # fasterq-dump with --maxSpotId streams from NCBI without downloading
-        # the full SRA file first, so we never need 77 Gb of local disk space.
-        echo "  Acin_2: streaming first ${MAX_SPOTS_ACIN2} spots via fasterq-dump..."
-        "${FASTERQ}" \
+        # ── Large DNBSEQ dataset: cap at MAX_SPOTS_ACIN2 spots ───────────────
+        # fasterq-dump does not support --maxSpotId (v2.11.2).
+        # fastq-dump (older tool, same toolkit) does support --maxSpotId and
+        # streams directly from NCBI without downloading the full SRA first.
+        # Output is plain FASTQ; we bgzip below.
+        FASTQDUMP="$(dirname "${FASTERQ}")/fastq-dump"
+        echo "  Acin_2: downloading first ${MAX_SPOTS_ACIN2} spots via fastq-dump..."
+        "${FASTQDUMP}" \
             --split-files \
-            --threads "${THREADS}" \
-            --temp "${OUTDIR}" \
-            --outdir "${OUTDIR}" \
             --maxSpotId "${MAX_SPOTS_ACIN2}" \
+            --outdir "${OUTDIR}" \
             "${RUN}"
     else
         # ── Standard samples: prefetch SRA → fasterq-dump ────────────────────
