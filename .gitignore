@@ -213,6 +213,34 @@ results/PopGen/PSMC_outgroups/**
 results/PopGen/PSMC_outgroups_stringent/**
 !results/PopGen/PSMC_outgroups_stringent/plots/
 !results/PopGen/PSMC_outgroups_stringent/plots/PSMC_outgroups_Aherodias_B_split2.png
+results/PopGen/PSMC_outgroups_stringent_ains_ref/**
+!results/PopGen/PSMC_outgroups_stringent_ains_ref/plots/
+!results/PopGen/PSMC_outgroups_stringent_ains_ref/plots/PSMC_all_species_A_default.png
+!results/PopGen/PSMC_outgroups_stringent_ains_ref/plots/PSMC_all_species_B_split2.png
+!results/PopGen/PSMC_outgroups_stringent_ains_ref/plots/PSMC_all_species_C_split4.png
+!results/PopGen/PSMC_outgroups_stringent_ains_ref/plots/PSMC_outgroups_all4_A_default.png
+!results/PopGen/PSMC_outgroups_stringent_ains_ref/plots/PSMC_outgroups_all4_B_split2.png
+!results/PopGen/PSMC_outgroups_stringent_ains_ref/plots/PSMC_outgroups_all4_C_split4.png
+!results/PopGen/PSMC_outgroups_stringent_ains_ref/plots/PSMC_outgroups_Aherodias_A_default.png
+!results/PopGen/PSMC_outgroups_stringent_ains_ref/plots/PSMC_outgroups_Aherodias_B_split2.png
+!results/PopGen/PSMC_outgroups_stringent_ains_ref/plots/PSMC_outgroups_Aherodias_C_split4.png
+!results/PopGen/PSMC_outgroups_stringent_ains_ref/plots/PSMC_all_species_A_default.pdf
+!results/PopGen/PSMC_outgroups_stringent_ains_ref/plots/PSMC_all_species_B_split2.pdf
+!results/PopGen/PSMC_outgroups_stringent_ains_ref/plots/PSMC_all_species_C_split4.pdf
+!results/PopGen/PSMC_outgroups_stringent_ains_ref/plots/PSMC_outgroups_all4_A_default.pdf
+!results/PopGen/PSMC_outgroups_stringent_ains_ref/plots/PSMC_outgroups_all4_B_split2.pdf
+!results/PopGen/PSMC_outgroups_stringent_ains_ref/plots/PSMC_outgroups_all4_C_split4.pdf
+!results/PopGen/PSMC_outgroups_stringent_ains_ref/plots/PSMC_outgroups_Aherodias_A_default.pdf
+!results/PopGen/PSMC_outgroups_stringent_ains_ref/plots/PSMC_outgroups_Aherodias_B_split2.pdf
+!results/PopGen/PSMC_outgroups_stringent_ains_ref/plots/PSMC_outgroups_Aherodias_C_split4.pdf
+results/PopGen/PSMC_outgroups_ref_compare/**
+!results/PopGen/PSMC_outgroups_ref_compare/plots/
+!results/PopGen/PSMC_outgroups_ref_compare/plots/PSMC_ref_compare_A_default.pdf
+!results/PopGen/PSMC_outgroups_ref_compare/plots/PSMC_ref_compare_A_default.png
+!results/PopGen/PSMC_outgroups_ref_compare/plots/PSMC_ref_compare_B_split2.pdf
+!results/PopGen/PSMC_outgroups_ref_compare/plots/PSMC_ref_compare_B_split2.png
+!results/PopGen/PSMC_outgroups_ref_compare/plots/PSMC_ref_compare_C_split4.pdf
+!results/PopGen/PSMC_outgroups_ref_compare/plots/PSMC_ref_compare_C_split4.png
 
 # Transient outgroup/stringent run logs
 logs/ECMSD_outgroups.log
