@@ -315,7 +315,17 @@ qsub "${WD}/shell/popgen_gone_outgroups_stringent.sh"
 ###############################################################################
 
 ###############################################################################
-# 27. Convert README.md to PDF report
+# 27. GBIF Occurrence Map for Tityra
+###############################################################################
+
+qsub -W block=true -e /dev/null -o /dev/null << 'EOF'
+#!/bin/bash
+Rscript /media/inter/mkapun/projects/Tityra/scripts/plot_GBIF_map.R \
+    /media/inter/mkapun/projects/Tityra
+EOF
+
+###############################################################################
+# 28. Convert README.md to PDF report
 ###############################################################################
 
 pandoc "${WD}/README.md" \
