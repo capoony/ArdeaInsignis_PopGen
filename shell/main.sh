@@ -264,8 +264,6 @@ qsub "${WD}/shell/popgen_gone_stringent.sh"
 # 23. Download Illumina/DNBSEQ reads for outgroup PSMC samples
 #     Aher_1  SRR18034035  A. herodias  (Illumina NovaSeq; 6.5 Gb)
 #     Aher_2  SRR18034036  A. herodias  (Illumina NovaSeq; 6.8 Gb)
-#     Acin_1  SRR18034047  A. cinerea   (Illumina NovaSeq; 2.5 Gb)
-#     Acin_2  SRR31729374  A. cinerea   (DNBSEQ-T7; 77.3 Gb → subsampled to ~25 Gb)
 ###############################################################################
 
 qsub "${WD}/shell/download_outgroup_sra.sh"

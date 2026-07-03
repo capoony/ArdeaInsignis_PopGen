@@ -1,0 +1,18 @@
+info: 2026-07-02T08:54:44.018Z: /api/v1/search/blobtools GET 1.1 localhost:8004 Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0
+info: 2026-07-02T08:54:44.101Z: /api/v1/dataset/id/blobtools GET 1.1 localhost:8004 Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0
+info: 2026-07-02T08:54:44.167Z: /api/v1/field/blobtools/gc GET 1.1 localhost:8004 Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0
+info: 2026-07-02T08:54:44.171Z: /api/v1/field/blobtools/length GET 1.1 localhost:8004 Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0
+info: 2026-07-02T08:54:44.174Z: /api/v1/field/blobtools/bestsumorder_phylum GET 1.1 localhost:8004 Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0
+info: 2026-07-02T08:54:44.184Z: /api/v1/field/blobtools/ArdeaInsignis_cov GET 1.1 localhost:8004 Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0
+info: 2026-07-02T08:54:44.318Z: /api/v1/identifiers/blobtools GET 1.1 localhost:8004 Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0
+info: 2026-07-02T08:56:45.413Z: /api/v1/search/blobtools GET 1.1 localhost:8004 Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Code/1.127.0 Chrome/148.0.7778.97 Electron/42.2.0 Safari/537.36
+info: 2026-07-02T08:56:45.432Z: /api/v1/dataset/id/blobtools GET 1.1 localhost:8004 Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Code/1.127.0 Chrome/148.0.7778.97 Electron/42.2.0 Safari/537.36
+info: 2026-07-02T08:56:45.488Z: /api/v1/field/blobtools/gc GET 1.1 localhost:8004 Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Code/1.127.0 Chrome/148.0.7778.97 Electron/42.2.0 Safari/537.36
+info: 2026-07-02T08:56:45.490Z: /api/v1/field/blobtools/length GET 1.1 localhost:8004 Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Code/1.127.0 Chrome/148.0.7778.97 Electron/42.2.0 Safari/537.36
+info: 2026-07-02T08:56:45.504Z: /api/v1/field/blobtools/bestsumorder_phylum GET 1.1 localhost:8004 Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Code/1.127.0 Chrome/148.0.7778.97 Electron/42.2.0 Safari/537.36
+info: 2026-07-02T08:56:45.506Z: /api/v1/field/blobtools/ArdeaInsignis_cov GET 1.1 localhost:8004 Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Code/1.127.0 Chrome/148.0.7778.97 Electron/42.2.0 Safari/537.36
+info: 2026-07-02T08:56:45.632Z: /api/v1/identifiers/blobtools GET 1.1 localhost:8004 Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Code/1.127.0 Chrome/148.0.7778.97 Electron/42.2.0 Safari/537.36
+info: 2026-07-02T08:57:22.583Z: /api/v1/field/blobtools/bestsumorder_genus GET 1.1 localhost:8004 Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Code/1.127.0 Chrome/148.0.7778.97 Electron/42.2.0 Safari/537.36
+info: 2026-07-02T08:57:32.012Z: /api/v1/field/blobtools/bestsumorder_class GET 1.1 localhost:8004 Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Code/1.127.0 Chrome/148.0.7778.97 Electron/42.2.0 Safari/537.36
+info: 2026-07-02T08:59:05.308Z: /api/v1/field/blobtools/ncount GET 1.1 localhost:8004 Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Code/1.127.0 Chrome/148.0.7778.97 Electron/42.2.0 Safari/537.36
+info: 2026-07-02T08:59:05.309Z: /api/v1/field/blobtools/vertebrata_odb10_busco GET 1.1 localhost:8004 Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Code/1.127.0 Chrome/148.0.7778.97 Electron/42.2.0 Safari/537.36
