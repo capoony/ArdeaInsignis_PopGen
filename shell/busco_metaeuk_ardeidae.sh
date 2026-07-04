@@ -127,3 +127,22 @@ fi
 echo ""
 echo "Monitor with: qstat -u \$USER"
 echo "Results:      ${BUSCO_OUT}/"
+
+
+## also do A. herodias
+
+eval "\$(conda shell.bash hook)"
+conda activate busco_6.0.0
+
+echo ">>> Running BUSCO (MetaEuk) for ${LABEL}..."
+busco \
+    --in /media/inter/mkapun/projects/ArdeaInsignis_PopGen/results/mitofinder/Ardea_herodias_Aher1/Ardea_herodias_Aher1/Ardea_herodias_Aher1_megahit/Ardea_herodias_Aher1_megahit.contigs.fa \
+    --out Ardea_herodias \
+    --out_path /media/inter/mkapun/projects/ArdeaInsignis_PopGen/results/BUSCO_metaeuk \
+    --lineage_dataset "${BUSCO_LINEAGE}" \
+    --download_path "${BUSCO_DOWNLOADS}" \
+    --mode genome \
+    --metaeuk \
+    --cpu ${THREADS} \
+    --offline \
+    -f

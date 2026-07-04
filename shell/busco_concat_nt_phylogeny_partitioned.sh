@@ -43,8 +43,8 @@ BUSCO_EXCLUDE=(
 )
 
 # Filtering thresholds
-MIN_ALIGNMENT_LENGTH=1000
-MAX_MISSING_PROP=0.10
+MIN_ALIGNMENT_LENGTH=800
+MAX_MISSING_PROP=0.1
 
 ###############################################################################
 # 1. Create directories

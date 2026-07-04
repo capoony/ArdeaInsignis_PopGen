@@ -72,11 +72,8 @@ mitofinder_dir = "${MITOFINDER_DIR}"
 # {gene: {label: SeqRecord}}  — dict keeps one record per label per gene
 gene_seqs = {g: {} for g in GENES}
 
-def add_cds(record, label, is_ont=False):
+def add_cds(record, label):
     """Extract all 13 CDS genes from a GenBank record and add to gene_seqs."""
-    suffix = "_ONT" if is_ont else "_MitoFinder"
-    tip_label = label + suffix if is_ont or not label.startswith("Ardea_insignis") else label
-    # For non-ONT MitoFinder results the label already has _MitoFinder appended by caller
     tip_label = label
     for feat in record.features:
         if feat.type != "CDS":
@@ -107,17 +104,30 @@ MITO_WHITELIST = [
     "Botaurus_lentiginosus_GCA_982554215.1",
     "Ixobrychus_minutus_GCA_982553165.1",
     "Cochlearius_cochlearius_GCA_013396365.1",
+    "Gorsachius_goisagi_GCA_018403395.1",
     "Ardea_insignis",
+    "Ardea_herodias_Aher1",
 ]
 
 for species_dir in sorted(glob.glob(os.path.join(mitofinder_dir, "*/"))):
     species = os.path.basename(species_dir.rstrip("/"))
-    if species not in MITO_WHITELIST:
+    print(species)
+    if species.rstrip() not in MITO_WHITELIST:
         continue
-    # Find all .gb files under Final_Results
+    # Find all .gb files under Final_Results (handle multiple path patterns)
     gb_files = glob.glob(
         os.path.join(species_dir, "*_MitoFinder_mitfi_Final_Results", "*.gb")
     )
+    if not gb_files:
+        # Try alternate pattern for Ardea_herodias_Aher1 (megahit variant)
+        gb_files = glob.glob(
+            os.path.join(species_dir, "*_MitoFinder_*_mitfi_Final_Results", "*.gb")
+        )
+    if not gb_files:
+        # Try nested directory pattern (e.g., species/species/MitoFinder_*/Final_Results/)
+        gb_files = glob.glob(
+            os.path.join(species_dir, "*", "*_MitoFinder_*_mitfi_Final_Results", "*.gb")
+        )
     if not gb_files:
         continue
     gb_file = sorted(gb_files)[0]   # take first if multiple contigs

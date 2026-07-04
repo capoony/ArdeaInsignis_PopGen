@@ -1,0 +1,21 @@
+/opt/anaconda3/envs/nanoplot_1.39.0/lib/python3.12/site-packages/nanoplotter/spatial_heatmap.py:76: FutureWarning:
+
+pandas.value_counts is deprecated and will be removed in a future version. Use pd.Series(obj).value_counts() instead.
+
+/opt/anaconda3/envs/nanoplot_1.39.0/lib/python3.12/site-packages/nanoplotter/timeplots.py:257: FutureWarning:
+
+'T' is deprecated and will be removed in a future version, please use 'min' instead.
+
+/opt/anaconda3/envs/nanoplot_1.39.0/lib/python3.12/site-packages/nanoplotter/timeplots.py:277: FutureWarning:
+
+'T' is deprecated and will be removed in a future version, please use 'min' instead.
+
+/opt/anaconda3/envs/nanoplot_1.39.0/lib/python3.12/site-packages/nanoplotter/timeplots.py:208: FutureWarning:
+
+'T' is deprecated and will be removed in a future version, please use 'min' instead.
+
+/opt/anaconda3/envs/nanoplot_1.39.0/lib/python3.12/site-packages/nanoplotter/timeplots.py:231: FutureWarning:
+
+'T' is deprecated and will be removed in a future version, please use 'min' instead.
+
+NanoPlot done. Output: /media/inter/SeqData/raw/MinION/20260505_WhiteBelliedHeron/dorado/Nanoplot/

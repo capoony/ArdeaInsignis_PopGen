@@ -1,19 +1,19 @@
 === Aligning genes with MAFFT ===
-  Aligned: ND1 (23 seqs)
-  Aligned: ND2 (23 seqs)
-  Aligned: ND3 (23 seqs)
-  Aligned: ND4 (24 seqs)
-  Aligned: ND4L (23 seqs)
-  Aligned: ND5 (24 seqs)
-  Aligned: ND6 (20 seqs)
-  Aligned: COX1 (23 seqs)
-  Aligned: COX2 (23 seqs)
-  Aligned: COX3 (23 seqs)
-  Aligned: ATP6 (23 seqs)
-  Aligned: ATP8 (23 seqs)
-  Aligned: CYTB (23 seqs)
+  Aligned: ND1 (25 seqs)
+  Aligned: ND2 (25 seqs)
+  Aligned: ND3 (25 seqs)
+  Aligned: ND4 (26 seqs)
+  Aligned: ND4L (25 seqs)
+  Aligned: ND5 (26 seqs)
+  Aligned: ND6 (22 seqs)
+  Aligned: COX1 (25 seqs)
+  Aligned: COX2 (25 seqs)
+  Aligned: COX3 (25 seqs)
+  Aligned: ATP6 (25 seqs)
+  Aligned: ATP8 (25 seqs)
+  Aligned: CYTB (25 seqs)
 === Building concatenated alignment and partition file ===
-  Concatenated: 24 taxa, 11406 bp
+  Concatenated: 26 taxa, 11406 bp
   Partitions:   13 genes
     ND1: 1-978 (978 bp)
     ND2: 979-2019 (1041 bp)
@@ -36,73 +36,75 @@ Olga Chernomor, Michael Woodhams, Diep Thi Hoang, Heiko Schmidt
 
 Host:    nhm-phylo2 (AVX2, FMA3, 2003 GB RAM)
 Command: iqtree -s /media/inter/mkapun/projects/ArdeaInsignis_PopGen/results/phylogeny/mito_partitioned/alignments/concat_mito_aln.fasta -p /media/inter/mkapun/projects/ArdeaInsignis_PopGen/results/phylogeny/mito_partitioned/alignments/partitions.txt -m MFP+MERGE -bb 1000 -T 32 --prefix mito_partitioned
-Seed:    811197 (Using SPRNG - Scalable Parallel Random Number Generator)
-Time:    Sun May 17 12:42:05 2026
+Seed:    135638 (Using SPRNG - Scalable Parallel Random Number Generator)
+Time:    Fri Jul  3 22:47:23 2026
 Kernel:  AVX+FMA - 32 threads (256 CPU cores detected)
 
 Reading partition model file /media/inter/mkapun/projects/ArdeaInsignis_PopGen/results/phylogeny/mito_partitioned/alignments/partitions.txt ...
 Reading alignment file /media/inter/mkapun/projects/ArdeaInsignis_PopGen/results/phylogeny/mito_partitioned/alignments/concat_mito_aln.fasta ... Fasta format detected
-Reading fasta file: done in 0.00350446 secs using 82.67% CPU
+Reading fasta file: done in 0.00378414 secs using 87.89% CPU
 Alignment most likely contains DNA/RNA sequences
-Constructing alignment: done in 0.0172782 secs using 1185% CPU
-Alignment has 24 sequences with 11406 columns, 4015 distinct patterns
-3578 parsimony-informative, 1340 singleton sites, 6488 constant sites
+Constructing alignment: done in 0.0180167 secs using 1137% CPU
+Alignment has 26 sequences with 11406 columns, 4147 distinct patterns
+3684 parsimony-informative, 1310 singleton sites, 6412 constant sites
                                                     Gap/Ambiguity  Composition  p-value
-Analyzing sequences: done in 0.000289223 secs using 91.62% CPU
-   1  Ardea_cinerea                                         0.09%    passed      9.00%
-   2  Ardea_insignis                                        0.11%    passed     62.73%
-   3  Ardea_insignis_ONT                                    2.39%    passed     59.96%
-   4  Ardea_intermedia                                      0.09%    passed     11.99%
-   5  Ardea_modesta                                         0.09%    passed      5.35%
-   6  Ardea_novaehollandiae                                 0.09%    passed     13.88%
-   7  Ardea_purpurea                                        0.09%    passed      5.13%
-   8  Ardeola_bacchus                                       0.09%    passed     27.25%
-   9  Botaurus_lentiginosus_GCA_982554215.1_MitoFinder     17.84%    failed      0.00%
-  10  Botaurus_stellaris                                    0.09%    passed     60.67%
-  11  Bubulcus_ibis                                         0.09%    passed     76.40%
-  12  Butorides_striata                                     0.09%    passed      6.80%
-  13  Ciconia_ciconia                                       0.09%    failed      0.25%
-  14  Cochlearius_cochlearius_GCA_013396365.1_MitoFinder   61.94%    failed      0.00%
-  15  Dupetor_flavicollis                                   0.11%    failed      0.03%
-  16  Egretta_eulophotes                                    0.13%    passed     14.02%
-  17  Egretta_garzetta                                      0.50%    passed     15.52%
-  18  Egretta_sacra                                         0.09%    failed      4.27%
-  19  Ixobrychus_cinnamomeus                                0.11%    failed      0.06%
-  20  Ixobrychus_eurhythmus                                 0.09%    failed      1.21%
-  21  Ixobrychus_minutus_GCA_982553165.1_MitoFinder         6.73%    failed      0.01%
-  22  Ixobrychus_sinensis                                   0.09%    passed     42.94%
-  23  Nyctanassa_violacea_GCA_977969405.1_MitoFinder        6.89%    passed     33.97%
-  24  Nycticorax_nycticorax                                 0.11%    passed     25.02%
+Analyzing sequences: done in 0.000448082 secs using 6899% CPU
+   1  Ardea_cinerea                                         0.09%    passed      7.62%
+   2  Ardea_herodias_Aher1_MitoFinder                       1.60%    passed     35.63%
+   3  Ardea_insignis                                        0.11%    passed     62.22%
+   4  Ardea_insignis_ONT                                    2.39%    passed     58.75%
+   5  Ardea_intermedia                                      0.09%    passed     10.54%
+   6  Ardea_modesta                                         0.09%    failed      4.88%
+   7  Ardea_novaehollandiae                                 0.09%    passed     10.85%
+   8  Ardea_purpurea                                        0.09%    failed      4.40%
+   9  Ardeola_bacchus                                       0.09%    passed     28.97%
+  10  Botaurus_lentiginosus_GCA_982554215.1_MitoFinder     17.84%    failed      0.00%
+  11  Botaurus_stellaris                                    0.09%    passed     61.31%
+  12  Bubulcus_ibis                                         0.09%    passed     79.74%
+  13  Butorides_striata                                     0.09%    passed      8.91%
+  14  Ciconia_ciconia                                       0.09%    failed      0.16%
+  15  Cochlearius_cochlearius_GCA_013396365.1_MitoFinder   61.94%    failed      0.00%
+  16  Dupetor_flavicollis                                   0.11%    failed      0.05%
+  17  Egretta_eulophotes                                    0.13%    passed     10.97%
+  18  Egretta_garzetta                                      0.50%    passed     12.26%
+  19  Egretta_sacra                                         0.09%    failed      3.10%
+  20  Gorsachius_goisagi_GCA_018403395.1_MitoFinder         1.55%    failed      0.18%
+  21  Ixobrychus_cinnamomeus                                0.11%    failed      0.10%
+  22  Ixobrychus_eurhythmus                                 0.09%    failed      1.75%
+  23  Ixobrychus_minutus_GCA_982553165.1_MitoFinder         6.73%    failed      0.02%
+  24  Ixobrychus_sinensis                                   0.09%    passed     49.82%
+  25  Nyctanassa_violacea_GCA_977969405.1_MitoFinder        6.89%    passed     29.62%
+  26  Nycticorax_nycticorax                                 0.11%    passed     28.40%
 WARNING: 1 sequences contain more than 50% gaps/ambiguity
-****  TOTAL                                                 4.08%  8 sequences failed composition chi2 test (p-value<5%; df=3)
+****  TOTAL                                                 3.89%  11 sequences failed composition chi2 test (p-value<5%; df=3)
 
 Partition file is not in NEXUS format, assuming RAxML-style partition file...
-Identifying sites to remove: done in 0.000469904 secs using 98.53% CPU
-Identifying sites to remove: done in 0.000449166 secs using 99.74% CPU
-Identifying sites to remove: done in 0.000133602 secs using 99.55% CPU
-Identifying sites to remove: done in 0.000122791 secs using 318.4% CPU
-Identifying sites to remove: done in 0.000229833 secs using 93.55% CPU
-Identifying sites to remove: done in 0.000584802 secs using 99.69% CPU
-Identifying sites to remove: done in 0.000219684 secs using 99.23% CPU
-Identifying sites to remove: done in 0.000307619 secs using 1.013e+04% CPU
-Identifying sites to remove: done in 0.000309072 secs using 99.01% CPU
-Identifying sites to remove: done in 8.30358e-05 secs using 3.72e+04% CPU
-Identifying sites to remove: done in 0.00047865 secs using 6523% CPU
+Identifying sites to remove: done in 0.00044097 secs using 90.71% CPU
+Identifying sites to remove: done in 0.000507364 secs using 91.45% CPU
+Identifying sites to remove: done in 0.000200517 secs using 1.543e+04% CPU
+Identifying sites to remove: done in 0.000113774 secs using 2.632e+04% CPU
+Identifying sites to remove: done in 0.000239721 secs using 92.19% CPU
+Identifying sites to remove: done in 0.000594508 secs using 5275% CPU
+Identifying sites to remove: done in 0.000234341 secs using 1.325e+04% CPU
+Identifying sites to remove: done in 0.000324359 secs using 93.41% CPU
+Identifying sites to remove: done in 0.000319703 secs using 93.52% CPU
+Identifying sites to remove: done in 7.32075e-05 secs using 92.89% CPU
+Identifying sites to remove: done in 0.000479084 secs using 94.14% CPU
 Subset	Type	Seqs	Sites	Infor	Invar	Model	Name
-1	DNA	23	978	324	533	GTR+MERGE	ND1
-2	DNA	23	1041	381	542	GTR+MERGE	ND2
-3	DNA	23	352	104	199	GTR+MERGE	ND3
-4	DNA	24	1386	467	727	GTR+MERGE	ND4
-5	DNA	23	297	83	175	GTR+MERGE	ND4L
-6	DNA	24	1815	621	957	GTR+MERGE	ND5
-7	DNA	20	522	190	261	GTR+MERGE	ND6
-8	DNA	23	1551	418	1026	GTR+MERGE	COX1
-9	DNA	23	684	190	416	GTR+MERGE	COX2
-10	DNA	23	784	189	507	GTR+MERGE	COX3
-11	DNA	23	685	206	397	GTR+MERGE	ATP6
-12	DNA	23	168	66	70	GTR+MERGE	ATP8
-13	DNA	23	1143	339	678	GTR+MERGE	CYTB
-Degree of missing data: 0.036
+1	DNA	25	978	334	528	GTR+MERGE	ND1
+2	DNA	25	1041	391	536	GTR+MERGE	ND2
+3	DNA	25	352	106	197	GTR+MERGE	ND3
+4	DNA	26	1386	482	724	GTR+MERGE	ND4
+5	DNA	25	297	86	175	GTR+MERGE	ND4L
+6	DNA	26	1815	644	940	GTR+MERGE	ND5
+7	DNA	22	522	194	255	GTR+MERGE	ND6
+8	DNA	25	1551	431	1016	GTR+MERGE	COX1
+9	DNA	25	684	193	411	GTR+MERGE	COX2
+10	DNA	25	784	195	502	GTR+MERGE	COX3
+11	DNA	25	685	212	389	GTR+MERGE	ATP6
+12	DNA	25	168	68	69	GTR+MERGE	ATP8
+13	DNA	25	1143	348	670	GTR+MERGE	CYTB
+Degree of missing data: 0.033
 Info: multi-threading strategy over partitions and number of threads is changed to 13
 
 Note: For long partitions, you can use --parallel-over-sites option to force
@@ -110,58 +112,56 @@ Note: For long partitions, you can use --parallel-over-sites option to force
       However, parallelisation over sites will have adverse effect on short partitions.
 
 
-Create initial parsimony tree by phylogenetic likelihood library (PLL)... 0.009 seconds
+Create initial parsimony tree by phylogenetic likelihood library (PLL)... 0.010 seconds
 Perform fast likelihood tree search using GTR+I+G model...
 Estimate model parameters (epsilon = 5.000)
-Initial log-likelihood: -86613.131
-Current log-likelihood at step 1: -78084.949
-Current log-likelihood at step 2: -77004.519
-Current log-likelihood at step 3: -76893.834
-Current log-likelihood at step 4: -76890.887
-Parameters optimization took 3 rounds (0.300 sec)
+Initial log-likelihood: -91218.919
+Current log-likelihood at step 1: -82065.730
+Current log-likelihood at step 2: -80854.039
+Current log-likelihood at step 3: -80842.364
+Current log-likelihood at step 4: -80838.758
+Parameters optimization took 3 rounds (0.355 sec)
 
 
 WARNING: Estimated model parameters are at boundary that can cause numerical instability!
 
 Perform nearest neighbor interchange...
-Optimizing NNI: done in 0.177811 secs using 3181% CPU
+Optimizing NNI: done in 0.329338 secs using 3174% CPU
 Estimate model parameters (epsilon = 1.000)
-Initial log-likelihood: -76887.637
-Current log-likelihood at step 1: -76886.109
-Current log-likelihood at step 2: -76884.559
-Current log-likelihood at step 3: -76881.798
-Current log-likelihood at step 4: -76880.102
-Current log-likelihood at step 5: -76878.230
-Current log-likelihood at step 6: -76876.210
-Current log-likelihood at step 7: -76873.986
-Current log-likelihood at step 8: -76871.538
-Current log-likelihood at step 9: -76868.803
-Current log-likelihood at step 10: -76865.735
-Current log-likelihood at step 11: -76862.288
-Current log-likelihood at step 12: -76858.538
-Current log-likelihood at step 13: -76854.447
-Current log-likelihood at step 14: -76850.119
-Current log-likelihood at step 15: -76845.520
-Current log-likelihood at step 16: -76840.685
-Current log-likelihood at step 17: -76835.566
-Current log-likelihood at step 18: -76830.089
-Current log-likelihood at step 19: -76824.413
-Current log-likelihood at step 20: -76819.423
-Current log-likelihood at step 21: -76815.904
-Current log-likelihood at step 22: -76813.574
-Current log-likelihood at step 23: -76812.047
-Current log-likelihood at step 24: -76810.795
-Current log-likelihood at step 25: -76809.749
-Current log-likelihood at step 26: -76808.813
-Partition-specific rates:  1.078 1.139 0.916 1.013 0.909 0.925 2.112 0.874 0.938 0.678 0.995 1.211 0.853
-Parameters optimization took 25 rounds (1.170 sec)
+Initial log-likelihood: -80800.632
+Current log-likelihood at step 1: -80798.021
+Current log-likelihood at step 2: -80795.978
+Current log-likelihood at step 3: -80793.692
+Current log-likelihood at step 4: -80791.237
+Current log-likelihood at step 5: -80788.703
+Current log-likelihood at step 6: -80785.981
+Current log-likelihood at step 7: -80782.977
+Current log-likelihood at step 8: -80779.798
+Current log-likelihood at step 9: -80776.323
+Current log-likelihood at step 10: -80772.555
+Current log-likelihood at step 11: -80768.547
+Current log-likelihood at step 12: -80764.251
+Current log-likelihood at step 13: -80759.654
+Current log-likelihood at step 14: -80754.742
+Current log-likelihood at step 15: -80749.648
+Current log-likelihood at step 16: -80744.277
+Current log-likelihood at step 17: -80738.666
+Current log-likelihood at step 18: -80733.199
+Current log-likelihood at step 19: -80728.689
+Current log-likelihood at step 20: -80725.700
+Current log-likelihood at step 21: -80723.782
+Current log-likelihood at step 22: -80722.115
+Current log-likelihood at step 23: -80720.713
+Current log-likelihood at step 24: -80719.768
+Partition-specific rates:  1.071 1.162 0.904 1.030 0.911 0.943 1.995 0.884 0.912 0.685 0.959 1.238 0.861
+Parameters optimization took 23 rounds (1.343 sec)
 
 
 WARNING: Estimated model parameters are at boundary that can cause numerical instability!
 
-Time for fast ML tree search: 1.651 seconds
+Time for fast ML tree search: 2.031 seconds
 
-NOTE: ModelFinder requires 51 MB RAM!
+NOTE: ModelFinder requires 55 MB RAM!
 
 PartitionFinder's parameters:
 Fast Relaxed Algorithm
@@ -171,276 +171,279 @@ Maximum pairs: 130
 Selecting individual models for 13 charsets using BIC...
  No. Model        Score       TreeLen     Charset
 In ModelFinder: parallelization over partitions
-   1 GTR+F+I+G4   2741.245    2.552       ATP8
-   2 GTR+F+I+G4   3817.527    1.907       ND4L
-   3 GTR+F+I+G4   8496.986    1.975       COX2
-   4 GTR+F+I+G4   4598.002    1.936       ND3
-   5 GTR+F+I+G4   9147.283    1.432       COX3
-   6 GTR+F+I+G4   14797.059   1.973       CYTB
-   7 GTR+F+I+G4   7507.537    3.838       ND6
-   8 GTR+F+I+G4   15261.268   2.406       ND2
-   9 GTR+F+I+G4   8958.280    2.147       ATP6
-  10 GTR+F+I+G4   18557.415   1.855       COX1	0h:0m:0s (0h:0m:0s left)
-  11 GTR+F+I+G4   20436.650   2.431       ND4	0h:0m:0s (0h:0m:0s left)
-  12 GTR+F+I+G4   13914.012   2.339       ND1	0h:0m:0s (0h:0m:0s left)
-  13 GTR+F+I+G4   26314.345   2.218       ND5	0h:0m:0s (0h:0m:0s left)
-Full partition model BIC score: 155352.720 (LnL: -76802.893  df:187)
+   1 GTR+F+I+G4   4000.473    2.005       ND4L
+   2 GTR+F+I+G4   2870.479    2.754       ATP8
+   3 GTR+F+I+G4   4734.622    2.009       ND3
+   4 GTR+F+I+G4   9582.536    1.524       COX3
+   5 GTR+F+I+G4   8876.471    2.030       COX2
+   6 GTR+F+I+G4   15499.741   2.085       CYTB
+   7 GTR+F+I+G4   7992.460    3.913       ND6
+   8 GTR+F+I+G4   16066.537   2.584       ND2
+   9 GTR+F+I+G4   9465.171    2.240       ATP6
+  10 GTR+F+I+G4   21392.187   2.580       ND4	0h:0m:0s (0h:0m:0s left)
+  11 GTR+F+I+G4   14642.487   2.462       ND1	0h:0m:0s (0h:0m:0s left)
+  12 GTR+F+I+G4   19495.014   1.970       COX1	0h:0m:0s (0h:0m:0s left)
+  13 GTR+F+I+G4   27747.497   2.363       ND5	0h:0m:0s (0h:0m:0s left)
+Full partition model BIC score: 163208.153 (LnL: -80711.926  df:191)
 Merging models to increase model fit (about 32 total partition schemes)...
-  14 GTR+F+I+G4   155254.287  1.929       ND3+ND4L	0h:0m:0s (0h:0m:0s left)
-  15 GTR+F+I+G4   155268.021  1.952       ND3+COX2	0h:0m:0s (0h:0m:0s left)
-  16 GTR+F+I+G4   155254.983  2.072       ND4L+CYTB	0h:0m:0s (0h:0m:0s left)
-  17 GTR+F+I+G4   155288.105  2.114       COX2+CYTB	0h:0m:0s (0h:0m:0s left)
-  18 GTR+F+I+G4   155260.339  2.083       ND3+CYTB	0h:0m:0s (0h:0m:0s left)
-  19 GTR+F+I+G4   155263.939  1.860       ND4L+COX1	0h:0m:0s (0h:0m:0s left)
-  20 GTR+F+I+G4   155271.818  2.373       ND1+ND2	0h:0m:0s (0h:0m:0s left)
-  21 GTR+F+I+G4   155265.902  2.265       ND5+ATP6	0h:0m:0s (0h:0m:0s left)
-  22 GTR+F+I+G4   155280.531  2.555       ND2+ND4	0h:0m:0s (0h:0m:0s left)
-4 compatible better partition pairs found
-Merging ND3+ND4L with BIC score: 155254.287 (LnL: -76805.057  df: 176)
-Merging ND5+ATP6 with BIC score: 155167.469 (LnL: -76813.028  df: 165)
-Merging ND1+ND2 with BIC score: 155086.566 (LnL: -76823.957  df: 154)
-Merging COX2+CYTB with BIC score: 155021.951 (LnL: -76843.030  df: 143)
-  23 GTR+F+I+G4   154959.653  1.869       ND3+ND4L+COX1	0h:0m:1s (0h:0m:0s left)
-  24 GTR+F+I+G4   154939.633  2.466       ND4+ATP8	0h:0m:1s (0h:0m:0s left)
-  25 GTR+F+I+G4   154972.593  2.576       ND1+ND2+ND4	0h:0m:1s (0h:0m:0s left)
-  26 GTR+F+I+G4   154981.729  2.439       ND1+ND2+ND5+ATP6	0h:0m:1s (0h:0m:0s left)
+  14 GTR+F+I+G4   163110.859  2.009       ND3+ND4L	0h:0m:0s (0h:0m:0s left)
+  15 GTR+F+I+G4   163110.020  2.023       ND4L+COX2	0h:0m:0s (0h:0m:0s left)
+  16 GTR+F+I+G4   163125.608  2.013       ND3+COX2	0h:0m:0s (0h:0m:0s left)
+  17 GTR+F+I+G4   163144.953  2.204       COX2+CYTB	0h:0m:0s (0h:0m:0s left)
+  18 GTR+F+I+G4   163125.794  1.985       COX1+COX2	0h:0m:0s (0h:0m:0s left)
+  19 GTR+F+I+G4   163143.012  1.968       ND3+COX1	0h:0m:0s (0h:0m:0s left)
+  20 GTR+F+I+G4   163117.415  1.968       ND4L+COX1	0h:0m:0s (0h:0m:0s left)
+  21 GTR+F+I+G4   163140.333  2.717       ND2+ND4	0h:0m:0s (0h:0m:0s left)
 3 compatible better partition pairs found
-Merging ND4+ATP8 with BIC score: 154939.633 (LnL: -76853.251  df: 132)
-Merging ND3+ND4L+COX1 with BIC score: 154877.335 (LnL: -76873.483  df: 121)
-Merging ND1+ND2+ND5+ATP6 with BIC score: 154837.113 (LnL: -76904.752  df: 110)
-  27 GTR+F+I+G4   154773.569  2.113       ND3+ND4L+COX1+COX2+CYTB	0h:0m:2s (0h:0m:0s left)
-  28 GTR+F+I+G4   154755.182  2.447       ND1+ND2+ND4+ND5+ATP6+ATP8	0h:0m:2s (0h:0m:0s left)
+Merging ND4L+COX2 with BIC score: 163110.020 (LnL: -80714.239  df: 180)
+Merging ND2+ND4 with BIC score: 163042.200 (LnL: -80731.710  df: 169)
+Merging ND3+COX1 with BIC score: 162977.058 (LnL: -80750.519  df: 158)
+  22 GTR+F+I+G4   162911.062  2.212       ND4L+COX2+CYTB	0h:0m:1s (0h:0m:0s left)
+  23 GTR+F+I+G4   162891.415  1.982       ND3+ND4L+COX1+COX2	0h:0m:1s (0h:0m:0s left)
+  24 GTR+F+I+G4   162886.067  2.397       ND5+ATP6	0h:0m:1s (0h:0m:0s left)
+  25 GTR+F+I+G4   162934.716  2.492       ND1+ND5	0h:0m:1s (0h:0m:0s left)
+  26 GTR+F+I+G4   162938.966  2.192       ND3+COX1+CYTB	0h:0m:1s (0h:0m:0s left)
+  27 GTR+F+I+G4   162891.092  2.736       ND2+ND4+ATP8	0h:0m:1s (0h:0m:0s left)
+3 compatible better partition pairs found
+Merging ND5+ATP6 with BIC score: 162886.067 (LnL: -80756.404  df: 147)
+Merging ND2+ND4+ATP8 with BIC score: 162800.100 (LnL: -80764.801  df: 136)
+Merging ND3+ND4L+COX1+COX2 with BIC score: 162714.456 (LnL: -80773.360  df: 125)
+  28 GTR+F+I+G4   162676.480  2.209       ND3+ND4L+COX1+COX2+CYTB	0h:0m:2s (0h:0m:0s left)
+  29 GTR+F+I+G4   162669.757  2.493       ND1+ND5+ATP6	0h:0m:2s (0h:0m:0s left)
 2 compatible better partition pairs found
-Merging ND1+ND2+ND4+ND5+ATP6+ATP8 with BIC score: 154755.182 (LnL: -76915.167  df: 99)
-Merging ND3+ND4L+COX1+COX2+CYTB with BIC score: 154691.638 (LnL: -76934.776  df: 88)
-  29 GTR+F+I+G4   154747.933  2.303       ND1+ND2+ND3+ND4+ND4L+ND5+COX1+COX2+ATP6+ATP8+CYTB	0h:0m:4s (0h:0m:0s left)
-Agglomerative model selection: ((((ND1,ND2)3:155087,(ND5,ATP6)2:155167)7:154837,(ND4,ATP8)5:154940)8:154755,(((ND3,ND4L)1:155254,COX1)6:154877,(COX2,CYTB)4:155022)9:154692,ND6,COX3)
+Merging ND1+ND5+ATP6 with BIC score: 162669.757 (LnL: -80802.391  df: 114)
+Merging ND3+ND4L+COX1+COX2+CYTB with BIC score: 162631.781 (LnL: -80834.783  df: 103)
+  30 GTR+F+I+G4   162550.283  2.592       ND1+ND2+ND4+ND5+ATP6+ATP8	0h:0m:3s (0h:0m:0s left)
+Merging ND1+ND2+ND4+ND5+ATP6+ATP8 with BIC score: 162550.283 (LnL: -80845.414  df: 92)
+  31 GTR+F+I+G4   162608.685  2.429       ND1+ND2+ND3+ND4+ND4L+ND5+COX1+COX2+ATP6+ATP8+CYTB	0h:0m:5s (0h:0m:0s left)
+Agglomerative model selection: (((ND1,(ND5,ATP6)4:162886)7:162670,((ND2,ND4)2:163042,ATP8)5:162800)9:162550,(((ND3,COX1)3:162977,(ND4L,COX2)1:163110)6:162714,CYTB)8:162632,ND6,COX3)
 Merging into 4 partitions...
 In ModelFinder: parallelization over partitions
 +R4 reinitialized from +R3 with factor 0.500
 +R4 reinitialized from +R3 with factor 0.250
-  30 TIM2+F+G4    9123.348    1.490       COX3	0h:0m:6s (0h:0m:0s left)
-  31 TN+F+I+G4    7490.245    3.823       ND6	0h:0m:6s (0h:0m:0s left)
-  32 GTR+F+I+G4   50123.243   2.113       ND3+ND4L+COX1+COX2+CYTB	0h:0m:14s (0h:0m:0s left)
-  33 TPM2u+F+I+G4 87411.987   2.437       ND1+ND2+ND4+ND5+ATP6+ATP8	0h:0m:19s (0h:0m:-1s left)
-Best partition model BIC score: 154622.455 (LnL: -76942.223  df:79)
++R4 reinitialized from +R3 with factor 0.125
+  32 TIM2+F+G4    9557.682    1.581       COX3	0h:0m:6s (0h:0m:0s left)
+  33 TN+F+I+G4    7974.968    3.857       ND6	0h:0m:7s (0h:0m:-1s left)
+  34 GTR+F+I+G4   52464.571   2.209       ND3+ND4L+COX1+COX2+CYTB	0h:0m:13s (0h:0m:-1s left)
+  35 TPM2u+F+I+G4 91975.447   2.581       ND1+ND2+ND4+ND5+ATP6+ATP8	0h:0m:21s (0h:0m:-2s left)
+Best partition model BIC score: 162483.668 (LnL: -80854.145  df:83)
 Partition information was printed to mito_partitioned.best_scheme.nex
 Partition information in Raxml format was printed to mito_partitioned.best_scheme
 
 All model information printed to mito_partitioned.model.gz
-CPU time for ModelFinder: 78.957 seconds (0h:1m:18s)
-Wall-clock time for ModelFinder: 21.285 seconds (0h:0m:21s)
-Generating 1000 samples for ultrafast bootstrap (seed: 811197)...
+CPU time for ModelFinder: 92.558 seconds (0h:1m:32s)
+Wall-clock time for ModelFinder: 23.933 seconds (0h:0m:23s)
+Generating 1000 samples for ultrafast bootstrap (seed: 135638)...
 
-NOTE: 29 MB RAM (0 GB) is required!
+NOTE: 31 MB RAM (0 GB) is required!
 Estimate model parameters (epsilon = 0.100)
-Initial log-likelihood: -77115.526
-Current log-likelihood at step 1: -76948.184
-Current log-likelihood at step 2: -76945.334
-Current log-likelihood at step 3: -76944.148
-Current log-likelihood at step 4: -76943.368
-Current log-likelihood at step 5: -76942.840
-Current log-likelihood at step 6: -76942.483
-Current log-likelihood at step 7: -76942.219
-Current log-likelihood at step 8: -76942.020
-Current log-likelihood at step 9: -76941.855
-Current log-likelihood at step 10: -76941.730
-Current log-likelihood at step 11: -76941.641
-Partition-specific rates:  1.020 0.888 2.067 0.713
-Parameters optimization took 10 rounds (12.844 sec)
+Initial log-likelihood: -81154.743
+Current log-likelihood at step 1: -80860.439
+Current log-likelihood at step 2: -80857.347
+Current log-likelihood at step 3: -80856.096
+Current log-likelihood at step 4: -80855.286
+Current log-likelihood at step 5: -80854.758
+Current log-likelihood at step 6: -80854.409
+Current log-likelihood at step 7: -80854.161
+Current log-likelihood at step 8: -80853.966
+Current log-likelihood at step 9: -80853.828
+Current log-likelihood at step 10: -80853.729
+Partition-specific rates:  1.030 0.885 1.970 0.717
+Parameters optimization took 9 rounds (12.313 sec)
 
 Wrote distance file to... 
 Computing ML distances based on estimated model parameters...
-Calculating distance matrix: done in 0.000462942 secs using 1545% CPU
-Computing ML distances took 0.000822 sec (of wall-clock time) 0.008558 sec (of CPU time)
+Calculating distance matrix: done in 0.00058536 secs using 1641% CPU
+Computing ML distances took 0.000943 sec (of wall-clock time) 0.010215 sec (of CPU time)
 WARNING: Some pairwise ML distances are too long (saturated)
-Setting up auxiliary I and S matrices: done in 0.00963053 secs using 1443% CPU
-Constructing RapidNJ tree: done in 0.226858 secs using 1305% CPU
-Computing RapidNJ tree took 0.236725 sec (of wall-clock time) 3.109476 sec (of CPU time)
-Log-likelihood of RapidNJ tree: -83493.141
+Setting up auxiliary I and S matrices: done in 0.00924641 secs using 1667% CPU
+Constructing RapidNJ tree: done in 0.273469 secs using 1328% CPU
+Computing RapidNJ tree took 0.282940 sec (of wall-clock time) 3.807140 sec (of CPU time)
+Log-likelihood of RapidNJ tree: -92102.256
 --------------------------------------------------------------------
 |             INITIALIZING CANDIDATE TREE SET                      |
 --------------------------------------------------------------------
-Generating 98 parsimony trees... 0.959 second
-Computing log-likelihood of 98 initial trees ... 109.525 seconds
-Current best score: -76941.641
+Generating 98 parsimony trees... 1.009 second
+Computing log-likelihood of 98 initial trees ... 116.882 seconds
+Current best score: -80853.729
 
 Do NNI search on 20 best initial trees
-Optimizing NNI: done in 4.94516 secs using 698.6% CPU
+Optimizing NNI: done in 5.25189 secs using 699.7% CPU
 Estimate model parameters (epsilon = 0.100)
-Initial log-likelihood: -76941.641
-Current log-likelihood at step 1: -76941.574
-Parameters optimization took 0 rounds (0.760 sec)
+Initial log-likelihood: -80853.729
+Current log-likelihood at step 1: -80853.656
+Parameters optimization took 0 rounds (0.830 sec)
 
-BETTER TREE FOUND at iteration 1: -76941.574
-Optimizing NNI: done in 12.1221 secs using 694.1% CPU
-Optimizing NNI: done in 16.1 secs using 679.6% CPU
-Optimizing NNI: done in 12.6906 secs using 697.3% CPU
-Optimizing NNI: done in 13.1794 secs using 672.3% CPU
-Optimizing NNI: done in 14.1344 secs using 675.1% CPU
-Optimizing NNI: done in 19.6953 secs using 660.9% CPU
-Optimizing NNI: done in 13.6838 secs using 685.2% CPU
-Optimizing NNI: done in 13.7688 secs using 692.6% CPU
-Optimizing NNI: done in 19.6303 secs using 668.5% CPU
-Iteration 10 / LogL: -76941.640 / Time: 0h:4m:54s
-Optimizing NNI: done in 17.8412 secs using 673.9% CPU
-Optimizing NNI: done in 14.6816 secs using 675.1% CPU
-Optimizing NNI: done in 17.0322 secs using 682.7% CPU
-Optimizing NNI: done in 15.7348 secs using 678.3% CPU
-Optimizing NNI: done in 25.0663 secs using 671.8% CPU
-UPDATE BEST LOG-LIKELIHOOD: -76941.568
-Optimizing NNI: done in 13.8721 secs using 682.6% CPU
-Optimizing NNI: done in 10.1356 secs using 690.9% CPU
-Optimizing NNI: done in 14.7026 secs using 686.7% CPU
-Optimizing NNI: done in 18.2098 secs using 690.8% CPU
-Optimizing NNI: done in 27.504 secs using 669.6% CPU
-Iteration 20 / LogL: -76941.663 / Time: 0h:7m:49s
-Finish initializing candidate tree set (1)
-Current best tree score: -76941.568 / CPU time: 426.204
+BETTER TREE FOUND at iteration 1: -80853.656
+Optimizing NNI: done in 20.9582 secs using 674.5% CPU
+UPDATE BEST LOG-LIKELIHOOD: -80853.649
+Optimizing NNI: done in 16.7755 secs using 680.4% CPU
+Optimizing NNI: done in 12.5551 secs using 685.3% CPU
+Optimizing NNI: done in 15.9053 secs using 679.9% CPU
+Optimizing NNI: done in 15.243 secs using 697.3% CPU
+Optimizing NNI: done in 27.7548 secs using 679.3% CPU
+Optimizing NNI: done in 20.4664 secs using 657.8% CPU
+Optimizing NNI: done in 30.4093 secs using 663.8% CPU
+Optimizing NNI: done in 23.1268 secs using 667.2% CPU
+Iteration 10 / LogL: -80853.656 / Time: 0h:5m:52s
+Optimizing NNI: done in 17.2966 secs using 687.5% CPU
+Optimizing NNI: done in 24.0834 secs using 673.8% CPU
+UPDATE BEST LOG-LIKELIHOOD: -80853.649
+Optimizing NNI: done in 22.9141 secs using 670.1% CPU
+Optimizing NNI: done in 30.7571 secs using 676.6% CPU
+Optimizing NNI: done in 18.5488 secs using 676.8% CPU
+Optimizing NNI: done in 21.8987 secs using 682.7% CPU
+Optimizing NNI: done in 15.855 secs using 692.1% CPU
+Optimizing NNI: done in 21.7516 secs using 675.8% CPU
+Optimizing NNI: done in 32.2216 secs using 653.1% CPU
+Optimizing NNI: done in 21.8597 secs using 660% CPU
+Iteration 20 / LogL: -80853.675 / Time: 0h:9m:40s
+Finish initializing candidate tree set (2)
+Current best tree score: -80853.649 / CPU time: 534.597
 Number of iterations: 20
 --------------------------------------------------------------------
 |               OPTIMIZING CANDIDATE TREE SET                      |
 --------------------------------------------------------------------
-Optimizing NNI: done in 15.1107 secs using 570.3% CPU
-Optimizing NNI: done in 25.1004 secs using 548.4% CPU
-Optimizing NNI: done in 20.6347 secs using 557.3% CPU
-Optimizing NNI: done in 21.6079 secs using 548% CPU
-Optimizing NNI: done in 13.4232 secs using 562% CPU
-Optimizing NNI: done in 18.779 secs using 544.9% CPU
-Optimizing NNI: done in 22.2763 secs using 557.9% CPU
-Optimizing NNI: done in 23.8309 secs using 550.6% CPU
-Optimizing NNI: done in 26.2897 secs using 553.7% CPU
-Optimizing NNI: done in 20.9373 secs using 562.2% CPU
-Iteration 30 / LogL: -76941.576 / Time: 0h:11m:17s (0h:26m:47s left)
-Optimizing NNI: done in 22.7895 secs using 550.1% CPU
-Optimizing NNI: done in 25.0193 secs using 550.6% CPU
-Optimizing NNI: done in 25.5519 secs using 554.1% CPU
-Optimizing NNI: done in 18.7561 secs using 550.3% CPU
-Optimizing NNI: done in 25.7237 secs using 550% CPU
-Optimizing NNI: done in 25.2831 secs using 549.2% CPU
-Optimizing NNI: done in 24.6061 secs using 550.2% CPU
-Optimizing NNI: done in 16.9955 secs using 556.7% CPU
-Optimizing NNI: done in 19.6422 secs using 539.8% CPU
-Optimizing NNI: done in 16.689 secs using 546.7% CPU
-Iteration 40 / LogL: -76942.091 / Time: 0h:14m:59s (0h:22m:53s left)
-Optimizing NNI: done in 29.4116 secs using 541.6% CPU
-Optimizing NNI: done in 25.8765 secs using 553.1% CPU
-Optimizing NNI: done in 17.6824 secs using 557% CPU
-Optimizing NNI: done in 20.2718 secs using 543% CPU
-Optimizing NNI: done in 10.1733 secs using 568.6% CPU
-Optimizing NNI: done in 18.4492 secs using 544.1% CPU
-Optimizing NNI: done in 11.9148 secs using 560.7% CPU
-Optimizing NNI: done in 21.9712 secs using 544.3% CPU
-Optimizing NNI: done in 19.115 secs using 548.8% CPU
-Optimizing NNI: done in 18.0809 secs using 555.5% CPU
-Iteration 50 / LogL: -76941.592 / Time: 0h:18m:12s (0h:18m:34s left)
-Log-likelihood cutoff on original alignment: -76972.907
-Optimizing NNI: done in 19.2623 secs using 560.5% CPU
-Optimizing NNI: done in 21.2896 secs using 554.5% CPU
-Optimizing NNI: done in 8.86648 secs using 570.3% CPU
-Optimizing NNI: done in 23.7996 secs using 509% CPU
-Optimizing NNI: done in 15.2157 secs using 545.3% CPU
-Optimizing NNI: done in 22.3682 secs using 550.3% CPU
-Optimizing NNI: done in 20.057 secs using 546.5% CPU
-Optimizing NNI: done in 17.5329 secs using 559.1% CPU
-Optimizing NNI: done in 50.5664 secs using 565.2% CPU
-Optimizing NNI: done in 58.9948 secs using 590.9% CPU
-Iteration 60 / LogL: -76941.570 / Time: 0h:22m:30s (0h:15m:23s left)
-Optimizing NNI: done in 56.1773 secs using 566.6% CPU
-Optimizing NNI: done in 77.7621 secs using 577.2% CPU
-Optimizing NNI: done in 85.6696 secs using 551.2% CPU
-Optimizing NNI: done in 28.0524 secs using 572.2% CPU
-Optimizing NNI: done in 46.4173 secs using 557.3% CPU
-Optimizing NNI: done in 27.6589 secs using 558% CPU
-Optimizing NNI: done in 23.3589 secs using 547.4% CPU
-Optimizing NNI: done in 21.212 secs using 567.3% CPU
-Optimizing NNI: done in 20.7253 secs using 533.7% CPU
-Optimizing NNI: done in 21.224 secs using 554.8% CPU
-Iteration 70 / LogL: -76941.660 / Time: 0h:29m:19s (0h:13m:0s left)
-Optimizing NNI: done in 17.6641 secs using 532.3% CPU
-Optimizing NNI: done in 24.9697 secs using 539.5% CPU
-Optimizing NNI: done in 18.6134 secs using 541.2% CPU
-Optimizing NNI: done in 19.1521 secs using 554.9% CPU
-Optimizing NNI: done in 24.3331 secs using 564.9% CPU
-Optimizing NNI: done in 14.4031 secs using 548.8% CPU
-Optimizing NNI: done in 23.3802 secs using 539.1% CPU
-Optimizing NNI: done in 19.7666 secs using 549.8% CPU
-Optimizing NNI: done in 26.6937 secs using 575.5% CPU
-Optimizing NNI: done in 22.662 secs using 577.5% CPU
-Iteration 80 / LogL: -76955.545 / Time: 0h:32m:50s (0h:8m:38s left)
-Optimizing NNI: done in 33.5385 secs using 563.5% CPU
-Optimizing NNI: done in 36.6793 secs using 544.1% CPU
-Optimizing NNI: done in 24.6318 secs using 541.5% CPU
-Optimizing NNI: done in 29.2458 secs using 549.5% CPU
-Optimizing NNI: done in 26.0971 secs using 555.4% CPU
-Optimizing NNI: done in 22.7142 secs using 549.6% CPU
-Optimizing NNI: done in 29.2471 secs using 557.8% CPU
-Optimizing NNI: done in 17.725 secs using 531% CPU
-Optimizing NNI: done in 28.1809 secs using 553.1% CPU
-Optimizing NNI: done in 28.7493 secs using 553.4% CPU
-Iteration 90 / LogL: -76941.695 / Time: 0h:37m:28s (0h:4m:35s left)
-Optimizing NNI: done in 39.1898 secs using 563.2% CPU
-Optimizing NNI: done in 35.0763 secs using 561.2% CPU
-Optimizing NNI: done in 36.5058 secs using 541.2% CPU
-Optimizing NNI: done in 29.8852 secs using 543.2% CPU
-Optimizing NNI: done in 32.1211 secs using 566.2% CPU
-Optimizing NNI: done in 24.6879 secs using 557.7% CPU
-Optimizing NNI: done in 22.1193 secs using 545.8% CPU
-Optimizing NNI: done in 9.00071 secs using 538.9% CPU
-Optimizing NNI: done in 14.2555 secs using 555.9% CPU
-Optimizing NNI: done in 18.5163 secs using 560.9% CPU
-Iteration 100 / LogL: -76941.570 / Time: 0h:41m:49s (0h:0m:25s left)
-Log-likelihood cutoff on original alignment: -76972.907
+Optimizing NNI: done in 15.4821 secs using 535% CPU
+Optimizing NNI: done in 31.7486 secs using 548.6% CPU
+Optimizing NNI: done in 24.4524 secs using 540.8% CPU
+Optimizing NNI: done in 30.8771 secs using 554.6% CPU
+Optimizing NNI: done in 27.4157 secs using 551.9% CPU
+Optimizing NNI: done in 26.7624 secs using 553.4% CPU
+Optimizing NNI: done in 20.5249 secs using 543.4% CPU
+Optimizing NNI: done in 25.0594 secs using 552.8% CPU
+Optimizing NNI: done in 20.0491 secs using 567.8% CPU
+Optimizing NNI: done in 32.2161 secs using 547.2% CPU
+Iteration 30 / LogL: -80854.321 / Time: 0h:13m:54s (0h:33m:5s left)
+Optimizing NNI: done in 33.1253 secs using 548.5% CPU
+Optimizing NNI: done in 25.4266 secs using 550.6% CPU
+Optimizing NNI: done in 31.1374 secs using 542.2% CPU
+Optimizing NNI: done in 22.8361 secs using 549.3% CPU
+Optimizing NNI: done in 28.1921 secs using 551.1% CPU
+Optimizing NNI: done in 24.5466 secs using 536.4% CPU
+Optimizing NNI: done in 24.9076 secs using 532.5% CPU
+Optimizing NNI: done in 24.8114 secs using 552.4% CPU
+Optimizing NNI: done in 18.3846 secs using 561% CPU
+Optimizing NNI: done in 26.4752 secs using 536.1% CPU
+Iteration 40 / LogL: -80893.030 / Time: 0h:18m:14s (0h:27m:55s left)
+Optimizing NNI: done in 19.8562 secs using 555% CPU
+Optimizing NNI: done in 21.3933 secs using 558.6% CPU
+Optimizing NNI: done in 16.025 secs using 571.1% CPU
+Optimizing NNI: done in 21.6619 secs using 552% CPU
+Optimizing NNI: done in 21.3489 secs using 528.5% CPU
+Optimizing NNI: done in 18.4997 secs using 556% CPU
+Optimizing NNI: done in 30.0658 secs using 551.1% CPU
+Optimizing NNI: done in 20.6091 secs using 541% CPU
+Optimizing NNI: done in 22.9762 secs using 552% CPU
+Optimizing NNI: done in 25.8259 secs using 560.7% CPU
+Iteration 50 / LogL: -80853.656 / Time: 0h:21m:53s (0h:22m:22s left)
+Log-likelihood cutoff on original alignment: -80889.452
+Optimizing NNI: done in 41.8583 secs using 552.5% CPU
+Optimizing NNI: done in 20.5842 secs using 560.2% CPU
+Optimizing NNI: done in 26.9305 secs using 555.6% CPU
+Optimizing NNI: done in 35.9398 secs using 543.4% CPU
+Optimizing NNI: done in 25.1254 secs using 542.6% CPU
+Optimizing NNI: done in 15.6101 secs using 540.2% CPU
+Optimizing NNI: done in 27.6982 secs using 552.9% CPU
+Optimizing NNI: done in 27.8397 secs using 562.7% CPU
+Optimizing NNI: done in 21.5049 secs using 553.1% CPU
+Optimizing NNI: done in 30.0707 secs using 563.6% CPU
+Iteration 60 / LogL: -80853.649 / Time: 0h:26m:26s (0h:18m:6s left)
+Optimizing NNI: done in 42.7171 secs using 541.6% CPU
+Optimizing NNI: done in 25.7158 secs using 556% CPU
+Optimizing NNI: done in 26.7234 secs using 556.4% CPU
+Optimizing NNI: done in 22.9882 secs using 567.6% CPU
+Optimizing NNI: done in 32.2922 secs using 557% CPU
+Optimizing NNI: done in 20.9976 secs using 567.8% CPU
+Optimizing NNI: done in 29.2215 secs using 570.7% CPU
+Optimizing NNI: done in 22.2785 secs using 549.1% CPU
+Optimizing NNI: done in 26.9222 secs using 559.2% CPU
+Optimizing NNI: done in 20.1376 secs using 555.4% CPU
+Iteration 70 / LogL: -80854.985 / Time: 0h:30m:57s (0h:13m:43s left)
+Optimizing NNI: done in 20.8584 secs using 557.1% CPU
+Optimizing NNI: done in 28.3608 secs using 568.8% CPU
+Optimizing NNI: done in 18.0344 secs using 559.5% CPU
+Optimizing NNI: done in 30.2609 secs using 569.1% CPU
+Optimizing NNI: done in 28.1753 secs using 559.8% CPU
+Optimizing NNI: done in 35.9159 secs using 568.5% CPU
+Optimizing NNI: done in 23.3645 secs using 555.4% CPU
+Optimizing NNI: done in 20.4562 secs using 567.6% CPU
+Optimizing NNI: done in 14.4699 secs using 581.5% CPU
+Optimizing NNI: done in 31.5337 secs using 565.9% CPU
+Iteration 80 / LogL: -80853.649 / Time: 0h:35m:8s (0h:9m:14s left)
+Optimizing NNI: done in 23.1715 secs using 551.1% CPU
+Optimizing NNI: done in 19.5991 secs using 544.5% CPU
+Optimizing NNI: done in 22.9728 secs using 541.7% CPU
+Optimizing NNI: done in 26.3283 secs using 552.1% CPU
+Optimizing NNI: done in 20.2074 secs using 558.8% CPU
+Optimizing NNI: done in 23.6672 secs using 556.9% CPU
+Optimizing NNI: done in 35.2463 secs using 564.9% CPU
+Optimizing NNI: done in 30.4766 secs using 539.9% CPU
+Optimizing NNI: done in 25.667 secs using 561.5% CPU
+Optimizing NNI: done in 34.5956 secs using 539.6% CPU
+Iteration 90 / LogL: -80853.816 / Time: 0h:39m:30s (0h:4m:50s left)
+Optimizing NNI: done in 30.2684 secs using 561.3% CPU
+Optimizing NNI: done in 18.9174 secs using 549.5% CPU
+Optimizing NNI: done in 32.5742 secs using 565.5% CPU
+Optimizing NNI: done in 25.1032 secs using 543.9% CPU
+Optimizing NNI: done in 36.7445 secs using 555.5% CPU
+Optimizing NNI: done in 32.228 secs using 573.2% CPU
+Optimizing NNI: done in 23.3976 secs using 563.4% CPU
+Optimizing NNI: done in 21.2556 secs using 560.6% CPU
+Optimizing NNI: done in 19.3257 secs using 544.9% CPU
+Optimizing NNI: done in 27.8643 secs using 549% CPU
+Iteration 100 / LogL: -80853.761 / Time: 0h:43m:58s (0h:0m:26s left)
+Log-likelihood cutoff on original alignment: -80889.452
 NOTE: Bootstrap correlation coefficient of split occurrence frequencies: 1.000
-Optimizing NNI: done in 17.658 secs using 550.5% CPU
-Optimizing NNI: done in 12.6138 secs using 514.2% CPU
-TREE SEARCH COMPLETED AFTER 102 ITERATIONS / Time: 0h:42m:19s
+Optimizing NNI: done in 26.7792 secs using 553.9% CPU
+Optimizing NNI: done in 9.95474 secs using 546% CPU
+TREE SEARCH COMPLETED AFTER 102 ITERATIONS / Time: 0h:44m:35s
 
 --------------------------------------------------------------------
 |                    FINALIZING TREE SEARCH                        |
 --------------------------------------------------------------------
 Performs final model parameters optimization
 Estimate model parameters (epsilon = 0.010)
-Initial log-likelihood: -76941.568
-Current log-likelihood at step 1: -76941.508
-Current log-likelihood at step 2: -76941.471
-Current log-likelihood at step 3: -76941.448
-Current log-likelihood at step 4: -76941.433
-Current log-likelihood at step 5: -76941.420
-Current log-likelihood at step 6: -76941.412
-Partition-specific rates:  1.022 0.885 2.062 0.711
-Parameters optimization took 5 rounds (4.758 sec)
+Initial log-likelihood: -80853.649
+Current log-likelihood at step 1: -80853.586
+Current log-likelihood at step 2: -80853.548
+Current log-likelihood at step 3: -80853.526
+Current log-likelihood at step 4: -80853.509
+Current log-likelihood at step 5: -80853.498
+Current log-likelihood at step 6: -80853.491
+Partition-specific rates:  1.032 0.882 1.963 0.714
+Parameters optimization took 5 rounds (6.726 sec)
 
 Partition information was printed to mito_partitioned.best_model.nex
-BEST SCORE FOUND : -76941.412
+BEST SCORE FOUND : -80853.491
 Creating bootstrap support values...
 Split supports printed to NEXUS file mito_partitioned.splits.nex
-Total tree length: 2.385
+Total tree length: 2.500
 
 Total number of iterations: 102
-CPU time used for tree search: 14221.074 sec (3h:57m:1s)
-Wall-clock time used for tree search: 2496.425 sec (0h:41m:36s)
-Total CPU time used: 14448.060 sec (4h:0m:48s)
-Total wall-clock time used: 2544.802 sec (0h:42m:24s)
+CPU time used for tree search: 15059.003 sec (4h:10m:59s)
+Wall-clock time used for tree search: 2629.912 sec (0h:43m:49s)
+Total CPU time used: 15307.279 sec (4h:15m:7s)
+Total wall-clock time used: 2682.279 sec (0h:44m:42s)
 
 Computing bootstrap consensus tree...
 Reading input file mito_partitioned.splits.nex...
-24 taxa and 60 splits.
+26 taxa and 79 splits.
 Consensus tree written to mito_partitioned.contree
 Reading input trees file mito_partitioned.contree
-Log-likelihood of consensus tree: -76941.411
-Identifying sites to remove: done in 0.00206907 secs using 98.64% CPU
-Identifying sites to remove: done in 0.00213954 secs using 97.26% CPU
-Identifying sites to remove: done in 0.00148829 secs using 88.96% CPU
+Log-likelihood of consensus tree: -80854.983
+Identifying sites to remove: done in 0.00233736 secs using 93.01% CPU
+Identifying sites to remove: done in 0.00230526 secs using 99.16% CPU
+Identifying sites to remove: done in 0.00150062 secs using 86.36% CPU
 WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
-Identifying sites to remove: done in 0.00133897 secs using 92.46% CPU
-WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
-WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+Identifying sites to remove: done in 0.00143222 secs using 98.31% CPU
 WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
 WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
 WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
 WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
-Identifying sites to remove: done in 0.000497236 secs using 107.6% CPU
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
+Identifying sites to remove: done in 0.000337414 secs using 83.28% CPU
 WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
 WARNING: Number of threads seems too high for short alignments. Use -T AUTO to determine best number of threads.
 
@@ -456,11 +459,12 @@ Ultrafast bootstrap approximation results written to:
   Consensus tree:                mito_partitioned.contree
   Screen log file:               mito_partitioned.log
 
-Date and Time: Sun May 17 13:24:35 2026
+Date and Time: Fri Jul  3 23:32:11 2026
   Tree: /media/inter/mkapun/projects/ArdeaInsignis_PopGen/results/phylogeny/mito_partitioned/trees/mito_partitioned.treefile
 === Plotting with ggtree ===
-Tips loaded: 24 
+Tips loaded: 26 
   Ardea_cinerea
+  Ardea_herodias_Aher1_MitoFinder
   Ardea_insignis
   Ardea_insignis_ONT
   Ardea_purpurea
@@ -479,6 +483,7 @@ Tips loaded: 24
   Ixobrychus_sinensis
   Ciconia_ciconia
   Cochlearius_cochlearius_GCA_013396365.1_MitoFinder
+  Gorsachius_goisagi_GCA_018403395.1_MitoFinder
   Nyctanassa_violacea_GCA_977969405.1_MitoFinder
   Nycticorax_nycticorax
   Ardeola_bacchus
@@ -505,19 +510,6 @@ Warnmeldung:
 In grid.Call.graphics(C_text, as.graphicsAnnot(x$label), x$x, x$y,  :
   for 'Ardeidae mitogenome phylogeny — gene-partitioned (MAFFT + IQ-TREE MFP+MERGE, 1000 UFboot)' in 'mbcsToSbcs': - substituted for — (U+2014)
 Saved rectangular plot
-Coordinate system already present.
-ℹ Adding new coordinate system, which will replace the existing one.
-Warnmeldung:
-In fortify(data, ...) : Arguments in `...` must be used.
-✖ Problematic arguments:
-• as.Date = as.Date
-• yscale_mapping = yscale_mapping
-• hang = hang
-ℹ Did you misspell an argument name?
-Warnmeldung:
-In grid.Call.graphics(C_text, as.graphicsAnnot(x$label), x$x, x$y,  :
-  for 'Ardeidae mitogenome phylogeny — gene-partitioned, circular (rooted: Ciconia ciconia)' in 'mbcsToSbcs': - substituted for — (U+2014)
-Saved circular plot
 Plots written to: /media/inter/mkapun/projects/ArdeaInsignis_PopGen/results/phylogeny/mito_partitioned/plots 
 ===================================================================
 Gene-partitioned mito phylogeny complete.
