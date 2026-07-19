@@ -1,10 +1,10 @@
-# ArdeaInsignis_PopGen
+# *Ardea insignis* phylogenomics and population genomics workflow
 
 This repository is organized around the master workflow script [shell/main.sh](shell/main.sh). The README documents the purpose of that script and the order in which it drives the analysis.
 
 ## Purpose
 
-The `main.sh` pipeline runs the full *Ardea insignis* population genomics and comparative genomics workflow from raw ONT and Illumina inputs to downstream assembly, scaffolding, phylogenomics, and population-genomic analyses.
+The `main.sh` pipeline runs the full *Ardea insignis* phylogenomics and population genomics workflow from raw ONT and Illumina inputs to downstream assembly, scaffolding, phylogenomics, and population-genomic analyses.
 
 It is the canonical entry point for the project. All other files in `shell/` and `scripts/` are subordinate helpers that are called by this workflow or by the sub-jobs it submits.
 
