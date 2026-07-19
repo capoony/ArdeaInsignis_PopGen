@@ -1,4 +1,5 @@
 #!/bin/bash
+set -euo pipefail
 ###############################################################################
 # Ardea insignis Population Genomics — Master Pipeline
 # Run each section manually in order; sections marked [Node02] run on the
@@ -9,9 +10,9 @@
 # Variables
 ###############################################################################
 
-WD="/media/inter/mkapun/projects/ArdeaInsignis_PopGen"
-DATA="${WD}/data"
-OUT="${WD}/results/denovo"
+readonly WD="/media/inter/mkapun/projects/ArdeaInsignis_PopGen"
+readonly DATA="${WD}/data"
+readonly OUT="${WD}/results/denovo"
 
 # Dorado basecalling details (Node02 / GPU — steps 1-2 are manual SSH)
 SEQDATA="/media/inter/SeqData/raw/MinION/20260505_WhiteBelliedHeron/dorado"
@@ -88,9 +89,7 @@ qsub "${WD}/shell/ecmsd.sh"
 # Documentation: https://github.com/nhmvienna/AutDeNovo
 ###############################################################################
 
-WD="/media/inter/mkapun/projects/ArdeaInsignis_PopGen"
-OUT="${WD}/results/denovo"
-FASTQ="/media/inter/SeqData/raw/MinION/20260505_WhiteBelliedHeron/dorado/ardeainsignis.fastq.gz"
+FASTQ="${SEQDATA}/ardeainsignis.fastq.gz"
 
 /media/inter/pipelines/AutDeNovo/AutDeNovo_exp.sh \
     Name=ArdeaInsignis \
@@ -188,15 +187,7 @@ qsub "${WD}/shell/mito_phylogeny.sh"
 qsub "${WD}/shell/mito_partitioned_phylogeny.sh"
 
 ###############################################################################
-# 15. BUSCO-based Ardeidae phylogeny — protein
-#     .faa → MAFFT → IQ-TREE → ASTRAL → ggtree
-#     (requires step 10 to be complete)
-###############################################################################
-
-qsub "${WD}/shell/busco_phylogeny.sh"
-
-###############################################################################
-# 16. Rerun BUSCO with MetaEuk to get nucleotide (.fna) output
+# 15. Rerun BUSCO with MetaEuk to get nucleotide (.fna) output
 #     One qsub job per species, 75 cores each.
 #     Results go to results/BUSCO_metaeuk/ (separate from miniprot runs).
 #     (requires step 10 genomes to be downloaded)
@@ -205,56 +196,39 @@ qsub "${WD}/shell/busco_phylogeny.sh"
 qsub "${WD}/shell/busco_metaeuk_ardeidae.sh"
 
 ###############################################################################
-# 17. BUSCO-based Ardeidae phylogeny — nucleotide
+# 16. BUSCO-based Ardeidae phylogeny — nucleotide, supermatrix, partitioned
 #     Reads .fna directly from MetaEuk BUSCO output → MAFFT →
 #     IQ-TREE (GTR+G) → ASTRAL → ggtree
-#     (requires step 16 to be complete)
+#     (requires step 15 to be complete)
 ###############################################################################
 
-qsub "${WD}/shell/busco_phylogeny_nt.sh"
+qsub "${WD}/shell/busco_concat_nt_phylogeny_partitioned.sh"
 
 ###############################################################################
 # PART D — POPULATION GENOMICS
 ###############################################################################
 
 ###############################################################################
-# 19. Map Illumina reads (Ains_04 + Ains_1_2) to scaffolded assembly
+# 17. Map Illumina reads (Ains_04 + Ains_1_2) to the scaffolded assembly
 #     → see shell/popgen_map_illumina.sh
-#     Must run after popgen_map_scaffold.sh (ref bgzip + .fai already prepared)
+#     Must run after scaffolding, when the reference bgzip + .fai files are ready
 ###############################################################################
 
 qsub "${WD}/shell/popgen_map_illumina.sh"
 
 ###############################################################################
-# 20. Demographic history — PSMC
-#     (requires step 19 — Illumina BAMs for both individuals)
+# 18. Demographic history — PSMC
+#     (requires step 17 — Illumina BAMs for both individuals)
 ###############################################################################
 
-qsub "${WD}/shell/popgen_psmc.sh"
+qsub "${WD}/shell/popgen_psmc_stringent.sh"
 
 ###############################################################################
-# 21. Runs of Homozygosity — ROH
-#     (requires step 19 — Illumina BAMs for both individuals)
+# 19. Runs of Homozygosity — ROH
+#     (requires step 17 — Illumina BAMs for both individuals)
 ###############################################################################
 
-qsub "${WD}/shell/popgen_roh.sh"
-
-###############################################################################
-# 22. Demographic history — GONE (LD-based Ne estimation)
-#     Requires step 21 (ROH VCFs) to be complete.
-#     Filters to chromosome-scale contigs (CM*), renames to integers 1..N,
-#     converts to PLINK ped/map, and runs GONE with default settings.
-###############################################################################
-
-qsub "${WD}/shell/popgen_gone.sh"
-
-###############################################################################
-# 22b. Demographic history — GONE (STRINGENT)
-#      Repeat-masked + CM-only contigs + stricter filters
-#      (MQ≥30, BQ≥30, minDP=mean/2, maxDP=2×mean)
-###############################################################################
-
-qsub "${WD}/shell/popgen_gone_stringent.sh"
+qsub "${WD}/shell/popgen_roh_joint.sh"
 
 ###############################################################################
 # PART E — COMPARATIVE PSMC (outgroup species: A. herodias + A. cinerea)
@@ -288,7 +262,7 @@ qsub "${WD}/shell/qsub_ecmsd_outgroups.sh"
 #     (requires step 24b — ECMSD finished; step 19 — bgzip reference already built)
 ###############################################################################
 
-qsub -W block=true "${WD}/shell/popgen_map_outgroups.sh"
+qsub -W block=true "${WD}/shell/popgen_map_outgroups_ains_ref.sh"
 
 ###############################################################################
 # 26. PSMC demographic history for outgroup species
@@ -298,29 +272,23 @@ qsub -W block=true "${WD}/shell/popgen_map_outgroups.sh"
 #     (requires step 25 — outgroup BAMs)
 ###############################################################################
 
-qsub -W block=true "${WD}/shell/popgen_psmc_outgroups.sh"
+qsub -W block=true "${WD}/shell/popgen_psmc_outgroups_stringent_ains_ref.sh"
 
 ###############################################################################
-# 26b. Demographic history — GONE outgroups (STRINGENT, Aher_1 + Aher_2)
-#      Uses A. cinerea reference scaffolds ≥250 kb, repeat masking,
-#      and stringent quality/depth thresholds.
+# 27. Runs of Homozygosity — ROH for outgroups
+#     (requires step 25 — outgroup BAMs)
 ###############################################################################
+qsub "${WD}/shell/popgen_roh_joint_outgroups.sh"
 
-qsub "${WD}/shell/popgen_gone_outgroups_stringent.sh"
+###############################################################################
+# 28. Heterozygosity density plot — 100kb windows
+#     (requires steps 19 + 27 — VCFs for all 4 samples)
+###############################################################################
+qsub -W block=true "${WD}/shell/plot_heterozygosity_100kb.sh"
 
 ###############################################################################
 # PART F — REPORTING
 ###############################################################################
-
-###############################################################################
-# 27. GBIF Occurrence Map for Tityra
-###############################################################################
-
-qsub -W block=true -e /dev/null -o /dev/null << 'EOF'
-#!/bin/bash
-Rscript /media/inter/mkapun/projects/Tityra/scripts/plot_GBIF_map.R \
-    /media/inter/mkapun/projects/Tityra
-EOF
 
 ###############################################################################
 # 28. Convert README.md to PDF report

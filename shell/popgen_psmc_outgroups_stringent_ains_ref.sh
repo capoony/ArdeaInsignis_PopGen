@@ -291,4 +291,11 @@ Rscript "${WD}/scripts/psmc_all_species_plot.R" \
     "${MU_PER_GEN}" \
     "${GENERATION_TIME}"
 
+# Generate parameter overlay plot
+Rscript "${WD}/scripts/psmc_overlay_params_plot.R" \
+    "${WD}/results/PopGen/PSMC_stringent/plots" \
+    "${OUTDIR}/plots" \
+    "${MU_PER_GEN}" \
+    "${GENERATION_TIME}"
+
 echo "Outgroup PSMC stringent (A. insignis ref) complete: ${OUTDIR}"

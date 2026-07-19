@@ -1,0 +1,3 @@
+mean_depth=13.17
+min_dp=4
+max_dp=26

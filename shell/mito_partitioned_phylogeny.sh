@@ -72,6 +72,26 @@ mitofinder_dir = "${MITOFINDER_DIR}"
 # {gene: {label: SeqRecord}}  — dict keeps one record per label per gene
 gene_seqs = {g: {} for g in GENES}
 
+def product_to_gene(product):
+    """Convert product name to gene symbol."""
+    product = product.lower()
+    mapping = {
+        'nadh dehydrogenase subunit 1': 'ND1',
+        'nadh dehydrogenase subunit 2': 'ND2',
+        'nadh dehydrogenase subunit 3': 'ND3',
+        'nadh dehydrogenase subunit 4': 'ND4',
+        'nadh dehydrogenase subunit 4l': 'ND4L',
+        'nadh dehydrogenase subunit 5': 'ND5',
+        'nadh dehydrogenase subunit 6': 'ND6',
+        'cytochrome c oxidase subunit i': 'COX1',
+        'cytochrome c oxidase subunit ii': 'COX2',
+        'cytochrome c oxidase subunit iii': 'COX3',
+        'atp synthase f0 subunit 6': 'ATP6',
+        'atp synthase f0 subunit 8': 'ATP8',
+        'cytochrome b': 'CYTB',
+    }
+    return mapping.get(product, None)
+
 def add_cds(record, label):
     """Extract all 13 CDS genes from a GenBank record and add to gene_seqs."""
     tip_label = label
@@ -79,6 +99,10 @@ def add_cds(record, label):
         if feat.type != "CDS":
             continue
         gene = feat.qualifiers.get("gene", [None])[0]
+        if not gene or gene not in GENES:
+            # Try to extract gene from product if gene qualifier missing
+            product = feat.qualifiers.get("product", [None])[0]
+            gene = product_to_gene(product) if product else None
         if gene not in GENES:
             continue
         if tip_label in gene_seqs[gene]:   # keep first occurrence
@@ -104,7 +128,7 @@ MITO_WHITELIST = [
     "Botaurus_lentiginosus_GCA_982554215.1",
     "Ixobrychus_minutus_GCA_982553165.1",
     "Cochlearius_cochlearius_GCA_013396365.1",
-    "Gorsachius_goisagi_GCA_018403395.1",
+    
     "Ardea_insignis",
     "Ardea_herodias_Aher1",
 ]
