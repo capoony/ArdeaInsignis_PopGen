@@ -36,7 +36,7 @@ FASTQ="${SEQDATA}/ardeainsignis.fastq.gz"
 ssh clusteradmin@10.95.0.12
 
 mkdir -p heron
-sudo mount -t cifs -o user=minionconnect //10.10.0.29/Sequenz ~/heron
+ ~/heron
 
 curl "https://cdn.oxfordnanoportal.com/software/analysis/dorado-1.4.0-linux-x64.tar.gz" \
     -o dorado-1.4.0-linux-x64.tar.gz
@@ -281,9 +281,18 @@ qsub -W block=true "${WD}/shell/popgen_psmc_outgroups_stringent_ains_ref.sh"
 qsub "${WD}/shell/popgen_roh_joint_outgroups.sh"
 
 ###############################################################################
+# 27b. Combined ROH summary — all four specimens (Ains_04, Ains_1_2,
+#      Aher_1, Aher_2) in one compound figure: N/Total-Mb per length
+#      category + 100kb-1Mb and 1-5Mb size histograms, all samples jointly
+#      (requires steps 19 + 27 — joint ROH files for both Ains and Aher)
+###############################################################################
+qsub -W block=true "${WD}/shell/plot_roh_joint_summary.sh"
+
+###############################################################################
 # 28. Heterozygosity density plot — 100kb windows
 #     (requires steps 19 + 27 — VCFs for all 4 samples)
 ###############################################################################
+
 qsub -W block=true "${WD}/shell/plot_heterozygosity_100kb.sh"
 
 ###############################################################################

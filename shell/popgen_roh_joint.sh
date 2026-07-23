@@ -220,9 +220,11 @@ if [ -f "${ROH_OUT}" ]; then
 else
     ${BCFTOOLS} roh \
         --AF-dflt 0.5 \
+        --include-noalt \
         --output-type r \
         --output "${ROH_OUT}" \
         "${VCF}"
+
 fi
 
 echo "  ROH output: ${ROH_OUT}"
@@ -255,11 +257,11 @@ fai_file   <- "${FAI}"
 chrom_lengths <- read.table(fai_file, sep = "\t",
                             col.names = c("Chrom","Length","Offset","LineBases","LineWidth"))
 # Keep only pseudochromosomes (CM-prefixed)
-chrom_lengths <- chrom_lengths[grepl("^CM", chrom_lengths$Chrom), ]
-chrom_lengths$Length_Mb <- chrom_lengths$Length / 1e6
+chrom_lengths <- chrom_lengths[grepl("^CM", chrom_lengths\$Chrom), ]
+chrom_lengths\$Length_Mb <- chrom_lengths\$Length / 1e6
 # Order by length descending
-chrom_lengths <- chrom_lengths[order(chrom_lengths$Length, decreasing = TRUE), ]
-chrom_lengths$Chrom <- factor(chrom_lengths$Chrom, levels = rev(chrom_lengths$Chrom))
+chrom_lengths <- chrom_lengths[order(chrom_lengths\$Length, decreasing = TRUE), ]
+chrom_lengths\$Chrom <- factor(chrom_lengths\$Chrom, levels = rev(chrom_lengths\$Chrom))
 
 # Read ROH file (header lines start with #)
 roh <- read.table(roh_file, sep = "\t", comment.char = "#",

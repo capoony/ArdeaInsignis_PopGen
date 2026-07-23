@@ -1,5 +1,5 @@
 # This file was produced by: bcftools roh(1.16-28-gcd491e1+htslib-1.16-19-gd7f6579)
-# The command line was:	bcftools roh --AF-dflt 0.5 --output-type r --output /media/inter/mkapun/projects/ArdeaInsignis_PopGen/results/PopGen/ROH_joint_outgroups/roh/joint_Aher.roh /media/inter/mkapun/projects/ArdeaInsignis_PopGen/results/PopGen/ROH_joint_outgroups/vcf/joint_Aher.vcf.gz
+# The command line was:	bcftools roh --AF-dflt 0.5 --include-noalt --output-type r --output /media/inter/mkapun/projects/ArdeaInsignis_PopGen/results/PopGen/ROH_joint_outgroups/roh/joint_Aher.roh /media/inter/mkapun/projects/ArdeaInsignis_PopGen/results/PopGen/ROH_joint_outgroups/vcf/joint_Aher.vcf.gz
 #
 # RG	[2]Sample	[3]Chromosome	[4]Start	[5]End	[6]Length (bp)	[7]Number of markers	[8]Quality (average fwd-bwd phred score)
 RG	Aher_1	CM150887.1_RagTag	136740	140284	3545	41	16.5
